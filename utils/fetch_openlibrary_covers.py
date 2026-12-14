@@ -3,11 +3,15 @@
 
 import argparse
 import json
-import shutil
 import time
 import urllib.parse
 import urllib.request
 from pathlib import Path
+
+if __package__:
+	from .validation import valid_slug
+else:
+	from validation import valid_slug
 
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -105,13 +109,18 @@ def search_openlibrary(title, author, timeout):
 
 
 def imported_book_dirs(slugs):
-	if slugs:
-		for slug in slugs:
-			yield BOOKS_DIR / slug
-		return
-
-	for source_path in sorted(BOOKS_DIR.glob("*/source.json")):
-		yield source_path.parent
+	if BOOKS_DIR.is_symlink():
+		raise SystemExit("Refusing to update a linked books directory.")
+	if not slugs:
+		slugs = [path.parent.name for path in sorted(BOOKS_DIR.glob("*/source.json"))]
+	# Validate the entire request before fetching or replacing the first image.
+	for slug in slugs:
+		if not valid_slug(slug):
+			raise SystemExit("Invalid or reserved book identifier: %r" % slug)
+		book_dir = BOOKS_DIR / slug
+		if any(path.is_symlink() for path in (book_dir, book_dir / "cover.jpg", book_dir / "source.json")):
+			raise SystemExit("Refusing to update a linked book directory or file: %s" % slug)
+	return [BOOKS_DIR / slug for slug in slugs]
 
 
 def should_replace_cover(book_dir, default_hash, force):
@@ -136,7 +145,7 @@ def update_source_metadata(book_dir, source_url, openlibrary_work_url):
 	write_json(source_path, metadata)
 
 
-def fetch_cover(book_dir, timeout):
+def fetch_cover(book_dir, timeout, dry_run=False):
 	metadata = read_json(book_dir / "source.json")
 	title = metadata["title"]
 	author = metadata["author"]
@@ -146,12 +155,13 @@ def fetch_cover(book_dir, timeout):
 
 	cover_id = doc["cover_i"]
 	cover_url = COVER_URL.format(cover_id=cover_id)
-	headers, image = request_url(cover_url, timeout)
-	content_type = headers.get("Content-Type", "")
-	if not content_type.startswith("image/"):
-		raise RuntimeError("Open Library did not return an image for %s" % title)
+	if not dry_run:
+		headers, image = request_url(cover_url, timeout)
+		content_type = headers.get("Content-Type", "")
+		if not content_type.startswith("image/") or not image:
+			raise RuntimeError("Open Library did not return an image for %s" % title)
+		(book_dir / "cover.jpg").write_bytes(image)
 
-	(book_dir / "cover.jpg").write_bytes(image)
 	return {
 		"title": title,
 		"cover_url": cover_url,
@@ -210,29 +220,22 @@ def main():
 			continue
 
 		try:
-			result = fetch_cover(book_dir, args.timeout)
+			result = fetch_cover(book_dir, args.timeout, dry_run=args.dry_run)
+			if result and not args.dry_run:
+				update_source_metadata(book_dir, result["cover_url"], result["work_url"])
 		except Exception as error:
 			missing.append("%s: %s" % (book_dir.name, error))
-			result = None
-
-		if result:
-			if args.dry_run:
-				shutil.copyfile(DEFAULT_COVER, book_dir / "cover.jpg")
-			else:
-				update_source_metadata(
-					book_dir,
-					result["cover_url"],
-					result["work_url"],
-				)
-			fetched.append("%s -> %s" % (book_dir.name, result["cover_url"]))
 		else:
-			missing.append("%s: no cover match" % book_dir.name)
+			if result:
+				fetched.append("%s -> %s" % (book_dir.name, result["cover_url"]))
+			else:
+				missing.append("%s: no cover match" % book_dir.name)
 
 		if args.delay > 0:
 			time.sleep(args.delay)
 
 	for line in fetched:
-		print("Fetched %s" % line)
+		print(("Would fetch " if args.dry_run else "Fetched ") + line)
 	for line in skipped:
 		print("Skipped %s" % line)
 	for line in missing:

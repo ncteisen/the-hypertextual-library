@@ -26,7 +26,7 @@ This reads `data.json`, validates each book's files, and regenerates all HTML/JS
 
 ## Architecture
 
-**Build time (Python):** `utils/generator.py` fills `template/template.html` and `template/raw_text.js` for each book, producing per-book `books/<uniquename>/index.html` and `books/<uniquename>/raw_text.js`. It also generates `books/index.html` from `template/library.html`.
+The Python generator creates `<uniquename>/index.html`, `<uniquename>/raw_text.js` and the cover for each work. It also generates the root library, redirects, private reader, metadata, search index and dictionary files. See [README.md](README.md) for the source layout and test commands.
 
 **Runtime (JavaScript):** Each book page loads its full text from `raw_text.js` (a single `raw_text` variable). The JS then:
 - Splits text into 35-line pages, aligned to chapter boundaries

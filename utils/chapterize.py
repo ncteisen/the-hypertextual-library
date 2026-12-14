@@ -1,20 +1,17 @@
+"""Format headings on stdin using the same rules as new book imports."""
+
 import sys
 
+if __package__:
+    from .ingest_gutenberg import marker_title, normalize_chapter_headings
+else:
+    from ingest_gutenberg import marker_title, normalize_chapter_headings
 
-lines = list(sys.stdin)
-to_print = []
-for i in range(len(lines)):
-	if (i > 10 and i < len(lines) - 10 and lines[i] != "\n" and "chapter" in lines[i].lower() and lines[i - 1] == "\n" and 
-		lines[i - 2] == "\n" and lines[i - 3] == "\n" and lines[i + 1] == "\n"):
-			to_print.pop()
-			to_print.pop()
-			to_print.pop()
-			to_print.pop()
-			line = lines[i].strip()
-			#line = line.replace(".","")
-			to_print.append("-------- %s --------\n" % line)
-			sys.stderr.write(line + "\n")
-	else:
-		to_print.append(lines[i])
 
-sys.stdout.write(''.join(to_print))
+if __name__ == "__main__":
+    text = normalize_chapter_headings(sys.stdin.read())
+    for line in text.splitlines():
+        if marker_title(line):
+            print(marker_title(line), file=sys.stderr)
+    if text:
+        print(text)

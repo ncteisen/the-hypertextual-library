@@ -1,119 +1,57 @@
-import sys
+"""Build a small on-demand file per initial from the bundled historical dictionary."""
+
+import collections
 import json
 import re
-import pprint
-
-data = sys.stdin.readlines()
-
-dictionary = {}
-
-def is_word(line):
-	if line.isupper():
-		return True
-	return False
-
-def is_defn_start(line):
-	if line.startswith("Defn:"):
-		return True
-	return False
-
-def is_defn2_start(line):
-	if re.match("^\d+\. *", line):
-		return True
-	return False
-
-def is_syn_start(line):
-	if line.startswith("Syn."):
-		return True
-	return False
-
-# fuck pythons lack of enums
-# i love states
-state = "none"
-cur_chunk = ""
-cur_word = ""
-cur_word_obj = {"junk": "", "def":[], "syn" : []}
-
-counter = 100
-
-# iterate over everything
-for line in data:
-
-	if counter <= 0:
-		break
-	counter -= 1
-
-	# know to switch words
-	if (is_word(line)):
-
-		if state == "def" or state == "def2":
-			cur_word_obj["def"] += [cur_chunk]
-		elif state == "syn":
-			cur_word_obj["syn"] += [cur_chunk]
-
-		# finish old word
-		if isinstance(cur_word, list):
-			for word in cur_word:
-				if word in dictionary:
-						dictionary[word]["def"] += cur_word_obj["def"]
-						dictionary[word]["syn"] += cur_word_obj["syn"]
-				else:
-					dictionary[word] = cur_word_obj;
-		else:
-			if cur_word in dictionary:
-					dictionary[cur_word]["def"] += cur_word_obj["def"]
-					dictionary[cur_word]["syn"] += cur_word_obj["syn"]
-			else:
-				dictionary[cur_word] = cur_word_obj;
-
-		state = "junk"
-
-		# could be one word, could be multiple spellings
-		line = line.strip().lower()
-		if (';' in line):
-			cur_word = map(lambda w: w.strip(), line.split(';'))
-		else:
-			cur_word = line
-
-		cur_word_obj = {"junk": "", "def":[], "syn" : []}
-
-	elif is_defn_start(line):
-
-		if state == "junk":
-			cur_word_obj["junk"] = cur_chunk
-
-		elif state == "def2":
-			cur_chunk += line.strip()
-			continue
-
-		state = "def"
-		cur_chunk = line.strip()
-
-	# used for .1, .2 bc those might have defns
-	elif is_defn2_start(line):
-
-		if state == "junk":
-			cur_word_obj["junk"] = cur_chunk
-
-		state = "def2"
-		cur_chunk = line.strip()
-
-	elif is_syn_start(line):
-
-		if state == "def" or state == "def2":
-			cur_word_obj["def"] += [cur_chunk]
-
-		state = "syn"
-		cur_chunk = line.strip()
-
-	else:
-		cur_chunk += line.strip()
-
-pprint.pprint(dictionary)
+from pathlib import Path
 
 
-# Defn:
-# Note:
-# 1.
-# 2.
-# Syn.
+def entries(lines):
+    """Definitions can start with either a number or Defn: and wrap across lines."""
+    words = []
+    chunk = []
+    for raw in lines:
+        line = raw.strip()
+        heading = line.isupper() and re.fullmatch(r"[\w ;'-]+", line)
+        start = re.match(r"^(?:Defn:|\d+\.)\s*(.*)", line)
+        if chunk and (not line or heading or start):
+            yield words, " ".join(chunk)
+            chunk = []
+        if heading:
+            words = [word.strip().lower() for word in line.split(";")]
+        elif start and words:
+            chunk = [start.group(1)]
+        elif chunk:
+            chunk.append(line)
+    if chunk:
+        yield words, " ".join(chunk)
+
+
+def generate(directory):
+    letters = collections.defaultdict(dict)
+    with (directory / "dictionary.txt").open(encoding="utf-8-sig") as source:
+        for words, definition in entries(source):
+            # In this edition a subject label can have a separate number
+            # immediately before the actual definition, e.g. "1. (Zoöl.)".
+            if re.fullmatch(r"\([^()]+\)", definition):
+                continue
+            for word in words:
+                if not word or not "a" <= word[0] <= "z" or not definition.strip():
+                    continue
+                senses = letters[word[0]].setdefault(word, [])
+                if len(senses) < 4 and definition not in senses:
+                    senses.append(definition)
+    # This headword is missing between RABBINITE and RABBITING in the source.
+    letters["r"].setdefault("rabbit", [
+        "A small, long-eared mammal with strong hind legs and a short tail, often living in burrows."
+    ])
+    for letter, words in sorted(letters.items()):
+        yield directory / "letters" / (letter + ".json"), json.dumps(
+            words, ensure_ascii=False, sort_keys=True, separators=(",", ":")
+        ).encode("utf-8")
+
+
+if __name__ == "__main__":
+    for path, data in generate(Path(__file__).resolve().parent):
+        path.parent.mkdir(exist_ok=True)
+        path.write_bytes(data)

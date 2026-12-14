@@ -3,62 +3,167 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="referrer" content="no-referrer">
+        <meta name="description" content="Read classic books and trace words and phrases from one passage to the next. Search across the library, compare passages, and keep notes on your device.">
         <title>The Hypertext Library</title>
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&display=swap" rel="stylesheet">
         <link id="pagestyle" rel="stylesheet" href="{asset_prefix}css/light.css">
+        <link rel="stylesheet" href="{asset_prefix}css/library.css">
         <link rel="shortcut icon" type="image/x-icon" href="{asset_prefix}graphics/book.ico">
-        <script defer src="https://cloud.umami.is/script.js" data-website-id="e0850675-c2e7-4ae1-ba0f-6bcc5afe8959"></script>
-        <script src="{asset_prefix}js/{type}.js" defer></script>
+        {analytics}
+        <script src="{asset_prefix}js/books.js" defer></script>
+        <script src="{asset_prefix}js/common.js" defer></script>
+        <script src="{asset_prefix}js/text-engine.js" defer></script>
         <script src="{asset_prefix}js/index.js" defer></script>
     </head>
     <body data-page="library">
+        <a href="#shelves" class="shelf-skip">Skip to books</a>
         <header class="site-header">
             <a class="brand" href="./" aria-label="The Hypertext Library home">
                 <span class="brand__mark" aria-hidden="true">*</span>
                 <span>The Hypertext Library</span>
             </a>
             <nav class="site-actions" aria-label="Library actions">
-                <button class="button button--secondary" type="button" id="toggle-lights">Lights Off</button>
-                <button class="button button--primary" type="button" data-dialog-open="aboutModal">About This Site</button>
+                <button type="button" data-dialog-open="aboutModal" class="about-link">About</button>
+                <button type="button" id="jump-search" aria-controls="shelves">
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+                    Search
+                </button>
+                <button type="button" id="toggle-lights">Lights Off</button>
+                <button type="button" data-dialog-open="collection" id="open-collection">
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+                    My collection
+                </button>
+                <a class="button button--secondary" href="local/">
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 14v6h16v-6"/></svg>
+                    Open a text
+                </a>
             </nav>
         </header>
 
         <main>
-            <section class="library-hero" aria-labelledby="library-title">
-                <div class="library-hero__copy">
-                    <p class="eyebrow">Public-domain texts, warmly linked</p>
-                    <h1 id="library-title">The Hypertext Library</h1>
-                    <p class="lede">Choose a classic, settle in, and follow any word through the whole work like a trail of marginalia.</p>
+            <section class="shelf-hero" aria-labelledby="library-title">
+                <div class="shelf-heading">
+                    <h1 id="library-title">The Hypertext <em>Library</em></h1>
+                    <p>Every word is a link. Click one as you read to find where it appears again.</p>
                 </div>
-                <div class="library-hero__panel" aria-label="How it works">
-                    <p>Every rendered word is clickable. Search a phrase, open a chapter, or click a single word to see where it returns.</p>
-                </div>
+                <section class="shelf-trail" aria-label="Featured word trails">
+                    <div class="trail-head">
+                        <h2 class="eyebrow">Featured word trail</h2>
+                        <div class="trail-navigation">
+                            <span id="trail-number">1 / 4</span>
+                            <button type="button" class="icon-button" id="trail-prev" aria-label="Previous word trail">&lsaquo;</button>
+                            <button type="button" class="icon-button" id="trail-next" aria-label="Next word trail">&rsaquo;</button>
+                        </div>
+                    </div>
+                    <div aria-live="polite" aria-atomic="true">
+                        <a id="trail-link" href="great_gatsby/?query=green+light&amp;line=709&amp;offset=38">
+                            <blockquote id="trail-quote">“Involuntarily I glanced seaward — and distinguished nothing except a single <mark>green light</mark>, minute and far away…”</blockquote>
+                            <span class="trail-details">
+                                <img id="trail-cover" src="great_gatsby/cover.jpg" alt="" width="36" height="52">
+                                <span class="trail-credit"><cite id="trail-book">The Great Gatsby</cite><span id="trail-author">F. Scott Fitzgerald</span></span>
+                                <span class="trail-action"><span id="trail-cta">Follow 5 passages</span> <span aria-hidden="true">→</span></span>
+                            </span>
+                        </a>
+                    </div>
+                </section>
             </section>
 
-            <section class="library-controls" aria-label="Find a book">
-                <label class="search-label" for="search-box">Search the shelves</label>
-                <div class="search-shell">
-                    <input type="search" id="search-box" class="text-input" placeholder="Search by title or author" autofocus tabindex="1">
+            <section class="shelf-recents" id="recent" aria-labelledby="recent-label" hidden>
+                <div class="recent-heading">
+                    <h2 id="recent-label">Continue reading</h2>
+                    <button id="more-recent" type="button" class="text-action" aria-controls="recent-list" aria-expanded="false">Show more</button>
                 </div>
-                <p class="library-count" id="book-count" aria-live="polite"></p>
+                <div id="recent-list"></div>
             </section>
 
-            <section class="book-grid" id="book-list" aria-label="Available books">
-                {book_list}
+            <section id="shelves" aria-label="Explore the library">
+                <form id="shelf-form" role="search" aria-label="Search the library">
+                    <div class="shelf-scope" role="group" aria-label="Where to search">
+                        <button type="button" id="scope-book" aria-pressed="true">Title &amp; author</button>
+                        <button type="button" id="scope-text" aria-pressed="false">Full text</button>
+                    </div>
+                    <div class="shelf-input">
+                        <label class="shelf-sr" for="search-box" id="search-label">Search by title or author</label>
+                        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+                        <input type="search" id="search-box" placeholder="Search by title or author" maxlength="200" enterkeyhint="search" autocomplete="off">
+                        <button type="submit" class="button button--primary" id="shelf-submit" hidden>Search</button>
+                    </div>
+                </form>
+                <div class="shelf-meta">
+                    <p id="book-count" role="status"></p>
+                    <button type="button" class="text-action" id="search-stop" hidden>Stop search</button>
+                    <button type="button" class="text-action" id="clear-shelf" hidden>Clear search</button>
+                </div>
+                <p id="shelf-error" role="alert" hidden></p>
+                <div id="text-suggestions" hidden>
+                    <p>Try a phrase</p>
+                    <button type="button">green light</button>
+                    <button type="button">on the bank</button>
+                    <button type="button">great fish to swallow up Jonah</button>
+                </div>
+                <div id="text-results" hidden></div>
+                <div class="book-grid" id="book-list">
+                    {book_list}
+                </div>
+                <p class="shelf-import">Have a book of your own? <a href="local/">Open a plain text file</a> privately in your browser.
+                    <button type="button" data-dialog-open="aboutModal" class="text-action about-link">About the library</button>
+                </p>
             </section>
         </main>
+
+        <div id="compare-tray" hidden>
+            <span id="compare-hint"></span>
+            <button type="button" class="button button--secondary" id="compare-cancel">Unpin</button>
+        </div>
+
+        <dialog class="dialog" id="comparison" aria-labelledby="comparison-heading">
+            <div class="dialog__header">
+                <h2 id="comparison-heading">Compare passages</h2>
+                <button class="icon-button" type="button" data-dialog-close aria-label="Close comparison">×</button>
+            </div>
+            <div class="dialog__body" id="comparison-body"></div>
+            <div class="dialog__footer">
+                <button type="button" class="text-action" id="compare-reset">Clear pin</button>
+                <button type="button" class="button button--secondary" id="compare-copy" aria-live="polite">Copy link</button>
+                <button type="button" class="button button--primary" data-dialog-close>Done</button>
+            </div>
+        </dialog>
+
+        <dialog class="dialog" id="collection" aria-labelledby="collection-heading">
+            <div class="dialog__header">
+                <h2 id="collection-heading">My collection</h2>
+                <button class="icon-button" type="button" data-dialog-close aria-label="Close collection">×</button>
+            </div>
+            <div class="dialog__body">
+                <p>These items are saved in this browser. Open an item to return to the book.</p>
+                <div class="saved-filters">
+                    <label>Collection
+                        <select id="saved-group"><option value="">All collections</option></select>
+                    </label>
+                    <label>Show
+                        <select id="saved-kind">
+                            <option value="">Everything</option>
+                            <option value="note">Notes</option>
+                            <option value="highlight">Highlights</option>
+                            <option value="bookmark">Bookmarks</option>
+                            <option value="search">Saved searches</option>
+                        </select>
+                    </label>
+                </div>
+                <p id="saved-status" role="status"></p>
+                <div id="saved-list"></div>
+            </div>
+        </dialog>
 
         <dialog class="dialog" id="aboutModal" aria-labelledby="aboutModalLabel">
             <div class="dialog__header">
                 <h2 id="aboutModalLabel">About The Hypertext Library</h2>
-                <button class="icon-button" type="button" data-dialog-close aria-label="Close about dialog">x</button>
+                <button class="icon-button" type="button" data-dialog-close aria-label="Close about dialog">×</button>
             </div>
             <div class="dialog__body">
-                <p>This site is devoted to the idea that literature can be analyzed in a hypertextual manner. A certain word or phrase may appear several times for a given book, and we believe there is meaning embedded in the links between the occurrences. This site allows you to treat a book like a brain, with synaptic connections from word to word, strengthening the meaning behind the text. As you explore the books, remember, every word is a link, click it to see where it leads.</p>
-                <p>The Hypertext Library was made by <a href="http://noaheisen.com/" target="_blank" rel="noreferrer">Noah Eisen</a> and <a href="https://www.linkedin.com/in/robert-rose-b4a98b104?authType=NAME_SEARCH&authToken=_mX-&locale=en_US&trk=tyah&trkInfo=clickedVertical%3Amynetwork%2CclickedEntityId%3A444351658%2CauthType%3ANAME_SEARCH%2Cidx%3A1-1-1%2CtarId%3A1454427639364%2Ctas%3Arobe" target="_blank" rel="noreferrer">Robert Rose</a>. Our initial goal was to improve the performance and aesthetics of <a href="http://www.doc.ic.ac.uk/~rac101/concord/texts/ulysses" target="_blank" rel="noreferrer">this site</a>, which we both used while reading Ulysses.</p>
-                <p>If you are interested in contributing, requesting a book, or learning more about this website, check out our <a href="https://github.com/ncteisen/the-hypertextual-library" target="_blank" rel="noreferrer">GitHub page</a>.</p>
+                <p>A word can mean something different each time it appears in a book. Click a word to trace its path through the story. Pin one passage to keep it in view as you read the next, or use Full text to compare passages across books.</p>
+                <p><a href="https://noaheisen.com/" target="_blank" rel="noreferrer">Noah Eisen</a> and <a href="https://www.linkedin.com/in/robert-rose-b4a98b104/" target="_blank" rel="noreferrer">Robert Rose</a> created this library after using <a href="http://www.doc.ic.ac.uk/~rac101/concord/texts/ulysses" target="_blank" rel="noreferrer">a concordance</a> while reading <cite>Ulysses</cite>.</p>
+                <p>To request a book, contribute or learn more, visit the <a href="https://github.com/ncteisen/the-hypertextual-library" target="_blank" rel="noreferrer">project on GitHub</a>.</p>
             </div>
             <form method="dialog" class="dialog__footer">
                 <button class="button button--primary" type="submit">Close</button>

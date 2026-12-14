@@ -12,6 +12,12 @@ import time
 import urllib.error
 import urllib.request
 from pathlib import Path
+from itertools import zip_longest
+
+if __package__:
+	from .validation import valid_slug
+else:
+	from validation import valid_slug
 
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -37,8 +43,11 @@ HEADING_RE = re.compile(
 	re.IGNORECASE,
 )
 SHORT_FRONT_MATTER_RE = re.compile(
-	r"^(?:the\s+)?(preface|prologue|epilogue|introduction|contents)$",
+	r"^(?:the\s+)?(preface|prologue|epilogue|introduction|(?:table of )?contents|appendix|conclusion|footnotes)[.:]?$",
 	re.IGNORECASE,
+)
+ROMAN_HEADING_RE = re.compile(
+	r"(?=[IVXLCDM])M{0,3}(?:CM|CD|D?C{0,3})(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})\.?"
 )
 HEADING_NUMBER_RE = re.compile(
 	r"^(?:[ivxlcdm]+|\d+|one|two|three|four|five|six|seven|eight|nine|ten|"
@@ -115,7 +124,7 @@ def strip_gutenberg_boilerplate(text):
 			end_index = index
 			break
 
-	return "\n".join(lines[start_index:end_index]).strip()
+	return "\n".join(lines[start_index:end_index]).strip("\n")
 
 
 def apply_optional_trim(text, start_regex, end_regex):
@@ -139,14 +148,21 @@ def apply_optional_trim(text, start_regex, end_regex):
 		else:
 			raise SystemExit("--end-regex did not match any line.")
 
-	return "\n".join(lines).strip()
+	return "\n".join(lines).strip("\n")
+
+
+def marker_title(line):
+	stripped = line.strip()
+	if stripped.startswith("--------") and stripped.endswith("--------"):
+		return stripped[8:-8].strip()
+	return ""
 
 
 def looks_like_heading(line, previous_line, next_line):
 	stripped = line.strip()
 	if not stripped:
 		return False
-	if stripped.startswith("--------") and stripped.endswith("--------"):
+	if marker_title(stripped):
 		return True
 	if len(stripped) > 95:
 		return False
@@ -158,26 +174,80 @@ def looks_like_heading(line, previous_line, next_line):
 
 	if SHORT_FRONT_MATTER_RE.match(stripped):
 		return True
+	if previous_blank and ROMAN_HEADING_RE.fullmatch(stripped):
+		return next_blank or stripped.endswith(".") or len(stripped) > 1
 	match = HEADING_RE.match(stripped)
 	if match and HEADING_NUMBER_RE.match(match.group(2).strip()):
 		return True
 	return False
 
 
+def contents_rows(lines):
+	"""Find lists of numbered entries, including their first and last rows.
+
+	A blank line at the edge of such a list used to turn that entry into a
+	chapter. Text can have blank lines between entries too. Repetition of a
+	number or a larger break usually signals the start of the actual book.
+	"""
+	excluded = set()
+	run = []
+	seen = set()
+	in_contents = False
+	for index, line in enumerate(lines + [""]):
+		label = line.strip().strip("-").strip()
+		if index < len(lines) and not label and (not run or lines[index - 1].strip()):
+			continue
+		match = HEADING_RE.match(label)
+		section = SHORT_FRONT_MATTER_RE.fullmatch(label)
+		number = HEADING_NUMBER_RE.match(match[2].strip()) if match else None
+		key = None
+		if number:
+			key = (match[1].lower(), number[0].lower())
+		elif label and not label.startswith("I ") and ROMAN_HEADING_RE.fullmatch(label.split()[0]):
+			key = ("roman", label.split()[0].rstrip("."))
+		elif section and "contents" not in label.lower():
+			key = ("section", label.lower())
+		elif in_contents and label and run and index - run[-1] <= 4:
+			# Long entry descriptions sometimes wrap onto several lines.
+			continue
+
+		if key is None or key in seen:
+			# Real nested headings such as "Part I / Book I / Chapter I"
+			# have different kinds. A contents list repeats the same kind.
+			if len({kind for kind, _ in seen}) < len(seen):
+				# A preface after the last entry starts the book. A preface
+				# before the entries belongs to the table itself.
+				if re.fullmatch(r"(?:the )?preface[.:]?", lines[run[-1]].strip(" -"), re.IGNORECASE):
+					run.pop()
+				excluded.update(run)
+			run.clear()
+			seen.clear()
+			in_contents = bool(section and "contents" in label.lower())
+		if key:
+			run.append(index)
+			seen.add(key)
+	return excluded
+
+
 def normalize_heading(line):
 	stripped = re.sub(r"\s+", " ", line.strip())
 	stripped = stripped.strip("*_")
 	stripped = stripped.strip()
-	if stripped.startswith("--------") and stripped.endswith("--------"):
+	if marker_title(stripped):
 		return stripped
 	return "-------- %s --------" % stripped
 
 
 def normalize_chapter_headings(text):
 	lines = text.split("\n")
+	contents = contents_rows(lines)
 	out = []
 	for index, line in enumerate(lines):
-		previous_line = lines[index - 1] if index > 0 else ""
+		if index in contents:
+			# Older imports marked the first and last rows of a contents list.
+			out.append(marker_title(line) or line.rstrip())
+			continue
+		previous_line = lines[index - 1] if index and index - 1 not in contents else ""
 		next_line = lines[index + 1] if index + 1 < len(lines) else ""
 		if looks_like_heading(line, previous_line, next_line):
 			if out and out[-1].strip():
@@ -185,7 +255,7 @@ def normalize_chapter_headings(text):
 			out.append(normalize_heading(line))
 			continue
 		out.append(line.rstrip())
-	return "\n".join(out).strip()
+	return "\n".join(out).strip("\n")
 
 
 def wrap_text(text, width):
@@ -194,7 +264,7 @@ def wrap_text(text, width):
 		stripped = line.strip()
 		if not stripped:
 			out.append("")
-		elif stripped.startswith("--------") and stripped.endswith("--------"):
+		elif marker_title(stripped):
 			out.append(stripped)
 		elif len(line) <= width:
 			out.append(line.rstrip())
@@ -208,22 +278,35 @@ def wrap_text(text, width):
 				drop_whitespace=True,
 			)
 			out.extend(wrapped or [""])
-	return "\n".join(out).strip() + "\n"
+	return "\n".join(out).strip("\n") + "\n"
+
+
+def preview(source, formatted):
+	"""Compare the beginning of the trimmed source with the text we would save."""
+	width = min(80, max(32, (shutil.get_terminal_size((124, 25)).columns - 3) // 2))
+	def column(value):
+		value = value.expandtabs(4)
+		return value[:width - 1] + "…" if len(value) > width else value
+	print("Source excerpt".ljust(width) + " │ Formatted text")
+	for left, right in zip_longest(source.splitlines()[:16], formatted.splitlines()[:16], fillvalue=""):
+		print(column(left).ljust(width) + " │ " + column(right))
 
 
 def collect_warnings(text, line_width):
 	warnings = []
-	if "`" in text:
-		warnings.append(
-			"Text contains backticks, which can break template/raw_text.js String.raw output."
-		)
-	if "{text}" in text:
-		warnings.append("Text contains the literal string {text}; verify generated raw_text.js.")
+	lines = text.splitlines()
+	headings = [marker_title(line).casefold() for line in lines if marker_title(line)]
+	if not headings and len(lines) > 35:
+		warnings.append("No chapter headings detected. Check section breaks before publishing.")
+	if len(set(headings)) < len(headings):
+		warnings.append("Repeated chapter titles. Check the contents page and part numbering.")
+	if "\ufffd" in text:
+		warnings.append("Text contains replacement characters. Verify the source encoding.")
 	long_lines = [
 		line
-		for line in text.split("\n")
-		if len(line) > line_width + 10
-		and not (line.startswith("--------") and line.endswith("--------"))
+		for line in lines
+		if line_width and len(line) > line_width + 10
+		and not marker_title(line)
 	]
 	if long_lines:
 		warnings.append("%s lines are still longer than expected." % len(long_lines))
@@ -232,7 +315,7 @@ def collect_warnings(text, line_width):
 	return warnings
 
 
-def write_source_metadata(book_dir, work, source_url, line_width, warnings):
+def write_source_metadata(book_dir, work, source_url, line_width, warnings, cover=None):
 	now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
 	metadata = {
 		"title": work["title"],
@@ -246,7 +329,7 @@ def write_source_metadata(book_dir, work, source_url, line_width, warnings):
 			"license_url": GUTENBERG_LICENSE_URL,
 			"copyright_status": work.get(
 				"copyright_status",
-				"Public domain in the USA; verify jurisdiction before redistribution.",
+				"Unverified. Review this edition before redistribution.",
 			),
 			"downloaded_at": now,
 		},
@@ -259,13 +342,17 @@ def write_source_metadata(book_dir, work, source_url, line_width, warnings):
 	}
 	if work.get("translator"):
 		metadata["translator"] = work["translator"]
+	if work.get("verse"):
+		metadata["ingestion"].update(verse=True, line_width=None)
+	if cover:
+		metadata["cover"] = cover
 	(book_dir / "source.json").write_text(
 		json.dumps(metadata, indent="\t", ensure_ascii=False) + "\n",
 		encoding="utf-8",
 	)
 
 
-def update_data_json(work):
+def update_data_json(work, dry_run=False):
 	data_path = REPO_ROOT / "data.json"
 	with data_path.open("r", encoding="utf-8") as infile:
 		data = json.load(infile)
@@ -274,11 +361,14 @@ def update_data_json(work):
 		if existing.get("uniquename") == work["uniquename"]:
 			raise SystemExit("%s is already listed in data.json." % work["uniquename"])
 
+	if dry_run:
+		return
 	data.setdefault("books", []).append(
 		{
 			"title": work["title"],
 			"author": work["author"],
 			"uniquename": work["uniquename"],
+			**({"verse": True} if work.get("verse") else {}),
 		}
 	)
 	data_path.write_text(
@@ -307,13 +397,17 @@ def build_work(args, candidate):
 		work["author"] = args.author
 	if args.translator:
 		work["translator"] = args.translator
-	if args.uniquename:
+	if args.verse:
+		work["verse"] = True
+	if args.uniquename is not None:
 		work["uniquename"] = args.uniquename
 
-	if "title" not in work or "author" not in work:
+	if not all(isinstance(work.get(field), str) and work[field].strip() for field in ("title", "author")):
 		raise SystemExit("Provide --title and --author, or use a candidate slug.")
 	if "uniquename" not in work:
 		work["uniquename"] = slugify(work["title"])
+	if not valid_slug(work["uniquename"]):
+		raise SystemExit("Invalid or reserved book identifier: %r" % work["uniquename"])
 	if "gutenberg_ebook_id" in work:
 		work.setdefault(
 			"ebook_url",
@@ -342,6 +436,7 @@ def parse_args():
 	parser.add_argument("--uniquename", help="Directory-safe book identifier.")
 	parser.add_argument("--source-url", help="Plain-text source URL.")
 	parser.add_argument("--source-file", type=Path, help="Local UTF-8 text file to import.")
+	parser.add_argument("--verse", action="store_true", help="Keep poetry line breaks and indentation.")
 	parser.add_argument(
 		"--candidates-file",
 		type=Path,
@@ -426,50 +521,82 @@ def main():
 	work = build_work(args, candidate)
 	source_url = args.source_url or work.get("plain_text_url")
 	book_dir = REPO_ROOT / "books" / work["uniquename"]
+	required_paths = [book_dir / "text.txt", book_dir / "cover.jpg", book_dir / "source.json"]
+	if any(path.is_symlink() for path in [book_dir.parent, book_dir, *required_paths]):
+		raise SystemExit("Refusing to update a linked book directory or file: %s" % book_dir)
 
 	if args.data_only:
-		required_paths = [book_dir / "text.txt", book_dir / "cover.jpg", book_dir / "source.json"]
 		missing_paths = [path for path in required_paths if not path.is_file()]
 		if missing_paths:
 			for path in missing_paths:
 				print("Missing %s" % path.relative_to(REPO_ROOT), file=sys.stderr)
 			raise SystemExit("Cannot add %s to data.json yet." % work["uniquename"])
-		update_data_json(work)
-		print("Added %s to data.json" % work["title"])
+		metadata = json.loads((book_dir / "source.json").read_text(encoding="utf-8"))
+		if metadata.get("ingestion", {}).get("verse"):
+			work["verse"] = True
+		update_data_json(work, dry_run=args.dry_run)
+		print("%s %s to data.json" % ("Would add" if args.dry_run else "Added", work["title"]))
 		return
 
 	if book_dir.exists() and not args.force and not args.dry_run:
 		raise SystemExit("%s already exists. Use --force to overwrite import files." % book_dir)
 
-	text = read_source_text(args, source_url)
+	if args.line_width < 1:
+		raise SystemExit("--line-width must be positive.")
+	if args.write_data:
+		# Check for a duplicate before downloading or replacing any book files.
+		update_data_json(work, dry_run=True)
+	text = read_source_text(args, source_url).lstrip("\ufeff")
 	if not args.keep_gutenberg_boilerplate:
 		text = strip_gutenberg_boilerplate(text)
 	text = apply_optional_trim(text, args.start_regex, args.end_regex)
+	if not text.strip():
+		raise SystemExit("The source contains no book text after trimming.")
+	source_excerpt = text
 	text = normalize_chapter_headings(text)
-	text = wrap_text(text, args.line_width)
-	warnings = collect_warnings(text, args.line_width)
+	verse = work.get("verse")
+	text = text + "\n" if verse else wrap_text(text, args.line_width)
+	warnings = collect_warnings(text, 0 if verse else args.line_width)
+	if (book_dir / "chapters.json").exists():
+		warnings.append("Check the existing chapters.json line numbers against the new text.")
 
 	if args.dry_run:
-		heading_count = sum(
-			1
-			for line in text.split("\n")
-			if line.startswith("--------") and line.endswith("--------")
-		)
+		headings = [
+			(index, marker_title(line))
+			for index, line in enumerate(text.splitlines(), 1)
+			if marker_title(line)
+		]
 		print("Dry run for %s" % work["title"])
 		print("Target directory: %s" % book_dir.relative_to(REPO_ROOT))
-		print("Lines: %s" % len(text.split("\n")))
-		print("Detected headings: %s" % heading_count)
+		print("Lines: %s" % len(text.splitlines()))
+		preview(source_excerpt, text)
+		print("Detected headings: %s" % len(headings))
+		for line_number, title in headings:
+			print("  %5d  %s" % (line_number, title))
+		if args.write_data:
+			print("Would add %s to data.json" % work["title"])
 		if warnings:
 			print("Warnings:")
 			for warning in warnings:
 				print("- %s" % warning)
 		return
 
+	# A text refresh leaves the existing image in place. Keep its attribution.
+	cover = None
+	record = book_dir / "source.json"
+	if (book_dir / "cover.jpg").is_file() and record.is_file():
+		try:
+			metadata = json.loads(record.read_text(encoding="utf-8"))
+		except ValueError as error:
+			raise SystemExit("Could not read %s: %s" % (record, error)) from error
+		if not isinstance(metadata, dict):
+			raise SystemExit("Expected an object in %s." % record)
+		cover = metadata.get("cover")
 	book_dir.mkdir(parents=True, exist_ok=True)
 	(book_dir / "text.txt").write_text(text, encoding="utf-8")
 	if DEFAULT_COVER.exists() and not (book_dir / "cover.jpg").exists():
 		shutil.copyfile(DEFAULT_COVER, book_dir / "cover.jpg")
-	write_source_metadata(book_dir, work, source_url, args.line_width, warnings)
+	write_source_metadata(book_dir, work, source_url, args.line_width, warnings, cover)
 
 	if args.write_data:
 		update_data_json(work)

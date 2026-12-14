@@ -1,141 +1,138 @@
 # The Hypertext Library
 
-The Hypertext Library is a static site for reading classic books
-hypertextually. Every rendered word is clickable: click a word to search for
-other occurrences throughout the book, or Alt+click to try the built-in
-dictionary lookup.
+[The Hypertext Library](https://hypertextlibrary.com/) is a static reading site
+for 42 classic works. Click any word to see it in other passages, or follow a
+featured word trail from the library.
 
-The site is configured for GitHub Pages at
-[hypertextlibrary.com](http://hypertextlibrary.com/).
+## Try it
 
-## Build
+- Choose **Full text** and search for `great fish to swallow up Jonah`. Pin
+  *Moby-Dick*, then compare it with the Bible. Step through the passages in
+  either book and copy a link to the pair.
+- In a book, search for a word or phrase. **+ Compare** adds a second term.
+  Use the chapter map or list to jump between matches. **Through this page**
+  limits results to your reading position. After a detour, return to your
+  place or choose **Read from here**.
+- Select text to highlight, annotate, search, or copy a passage link.
+  Alt/Option-click a word or choose **Define** for the built-in dictionary.
+  **Aa** adjusts text size and spacing. **Focus** hides distractions.
+- Use the left and right arrows to turn pages, `/` to search, `[` and `]` to
+  step through matches, and Escape to leave focus mode. When a word has
+  keyboard focus, the arrows move between words.
 
-Run the generator from the repository root:
+For library books, reading progress, bookmarks, notes, highlights and saved
+trails stay in this browser. **My collection** groups saved items across books.
+Clearing site data removes them. Shared links can include the search terms and
+passage coordinates. They leave out your notes.
+
+On the public site the existing Umami counter records a page view without
+search parameters. A book view can count three milestones once each when
+a search yields a passage, a second distinct passage opens and reading
+resumes. The events omit the terms, text, source positions and notes.
+The private file reader loads no analytics script.
+
+**Open a text** at `/local/` reads a plain text or Markdown file in the tab.
+Choose the line-break option for poetry. The file stays on your device. Closing
+or reloading the tab clears the text and its notes.
+
+## Build and test
+
+Run from the repository root. The generator uses Python 3 and its standard
+library. Serve the site over HTTP so the search worker and dictionary can load
+their files.
 
 ```bash
 python3 utils/generator.py
+python3 -m http.server 8262 --bind 127.0.0.1
 ```
 
-The generator reads `data.json`, validates each listed book's files, and
-rewrites the generated library and book pages.
-
-## Local Development
-
-Serve the repository root as static files:
+Open [the library](http://127.0.0.1:8262/), [Alice](http://127.0.0.1:8262/alice/)
+or [the private reader](http://127.0.0.1:8262/local/). In a second terminal,
+check generated files without writing them and run the Python and Node tests.
 
 ```bash
-python3 -m http.server 8000
+python3 utils/generator.py --check
+python3 -m unittest discover -s tests
+node --test tests/*.test.js
 ```
 
-Then open `http://localhost:8000/`.
+The browser suite also needs the running server, Playwright available to Node
+and a locally installed Chrome.
 
-## Source Files
+```bash
+SITE_URL=http://127.0.0.1:8262/ node tests/browser.cjs
+```
 
-- `data.json` stores the book metadata.
-- `template/library.html` generates `index.html`.
-- `template/template.html` generates each book's `index.html`.
-- `template/raw_text.js` generates each book's `raw_text.js`.
-- `books/<uniquename>/text.txt` stores the formatted source text for a book.
-- `books/<uniquename>/cover.jpg` stores the book cover.
-- `<uniquename>/index.html`, `<uniquename>/raw_text.js`, and
-  `<uniquename>/cover.jpg` are generated reader assets for clean URLs.
-- `js/book-page-search.js` powers reader pagination, search, highlighting,
-  chapter navigation, and dictionary lookup.
-- `js/index.js` powers library-page filtering and theme toggling.
-- `css/light.css` and `css/dark.css` are the reader themes.
+## What to edit
 
-## Generated Files
+- `data.json` lists each work's `title`, `author` and unique directory name
+  (`uniquename`). Optional `sort_author` controls shelving. Set `verse` to
+  `true` to preserve line breaks.
+- `books/<uniquename>/` holds `text.txt`, `cover.jpg` and, where available,
+  `source.json` for edition and cover details and `chapters.json` for navigation.
+- `template/`, the shared scripts in `js/` and styles in `css/` control the
+  library and readers. `js/text-engine.js` provides the same matching rules
+  to readers and the library search worker. Phrase searches ignore case and
+  can cross wrapped prose lines within a paragraph.
+- `dictionary/dictionary.txt` and `dictionary/parse.py` supply the definitions.
 
-Do not hand-edit generated files unless you are intentionally inspecting output.
-Edit the source files above and run `python3 utils/generator.py`.
+Regenerate and include the changed output with source changes for GitHub Pages.
+The generator writes `index.html`, redirects at `books/index.html` and
+`placeholder.html`, the private reader in `local/`, each work's
+`index.html`, `raw_text.js` and `cover.jpg`,
+`js/books.js`, `js/word-index.json` and `dictionary/letters/*.json`.
 
-Generated files include:
+## Add or review a book
 
-- `books/index.html`
-- `js/books.js`
-- `index.html`
-- `<uniquename>/index.html`
-- `<uniquename>/raw_text.js`
-- `<uniquename>/cover.jpg`
-
-## Adding A Book
-
-1. Add an entry to `data.json` under `books` with `title`, `author`, and
-   `uniquename`.
-2. Create `books/<uniquename>/`.
-3. Save formatted public-domain text as `books/<uniquename>/text.txt`.
-4. Keep source text lines roughly 75 characters or shorter. You can wrap text
-   with:
-
-   ```bash
-   python3 utils/wrap.py < raw.txt > books/<uniquename>/text.txt
-   ```
-
-5. Format chapter titles like this:
-
-   ```text
-   -------- Chapter Title --------
-   ```
-
-6. Add a cover image at `books/<uniquename>/cover.jpg`.
-7. Run `python3 utils/generator.py`.
-8. Test the generated page in a browser.
-
-## Ingesting Project Gutenberg Texts
-
-The repo has a candidate queue of Project Gutenberg works in
-`ingestion_candidates.json`. List importable candidates with:
+Check the edition, translation and cover against [the content review](CONTENT_REVIEW.md).
+All current entries in `ingestion_candidates.json` are already in the library.
+Preview an existing text without downloading or writing anything.
 
 ```bash
 python3 utils/ingest_gutenberg.py --list-candidates
+python3 utils/ingest_gutenberg.py dracula --source-file books/dracula/text.txt --dry-run
 ```
 
-Import one candidate into `books/<uniquename>/` for review:
+For a new candidate, add its record to the manifest and replace `new_work`
+below with its slug. Use lowercase letters, digits, underscores and hyphens.
+Start with a letter or digit and avoid the reserved names in `utils/validation.py`.
 
 ```bash
-python3 utils/ingest_gutenberg.py dracula
+python3 utils/ingest_gutenberg.py new_work --dry-run
+python3 utils/ingest_gutenberg.py new_work
+python3 utils/fetch_openlibrary_covers.py new_work --dry-run
 ```
 
-The importer downloads the UTF-8 plain text, strips Project Gutenberg
-boilerplate, normalizes likely chapter headings to the reader's
-`-------- Chapter --------` shape, wraps long lines, copies the generic source
-cover, and writes `source.json` provenance beside `text.txt`.
+The importer strips Gutenberg boilerplate, wraps prose, marks likely headings
+and creates a placeholder cover and source record. Use `--verse` to preserve
+poetic line breaks. A dry run prints the source and formatted excerpts side
+by side. Review the text, heading
+line numbers and warnings. Use `--start-regex` and `--end-regex` for custom
+boundaries. Cover previews search Open Library. Omit `--dry-run` to fetch a
+matching cover and record its source. Existing custom covers require `--force`.
 
-Use `--dry-run` to check the downloader and formatter without writing files:
+For a manual edition, create the book directory, files and catalog record
+directly. Use UTF-8 text with prose wrapped around 73 characters. The
+`utils/chapterize.py` and `utils/wrap.py` stdin filters share the import rules.
 
-```bash
-python3 utils/ingest_gutenberg.py dracula --dry-run
+### Chapter corrections
+
+Use `-------- Chapter Title --------` in new texts. For existing editions,
+preserve source lines so passage links keep working. An optional
+`chapters.json` replaces the complete list of detected headings. For example,
+a title split over two lines can be represented like this.
+
+```json
+[
+  {"line": 1, "title": "Preface"},
+  {"line": 20, "title": "Chapter I. The Arrival", "skip": 2}
+]
 ```
 
-Review the imported `text.txt` before publishing. When it looks good, add it to
-`data.json` and regenerate:
+Keep entries sorted by one-based source line. `skip` counts the source lines
+replaced by that title, including the first. It defaults to 1. Use 0 to add a
+heading while keeping all text. Recheck the list after any text changes.
 
-```bash
-python3 utils/ingest_gutenberg.py dracula --data-only
-python3 utils/generator.py
-```
-
-For texts whose title page, contents, or appendices need a cleaner boundary, use
-`--start-regex` or `--end-regex` during import.
-
-Imported books start with the generic `graphics/book.jpg` cover. Replace those
-placeholder covers from Open Library with:
-
-```bash
-python3 utils/fetch_openlibrary_covers.py
-python3 utils/generator.py
-```
-
-The cover fetcher only targets books with `source.json` by default, skips
-non-placeholder covers unless `--force` is passed, and records the Open Library
-cover URL in each book's `source.json`.
-
-## Content Policy
-
-Only add books that are safe to redistribute from this US-hosted GitHub Pages
-site. Public-domain status is territorial, so verify the specific edition and
-jurisdiction before adding or redeploying a text.
-
-## Future Features
-
-See `IMPROVEMENT_IDEAS.md` for the current revival roadmap and feature backlog.
+For a reviewed import, run `python3 utils/ingest_gutenberg.py new_work --data-only`
+to append it to `data.json`. Regenerate, run the checks and inspect the reader.
+See [remaining work](IMPROVEMENT_IDEAS.md) for editorial and feature ideas.

@@ -1,0 +1,75 @@
+"""Catch drifting source line numbers, missing prose and repeated contents headings."""
+
+import json
+import re
+import unittest
+from collections import Counter
+from pathlib import Path
+
+from utils.ingest_gutenberg import marker_title
+
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def sections(slug, lines):
+    overrides = ROOT / "books" / slug / "chapters.json"
+    if overrides.exists():
+        return json.loads(overrides.read_text(encoding="utf-8"))
+    return [
+        {"line": number, "title": marker_title(line)}
+        for number, line in enumerate(lines, 1) if marker_title(line)
+    ]
+
+
+def words(text):
+    # Some chapter title pages in Monte Cristo include image IDs such as 20009m.
+    return Counter(w for w in re.findall(r"[^\W_]+", text.casefold()) if not re.fullmatch(r"\d+m", w))
+
+
+class ContentTests(unittest.TestCase):
+    def test_all_sections_keep_the_source_words_and_have_body_text(self):
+        # These labels correct misprints without shifting existing line links.
+        corrections = {
+            ("tom_sawyer", 5972): ("xvi", "xxvi"),
+            ("treasure_island", 3540): ("xxvii", "xvii"),
+            ("bible", 98102): ("devine", "divine"),
+            ("leaves_of_grass", 17969): ("bookxxxv", "xxxv"),
+        }
+        for work in json.loads((ROOT / "data.json").read_text(encoding="utf-8"))["books"]:
+            slug = work["uniquename"]
+            lines = (ROOT / "books" / slug / "text.txt").read_text(encoding="utf-8").splitlines()
+            chapters = sections(slug, lines)
+            with self.subTest(slug=slug):
+                self.assertTrue(chapters)
+                for index, chapter in enumerate(chapters):
+                    number = chapter["line"]
+                    start = number - 1
+                    body = start + chapter.get("skip", 1)
+                    end = chapters[index + 1]["line"] - 1 if index + 1 < len(chapters) else len(lines)
+                    self.assertTrue(lines[start].strip(), number)
+                    self.assertTrue(any(line.strip() for line in lines[body:end]), number)
+                    source = words(" ".join(lines[start:body]))
+                    title = words(chapter["title"])
+                    if (slug, number) in corrections:
+                        old, new = corrections[slug, number]
+                        self.assertIn(new, title)
+                        del source[old]
+                    self.assertFalse(source - title, (number, chapter["title"], source - title))
+
+    def test_numbered_sequences_and_front_matter(self):
+        def titles(slug):
+            return [chapter["title"] for chapter in sections(slug, [])]
+
+        moby = [int(t.split(":")[0].split()[1]) for t in titles("moby_dick") if t.startswith("Chapter ")]
+        self.assertEqual(moby, list(range(1, 136)))
+        for slug, count in (("dracula", 27), ("anne_of_green_gables", 38), ("the_jungle", 31)):
+            numbered = [t for t in titles(slug) if t.startswith("Chapter ")]
+            self.assertEqual(len(set(numbered)), count, slug)
+            self.assertEqual(len(numbered), count, slug)
+        self.assertEqual(len(titles("bible")), 66)
+        self.assertEqual(len(titles("leaves_of_grass")), 35)
+        self.assertTrue(any("Ecclesiastes" in title for title in titles("bible")))
+        self.assertEqual(titles("being_earnest")[-3:], ["First Act", "Second Act", "Third Act"])
+        for slug, expected in (("scarlet_letter", 24), ("souls_of_black_folk", 14)):
+            self.assertEqual(sum(bool(re.match(r"^[IVX]+\. ", t)) for t in titles(slug)), expected)

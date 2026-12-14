@@ -1,14 +1,14 @@
+"""Wrap stdin without breaking chapter markers or splitting long words."""
+
 import sys
 
-chars_per_line = 73 # this can change. 73 works well with the html
+if __package__:
+    from .ingest_gutenberg import DEFAULT_LINE_WIDTH, wrap_text
+else:
+    from ingest_gutenberg import DEFAULT_LINE_WIDTH, wrap_text
 
-for line in sys.stdin:
-	while len(line.rstrip("\n")) > chars_per_line:
-		delim = chars_per_line
-		while delim > 0 and line[delim] != " ":
-			delim -= 1
-		if delim == 0:
-			delim = chars_per_line
-		sys.stdout.write(line[:delim].rstrip() + "\n")
-		line = line[delim:].lstrip()
-	sys.stdout.write(line)
+
+if __name__ == "__main__":
+    source = sys.stdin.read()
+    if source:
+        sys.stdout.write(wrap_text(source, DEFAULT_LINE_WIDTH))

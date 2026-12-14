@@ -44,7 +44,6 @@ body[data-page="reader"] {
 
 .site-header {
     border-bottom-color: rgba(56, 52, 46, 0.88);
-    background: rgba(24, 23, 21, 0.92);
 }
 
 .brand__mark {
@@ -63,55 +62,7 @@ body[data-page="reader"] {
     color: #181715;
 }
 
-.library-hero__panel,
 .book-card__link,
-.reader-pane,
-.search-pane,
 .dialog {
     background: var(--surface-card);
-}
-
-.page-text {
-    background:
-        linear-gradient(90deg, rgba(213, 138, 111, 0.08), rgba(31, 30, 27, 0) 18px),
-        var(--surface-soft);
-}
-
-.cover-panel,
-.results-shell,
-.chapter-list {
-    background: var(--surface-soft);
-}
-
-.result-table tr:hover td,
-.chapter-dropdown:hover {
-    background: var(--surface-card);
-}
-
-mark,
-.searched-word {
-    background: rgba(232, 165, 90, 0.28);
-    color: var(--ink);
-}
-
-.se-pre-con {
-    background-color: var(--canvas);
-}
-
-@media (max-width: 900px) {
-    .search-sheet-backdrop {
-        background: rgba(0, 0, 0, 0.56);
-    }
-
-    .mobile-reader-toolbar {
-        border-color: rgba(56, 52, 46, 0.9);
-        background: rgba(24, 23, 21, 0.94);
-        box-shadow: 0 12px 34px rgba(0, 0, 0, 0.36);
-    }
-}
-
-@media (max-width: 640px) {
-    body[data-page="library"] .library-controls {
-        background: rgba(24, 23, 21, 0.94);
-    }
 }

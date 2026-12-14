@@ -133,7 +133,8 @@
 		{
 			"title": "The Souls of Black Folk",
 			"author": "W. E. B. Du Bois",
-			"uniquename": "souls_of_black_folk"
+			"uniquename": "souls_of_black_folk",
+			"sort_author": "Du Bois"
 		},
 		{
 			"title": "The Call of the Wild",
@@ -198,7 +199,8 @@
 		{
 			"title": "Leaves of Grass",
 			"author": "Walt Whitman",
-			"uniquename": "leaves_of_grass"
+			"uniquename": "leaves_of_grass",
+			"verse": true
 		},
 		{
 			"title": "The Iliad",

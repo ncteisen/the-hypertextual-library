@@ -1,1 +1,1 @@
-raw_text = String.raw`{text}`;
+var raw_text = {text};
