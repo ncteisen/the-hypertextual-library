@@ -89,7 +89,7 @@ body:has(dialog[open]) { overflow: hidden; }
     letter-spacing: -.013em;
     text-wrap: pretty;
 }
-#trail-link:hover .trail-action { text-decoration: underline; text-underline-offset: 4px; }
+#trail-link:hover #trail-cta { text-decoration: underline; text-underline-offset: 4px; }
 #trail-link:hover mark { background: color-mix(in srgb, var(--accent-amber) 55%, transparent); }
 #trail-quote mark { text-wrap: balance; }
 #trail-quote mark.short-phrase { white-space: nowrap; }
