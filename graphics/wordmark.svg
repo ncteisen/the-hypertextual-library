@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 604 182" width="604" height="182">
+    <title>The Hypertext Library</title>
+    <style>
+        svg { fill: #141413; }
+        .accent { fill: #92452d; }
+        @media (prefers-color-scheme: dark) {
+            svg { fill: #faf9f5; }
+            .accent { fill: #f0b49d; }
+        }
+    </style>
+
+    <!-- The -->
+    <g transform="translate(210 0)">
+        <path d="M16 12 C8 10 1 10 -2 15 C4 12 6 20 0 20 C-9 20 -5 3 11 5 Q27 10 32 3 L34 4 Q31 13 23 13 L16 36 Q15 39 22 38 L21 40 H2 L3 38 Q8 38 9 35 Z"/>
+        <path transform="translate(3)" d="M26 40 L36 10 Q37 7 32 8 L33 6 Q40 5 45 3 L37 27 C45 13 57 12 53 23 L48 35 Q47 39 53 32 L54 33 C49 43 38 43 42 34 L46 23 C49 15 37 26 33 40 Z"/>
+        <path transform="translate(5)" fill-rule="evenodd" d="M61 31 C61 39 68 37 73 32 L74 33 C63 47 50 40 55 27 C59 16 77 10 76 20 Q75 28 61 31 Z M61 29 C70 26 73 15 68 19 Q64 21 61 29Z"/>
+    </g>
+    <g class="accent">
+        <path id="rule" d="M128 28 C149 27 192 9 198 24 C201 32 187 33 189 26 Q192 21 195 26 C197 16 162 28 128 28Z M141 32 Q175 24 181 29 Q173 38 153 34 Q168 33 173 30 Q161 29 141 32Z"/>
+        <use href="#rule" transform="translate(500) scale(-1 1)"/>
+    </g>
+
+    <!-- Hypertext -->
+    <g transform="scale(.92 1)">
+        <path d="M36 24 C19 19 6 30 12 42 C13 36 18 34 23 37 C31 42 26 53 17 53 C9 53 3 46 3 37 C3 21 18 10 37 13 C50 15 58 20 72 13 L74 16 Q69 23 59 26 V64 C70 65 81 60 90 54 V34 Q90 24 77 24 L77 20 Q99 18 121 9 L123 13 Q112 18 112 33 V102 Q112 115 126 116 V120 H77 V116 Q90 115 90 103 V60 C81 69 70 73 59 74 V103 Q59 115 71 116 V120 H20 V116 Q36 115 36 102 V73 C23 71 13 77 11 88 L8 87 C6 72 18 61 36 62 Z"/>
+        <path fill-rule="evenodd" d="M121 53 Q143 54 162 53 V57 Q153 58 157 68 L170 98 L181 68 Q185 58 173 57 V53 H198 V57 Q191 58 187 69 L164 127 C150 163 130 180 94 180 C54 180 47 157 29 154 C15 152 7 152 0 142 Q9 144 17 140 Q30 133 42 143 Q47 130 64 130 Q77 131 85 127 C80 140 64 145 60 150 C54 159 125 181 152 135 L158 123 L131 65 Q128 58 121 57 Z M47 146 Q54 130 75 133 Q56 134 47 146 Z M11 146 Q25 140 36 147 Q27 138 11 146Z M52 158 Q82 183 124 170 Q83 187 52 158 Z"/>
+        <path transform="translate(201) scale(.94 1)" fill-rule="evenodd" d="M0 157 V153 Q10 152 10 140 V74 Q10 64 0 64 V60 L28 51 H31 V63 Q40 51 53 51 C70 51 81 65 81 84 C81 107 65 122 46 122 Q38 122 31 119 V140 Q31 152 46 153 V157 Z M31 69 V97 C31 110 37 117 45 117 C55 117 59 104 59 87 C59 69 53 61 45 61 Q37 61 31 69Z"/>
+        <path id="e" transform="translate(282)" fill-rule="evenodd" d="M60 82 H21 C21 99 30 110 43 110 Q53 110 60 99 L63 101 Q55 122 33 122 C13 122 0 108 0 88 C0 67 15 51 34 51 Q59 51 60 82 Z M21 78 L41 77 Q42 56 32 56 Q22 56 21 78Z"/>
+        <path transform="translate(348) scale(.94 1)" d="M0 120 V116 Q9 116 9 106 V74 Q9 64 0 64 V60 L27 51 H30 V69 Q38 51 50 51 C59 51 63 57 63 63 C63 70 58 75 53 75 C42 75 44 65 39 66 Q34 66 30 77 V105 Q30 115 43 116 V120 Z"/>
+        <path id="t" transform="translate(411)" d="M0 57 Q17 49 26 29 H30 V53 H48 L46 60 H30 V101 Q30 111 37 111 Q43 111 48 104 L51 106 Q45 122 29 122 Q9 122 9 101 V60 H0 Z"/>
+        <use href="#e" x="182"/>
+        <path transform="translate(528) scale(.94 1)" d="M0 53 H42 V57 Q32 58 38 67 L46 79 L56 66 Q62 58 50 57 V53 H78 V57 Q69 57 62 66 L49 83 L67 109 Q72 116 79 116 V120 H36 V116 Q46 115 40 106 L31 92 L20 106 Q13 115 25 116 V120 H-3 V116 Q5 116 13 106 L28 88 L12 65 Q7 58 0 57 Z"/>
+        <use href="#t" x="194"/>
+    </g>
+
+    <!-- Library -->
+    <g class="accent" transform="translate(241 143) scale(.961 1)">
+        <path d="M0 0 H18 V1.7 Q12 2 12 6 V30 Q12 33 17 33 H20 Q27 33 30 24 L32 24.4 L29 35 H0 V33.3 Q5 33 5 29 V6 Q5 2 0 1.7Z"/>
+        <path transform="translate(57)" d="M0 0 H18 V1.7 Q12.5 2 12.5 6 V29 Q12.5 33 18 33.3 V35 H0 V33.3 Q5.5 33 5.5 29 V6 Q5.5 2 0 1.7Z"/>
+        <path transform="translate(103)" fill-rule="evenodd" d="M0 0 H17 C26 0 30 3 30 8 Q30 15 21 16.5 C28 17 33 20 33 25 C33 32 27 35 18 35 H0 V33.3 Q5 33 5 29 V6 Q5 2 0 1.7Z M12 15.5 Q23 16 23 8.5 Q23 1 12 2 Z M12 17.5 V29 Q12 33 17 33 Q25 33 25 25 Q25 17 12 17.5Z"/>
+        <path id="R" transform="translate(163)" fill-rule="evenodd" d="M0 0 H17 C26 0 32 3 32 9 Q32 16 23 18 C29 27 32 33 38 34 V35.5 Q26 36 23 30 L16 19 H12 V29 Q12 33 18 33.3 V35 H0 V33.3 Q5 33 5 29 V6 Q5 2 0 1.7Z M12 17 Q24 17 24 9 Q24 1 12 2Z"/>
+        <path transform="translate(219)" fill-rule="evenodd" d="M0 35 V33.3 Q4 33 6 28 L18 -1 H20 L33 29 Q35 33 39 33.3 V35 H21 V33.3 Q27 33 25 29 L23 23 H10 L8 29 Q6 33 12 33.3 V35 Z M11 21 H22 L16.5 8 Z"/>
+        <use href="#R" x="119"/>
+        <path transform="translate(336)" d="M0 0 H18 V1.7 Q12 2 15 6 L22 18 L29 6 Q32 2 26 1.7 V0 H39 V1.7 Q35 2 32 6 L23 20 V29 Q23 33 29 33.3 V35 H10 V33.3 Q16 33 16 29 V21 L5 4 Q3 2 0 1.7Z"/>
+    </g>
+</svg>

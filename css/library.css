@@ -55,11 +55,16 @@ body:has(dialog[open]) { overflow: hidden; }
 }
 .shelf-heading h1 {
     margin: 0;
-    font: 400 clamp(48px, 7.15vw, 92px)/.98 var(--display-font);
-    letter-spacing: -.037em;
+    font: 400 clamp(26px, 4vw, 48px)/1.1 var(--display-font);
     color: var(--ink);
 }
-.shelf-heading em { display: block; font-weight: 400; color: var(--action); }
+.shelf-heading h1 img {
+    display: block;
+    width: min(100%, 500px);
+    height: auto;
+    color-scheme: light;
+}
+html[data-theme="dark"] .shelf-heading h1 img { color-scheme: dark; }
 .shelf-heading p {
     font-size: clamp(17px, 1.45vw, 19px);
     max-width: 32em;
@@ -80,7 +85,7 @@ body:has(dialog[open]) { overflow: hidden; }
 .trail-head .eyebrow { margin: 0; font-size: 11px; letter-spacing: .13em; text-transform: uppercase; color: var(--action); }
 .trail-navigation { gap: 6px; }
 .trail-navigation .icon-button { border-radius: 50%; background: transparent; border-color: color-mix(in srgb, var(--muted) 35%, transparent); }
-.trail-navigation .icon-button:hover { background: var(--canvas); }
+.trail-navigation .icon-button:hover, .trail-navigation .icon-button:active { background-color: var(--canvas); }
 #trail-number { font-size: 13px; color: var(--muted); margin-right: 6px; white-space: nowrap; font-variant-numeric: tabular-nums; }
 #trail-link { display: block; color: var(--ink); text-decoration: none; }
 #trail-quote {
@@ -262,7 +267,6 @@ body:has(#comparison[open]) #compare-tray { display: none; }
     .site-actions { width: auto; gap: 4px; }
     .site-actions button { padding: 0 6px; }
     .shelf-hero { gap: 24px; }
-    .shelf-heading h1 { font-size: 6.5vw; }
     .trail-action { font-size: 13px; }
     #shelves { scroll-margin-top: 14px; }
 }
@@ -280,8 +284,6 @@ body:has(#comparison[open]) #compare-tray { display: none; }
     .site-actions > * { min-height: 44px; }
     .site-actions button { padding: 0 4px; }
     .shelf-hero { grid-template-columns: minmax(0,1fr); margin: 30px 0; gap: 22px; }
-    .shelf-heading h1 { font-size: clamp(40px, 8.6vw, 64px); line-height: 1.03; }
-    .shelf-heading em { display: inline; }
     .shelf-heading p { margin-top: 12px; font-size: 16px; }
     .shelf-trail { padding: 14px 20px 18px; }
     #trail-quote { font-size: 21px; margin: 9px 0 14px; }
@@ -300,22 +302,41 @@ body:has(#comparison[open]) #compare-tray { display: none; }
     .site-actions .button { padding: 0 9px; }
     .site-actions button { padding: 0; }
     .shelf-hero { margin-top: 16px; }
-    .shelf-heading h1 { font-size: 11.4vw; }
-    .shelf-trail { padding: 10px 15px 14px; }
-    .trail-head .eyebrow { font-size: 10px; letter-spacing: .09em; }
-    #trail-quote { font-size: 18px; }
-    .trail-details { gap: 8px; padding-top: 12px; }
-    .trail-credit cite, .trail-credit, .trail-action { font-size: 12px; }
-    .trail-details img { width: 32px; }
+    .shelf-trail { padding: 10px clamp(14px, 4.5vw, 20px) 16px; }
+    .trail-head .eyebrow { letter-spacing: .08em; }
+    .trail-navigation { gap: 0; margin-right: -5px; }
+    /* Inset the circles while keeping the full 44px touch targets. */
+    .trail-navigation .icon-button {
+        border: 5px solid transparent;
+        background-clip: padding-box;
+        box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--muted) 35%, transparent);
+        -webkit-tap-highlight-color: transparent;
+    }
+    #trail-quote {
+        margin: 7px 0 16px;
+        font-size: clamp(18px, 5vw, 20px);
+        text-align: center;
+        text-wrap: balance;
+        min-height: 3lh;
+        align-content: center;
+    }
+    .trail-details {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr) auto;
+        gap: 3px 12px;
+        padding-top: 14px;
+        line-height: 1.35;
+    }
+    .trail-details img { grid-row: 1 / span 2; width: 42px; }
+    .trail-credit { gap: 2px; font-size: 12px; text-wrap: balance; }
+    .trail-action { display: contents; text-align: left; }
+    .trail-action span:last-child { grid-column: 3; grid-row: 1 / span 2; font-size: 21px; }
     #compare-tray { padding: 10px; gap: 8px; font-size: 13px; }
     .saved-row { display: block; padding-bottom: 6px; }
     #comparison .dialog__footer { flex-wrap: wrap; gap: 8px; }
     #comparison .dialog__footer .button { width: auto; }
 }
 @media (max-width: 390px) {
-    .trail-navigation { gap: 3px; }
-    .trail-action { max-width: 112px; }
-    .trail-credit { flex: 1; }
     .site-actions { gap: 8px; }
     #shelf-submit { padding: 8px 10px; }
     .shelf-input svg { display: none; }
@@ -326,7 +347,7 @@ body:has(#comparison[open]) #compare-tray { display: none; }
     body[data-page="library"] .dialog__header h2 { font-size: 21px; }
     .dialog__header, .dialog__footer { padding: 9px 12px; gap: 8px; }
     .compare-book h3 { font-size: 20px; }
-    .trail-head .eyebrow { letter-spacing: .04em; }
-    #trail-number { margin-right: 0; }
-    .trail-action { max-width: 91px; }
+    .shelf-trail { padding-inline: 14px; }
+    .trail-head .eyebrow { font-size: 10px; letter-spacing: .04em; }
+    .trail-credit cite { font-size: 13px; }
 }
