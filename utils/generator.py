@@ -8,6 +8,7 @@ import sys
 from collections import defaultdict
 from html import escape
 from pathlib import Path
+from textwrap import indent
 from urllib.parse import urlparse
 
 if __package__:
@@ -158,6 +159,11 @@ def build(root):
     reader = read(root / "template/template.html")
     raw = read(root / "template/raw_text.js")
     library = read(root / "template/library.html")
+    preview = read(root / "template/preview.html").strip()
+    illustrations = read_json(root / "graphics/previews.json")
+    if not isinstance(illustrations, dict):
+        raise ValueError("graphics/previews.json must map book names to illustrations")
+    origin = "https://" + read(root / "CNAME").strip()
     cards = []
     index = defaultdict(list)
     files = {}
@@ -165,9 +171,37 @@ def build(root):
     def put(path, value):
         files[root / path] = value.encode("utf-8") if isinstance(value, str) else value
 
+    def link_preview(book=None):
+        # Messages reads the initial HTML. A fixed og:url would strip passage
+        # coordinates and library searches from Apple's resolved preview URL.
+        image = "graphics/library.jpg"
+        alt = "A white whale leaps from the pages of an open book between library shelves."
+        title = "The Hypertext Library"
+        description = ("Read classic books and trace words and phrases from one passage to the next. "
+                       "Search across the library, compare passages, and keep notes on your device.")
+        if book:
+            slug = book["uniquename"]
+            title = f'{book["title"]} · {book["author"]}'
+            description = f'Read {book["title"]} by {book["author"]}. Follow any word from one passage to the next.'
+            if slug in illustrations:
+                image = f"graphics/previews/{slug}.jpg"
+                artwork = illustrations[slug]
+                alt = artwork.get("alt") if isinstance(artwork, dict) else None
+                if not isinstance(alt, str) or not alt.strip():
+                    raise ValueError(f"graphics/previews.json needs alt text for {slug}")
+        if not (root / image).is_file() or not (root / image).stat().st_size:
+            raise ValueError(f"Missing or empty preview image: {image}")
+        tags = preview.format(
+            origin=escape(origin), kind="book" if book else "website",
+            title=escape(title), description=escape(description), image=image,
+            alt=escape(alt), prefix="../" if book else "",
+        )
+        return "\n" + indent(tags, "    " if book else "        ")
+
     def render(book, local=False):
         html = reader.format(
             title=escape(book["title"]), author=escape(book["author"]),
+            preview='' if local else link_preview(book),
             metadata=to_json(book), asset_prefix="../", library_href="../",
             raw_script='' if local else '<script defer src="raw_text.js"></script>',
             local="true" if local else "false",
@@ -189,7 +223,8 @@ def build(root):
 
     put("local/index.html", render({"uniquename": "local", "author": "Private reading",
                                     "title": "Open a text file"}, local=True))
-    put("index.html", library.format(book_list="\n".join(cards), type="books", asset_prefix="", analytics=ANALYTICS))
+    put("index.html", library.format(book_list="\n".join(cards), type="books", asset_prefix="",
+                                     preview=link_preview(), analytics=ANALYTICS))
     put("books/index.html", REDIRECT.format(home="../"))
     put("placeholder.html", REDIRECT.format(home="./"))
     put("js/books.js", "var book_list = " + to_json([w[0] for w in works]) + ";\n")

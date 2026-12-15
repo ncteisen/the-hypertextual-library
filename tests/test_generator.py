@@ -27,6 +27,12 @@ class GeneratorTests(unittest.TestCase):
         self.addCleanup(temporary.cleanup)
         self.root = Path(temporary.name)
         shutil.copytree(ROOT / "template", self.root / "template")
+        (self.root / "CNAME").write_text("books.example.org\n", encoding="utf-8")
+        graphics = self.root / "graphics"
+        (graphics / "previews").mkdir(parents=True)
+        (graphics / "library.jpg").write_bytes(b"library preview")
+        (graphics / "previews/a.jpg").write_bytes(b"book preview")
+        write_json(graphics / "previews.json", {"a": {"alt": 'A "bright" sun & clouds'}})
         dictionary = self.root / "dictionary"
         dictionary.mkdir()
         (dictionary / "dictionary.txt").write_text("BIRD\nDefn: An animal.\n", encoding="utf-8")
@@ -81,6 +87,34 @@ class GeneratorTests(unittest.TestCase):
         self.assertIn('data-local="true"', local)
         self.assertNotIn("raw_text.js", local)
         self.assertNotRegex(local, r'(?:src|href)="https?://')
+
+    def test_link_previews_are_static_escaped_and_preserve_deep_links(self):
+        files = generator.build(self.root)
+        for page, image, title in [
+            ("index.html", "library", "The Hypertext Library"),
+            ("a/index.html", "previews/a", "A &amp; B &lt;/script&gt; “Book” · N. O&#x27;Neil"),
+            ("z/index.html", "library", "Café · Z. Able"),
+        ]:
+            with self.subTest(page=page):
+                head = files[self.root / page].decode().split("</head>")[0]
+                self.assertIn(f'property="og:title" content="{title}"', head)
+                self.assertIn(f'property="og:image" content="https://books.example.org/graphics/{image}.jpg"', head)
+                self.assertIn('rel="apple-touch-icon"', head)
+                self.assertNotIn('property="og:url"', head)
+        self.assertIn('content="A &quot;bright&quot; sun &amp; clouds"', files[self.root / "a/index.html"].decode())
+        local = files[self.root / "local/index.html"].decode()
+        self.assertNotIn('property="og:', local)
+        self.assertNotIn("books.example.org", local)
+
+    def test_registered_illustration_needs_an_exported_image(self):
+        (self.root / "graphics/previews/a.jpg").unlink()
+        with self.assertRaisesRegex(ValueError, "graphics/previews/a.jpg"):
+            generator.build(self.root)
+
+    def test_preview_art_needs_alt_text(self):
+        write_json(self.root / "graphics/previews.json", {"a": {"alt": " "}})
+        with self.assertRaisesRegex(ValueError, "alt text for a"):
+            generator.build(self.root)
 
     def test_word_index_uses_the_same_order_as_the_catalogue(self):
         files = generator.build(self.root)

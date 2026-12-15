@@ -89,6 +89,20 @@ The generator writes `index.html`, redirects at `books/index.html` and
 `index.html`, `raw_text.js` and `cover.jpg`,
 `js/books.js`, `js/word-index.json` and `dictionary/letters/*.json`.
 
+### Link previews
+
+The generator uses `CNAME` and `template/preview.html` to put Open Graph tags
+in the public pages. A passage uses its book's illustration. Keep `og:url`
+unset so Apple preserves the passage or comparison parameters. New books
+default to the library illustration in `graphics/library.jpg`.
+
+To add or refresh a book preview, set its `alt` text in `graphics/previews.json`.
+The optional `position` is the vertical CSS percentage for framing the cover
+art, from 0 at the top to 100 at the bottom. With the browser test tools
+installed, run `node utils/preview-images.cjs alice` with the book's slug.
+Check that the 1200 × 800 JPEG in `graphics/previews/` shows the illustration
+without the lettering. Include that file and rerun `python3 utils/generator.py`.
+
 ## Add or review a book
 
 Check the edition, translation and cover against [the content review](CONTENT_REVIEW.md).
