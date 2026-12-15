@@ -91,6 +91,34 @@ button svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke
 #page-text p { margin: 0 0 1.1em; text-wrap: pretty; }
 #page-text.verse p { white-space: pre-wrap; text-wrap: wrap; }
 #page-text .section-break { text-align: center; color: var(--muted); word-spacing: .65em; }
+#page-text .illustration-caption { font-size: .88em; font-style: italic; color: var(--muted); text-align: center; }
+#page-text .column-row { margin-bottom: 0; padding: .3em 0; border-bottom: 1px solid var(--hairline); }
+#page-text .column-row:has(+ p:not(.column-row)) { margin-bottom: 1.1em; }
+.column-row .reader-line { display: flex; align-items: baseline; justify-content: space-between; gap: .75em; line-height: 1.45; }
+.column-row .reader-line > :last-child { flex: none; max-width: 55%; text-align: right; font-variant-numeric: tabular-nums; }
+.verse-number { color: var(--muted); font: 500 .74em/1 var(--ui-font); font-variant-numeric: tabular-nums; }
+#page-text .contents-heading { margin: 1.2em 0 .4em; font-weight: 600; color: var(--ink); text-wrap: balance; }
+#page-text .contents-heading:first-child, #page-text .contents-heading + .contents-heading { margin-top: 0; }
+#page-text .contents-row {
+    display: flex; gap: .75em; align-items: baseline;
+    margin: 0; padding: .32em 0; border-bottom: 1px solid var(--hairline);
+}
+.contents-text { flex: 1; min-width: 0; line-height: 1.45; }
+.contents-numbered { position: relative; padding-left: 8.65em; }
+.contents-text.short-label { padding-left: 4.25em; }
+.contents-label {
+    position: absolute; left: 0; top: .3em; font-size: .73em;
+    letter-spacing: .035em; text-transform: uppercase; color: var(--muted);
+}
+button.contents-jump {
+    font-size: .78em; font-variant-numeric: tabular-nums; white-space: nowrap;
+    min-width: max(44px, 3em); text-align: right; padding-right: 4px;
+}
+@media (max-width: 560px) {
+    .contents-numbered, .contents-text.short-label { padding-left: 0; }
+    .contents-label { display: block; position: static; margin-bottom: .15em; }
+    button.contents-jump { align-self: stretch; }
+}
 .result-word { color: inherit; cursor: pointer; -webkit-user-select: text; user-select: text; }
 .result-word:hover { text-underline-offset: .15em; color: var(--action); }
 .reader-line, mark { scroll-margin-block: 100px; }

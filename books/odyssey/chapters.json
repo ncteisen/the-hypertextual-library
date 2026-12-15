@@ -1,5 +1,6 @@
 [
-  {"line": 13, "title": "Contents"},
+  {"line": 13, "title": "Contents", "contents": true},
+  {"line": 45, "title": "Dedication", "skip": 0},
   {"line": 53, "title": "Preface to First Edition"},
   {"line": 268, "title": "Preface to Second Edition"},
   {"line": 342, "title": "Book I"},

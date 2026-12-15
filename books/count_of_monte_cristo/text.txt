@@ -222,7 +222,7 @@ the owner.
 “And how did this misfortune occur?” inquired the latter, resuming the
 interrupted conversation.
 
-0023m
+
 
 
 
@@ -290,7 +290,7 @@ the captain’s breath out of his body when he assumed the command
 without consulting anyone, and he caused us to lose a day and a half at
 the Island of Elba, instead of making for Marseilles direct.”
 
-0025m
+
 
 
 
@@ -377,7 +377,7 @@ although if it were known that you had conveyed a packet to the
 marshal, and had conversed with the emperor, it might bring you into
 trouble.”
 
-0027m
+
 
 
 
@@ -447,7 +447,7 @@ gave them.”
 to my father, though I am not the less grateful for the honor you have
 done me.”
 
-0029m
+
 
 
 
@@ -709,7 +709,7 @@ father.
 “Never mind it, for I see you once more,” said the old man; “and now
 it’s all over—everything is all right again.”
 
-0035m
+
 
 
 
@@ -775,7 +775,7 @@ Marseilles?’—‘Yes,’ says he.
 added Caderousse, “as fast as I could to have the pleasure of shaking
 hands with a friend.”
 
-0037m
+
 
 
 
@@ -860,7 +860,7 @@ followers; she particularly has them by dozens.”
 “Really?” answered Edmond, with a smile which had in it traces of
 slight uneasiness.
 
-0039m
+
 
 
 
@@ -929,7 +929,7 @@ Catalane?”
 “Over head and ears; but, unless I am much mistaken, there will be a
 storm in that quarter.”
 
-0041m
+
 
 
 
@@ -1040,7 +1040,7 @@ not this true, Fernand?”
 have been cruelly frank with me; but do you forget that it is among the
 Catalans a sacred law to intermarry?”
 
-0045m
+
 
 
 
@@ -1338,7 +1338,7 @@ arbor. “Try to stand upright, and let the lovers make love without
 interruption. See, look at Fernand, and follow his example; he is
 well-behaved!”
 
-0051m
+
 
 
 
@@ -1542,7 +1542,7 @@ Absence severs as well as death, and if the walls of a prison were
 between Edmond and Mercédès they would be as effectually separated as
 if he lay under a tombstone.”
 
-0056m
+
 
 
 
@@ -1561,7 +1561,7 @@ put Dantès in prison? he has neither robbed, nor killed, nor murdered.”
 they should put Dantès in prison; I like Dantès; Dantès, your health!”
 and he swallowed another glass of wine.
 
-0057m
+
 
 
 
@@ -1627,7 +1627,7 @@ my tools I am fit for nothing.”
 
 “Bring them here.” The waiter did as he was desired.
 
-0059m
+
 
 
 
@@ -1838,7 +1838,7 @@ in his mind a faint and unperfect recollection of the events of the
 preceding night; just as the brain retains on waking in the morning the
 dim and misty outline of a dream.
 
-0065m
+
 
 
 
@@ -1960,7 +1960,7 @@ already struck, I do not consider I have asserted too much in saying,
 that, in another hour and thirty minutes Mercédès will have become
 Madame Dantès.”
 
-0069m
+
 
 
 
@@ -2046,7 +2046,7 @@ his place.”
 “two o’clock has just struck, and you know we are expected in a quarter
 of an hour.”
 
-0071m
+
 
 
 
@@ -2118,7 +2118,7 @@ touching the health of his crew, or the value of his freight.”
 “What is the meaning of all this?” inquired Caderousse, frowningly, of
 Danglars, who had assumed an air of utter surprise.
 
-0073m
+
 
 
 
@@ -2160,7 +2160,7 @@ yourselves quite easy, my good fellows, there is some little mistake to
 clear up, that’s all, depend upon it; and very likely I may not have to
 go so far as the prison to effect that.”
 
-0075m
+
 
 
 
@@ -2331,7 +2331,7 @@ suspicious circumstance.”
 
 “And did you mention these suspicions to any person beside myself?”
 
-0079m
+
 
 
 
@@ -2406,7 +2406,7 @@ board, I will join you there ere long.”
 So saying, the worthy shipowner quitted the two allies, and proceeded
 in the direction of the Palais de Justice.
 
-0081m
+
 
 
 
@@ -2559,7 +2559,7 @@ sake, then, what would you call Robespierre? Come, come, do not strip
 the latter of his just rights to bestow them on the Corsican, who, to
 my mind, has usurped quite enough.”
 
-0085m
+
 
 
 
@@ -2640,7 +2640,7 @@ successfully conducted several public prosecutions, and brought the
 offenders to merited punishment. But we have not done with the thing
 yet.”
 
-0087m
+
 
 
 
@@ -2830,7 +2830,7 @@ will confess that they perfectly agree with what his majesty said to
 him, when he went six months ago to consult him upon the subject of
 your espousing his daughter.”
 
-0091m
+
 
 
 
@@ -2905,7 +2905,7 @@ the cabin belonging to the said Dantès on board the _Pharaon_.’”
 “But,” said Renée, “this letter, which, after all, is but an anonymous
 scrawl, is not even addressed to you, but to the king’s attorney.”
 
-0093m
+
 
 
 
@@ -3062,7 +3062,7 @@ appealed to me in vain; should he, however, be guilty, in this present
 epoch, impunity would furnish a dangerous example, and I must do my
 duty.”
 
-0097m
+
 
 
 
@@ -3127,7 +3127,7 @@ further questions, the antithesis by which orators often create a
 reputation for eloquence. When this speech was arranged, Villefort
 turned to Dantès.
 
-0099m
+
 
 
 
@@ -3289,7 +3289,7 @@ fatal letter, at which he glanced with an expression of terror.
 “No,” replied Villefort; “a faithful servant of the king does not know
 conspirators.”
 
-0103m
+
 
 
 
@@ -3354,7 +3354,7 @@ justice; what my own feeling is you already know.”
 “Oh, monsieur,” cried Dantès, “you have been rather a friend than a
 judge.”
 
-0105m
+
 
 
 
@@ -3417,7 +3417,7 @@ me, I will make my fortune. Now to the work I have in hand.” And after
 having assured himself that the prisoner was gone, the deputy procureur
 hastened to the house of his betrothed.
 
-0107m
+
 
 
 
@@ -3511,7 +3511,7 @@ Réserve, where he had that morning been so happy, and now through the
 open windows came the laughter and revelry of a ball. Dantès folded his
 hands, raised his eyes to heaven, and prayed fervently.
 
-0111m
+
 
 
 
@@ -3690,7 +3690,7 @@ tears; a lamp placed on a stool illumined the apartment faintly, and
 showed Dantès the features of his conductor, an under-jailer,
 ill-clothed, and of sullen appearance.
 
-0113m
+
 
 
 
@@ -3797,7 +3797,7 @@ you will be mad in a fortnight.”
 francs to the governor for his liberty that an abbé became mad, who was
 in this chamber before you.”
 
-0119m
+
 
 
 
@@ -3820,7 +3820,7 @@ you a hundred crowns if, the first time you go to Marseilles, you will
 seek out a young girl named Mercédès, at the Catalans, and give her two
 lines from me.”
 
-0120m
+
 
 
 
@@ -3915,7 +3915,7 @@ francs.”
 
 “Then sell out—sell out, marquis, or you will lose it all.”
 
-0123m
+
 
 
 
@@ -4004,7 +4004,7 @@ into tears, and, as Villefort strove to pass her, again addressed him.
 “But, at least, tell me where he is, that I may know whether he is
 alive or dead,” said she.
 
-0125m
+
 
 
 
@@ -4061,7 +4061,7 @@ become her husband. Villefort knew not when he should return, and
 Renée, far from pleading for Dantès, hated the man whose crime
 separated her from her lover.
 
-0127m
+
 
 
 
@@ -4323,7 +4323,7 @@ change your armorial bearings; I will give you an eagle with
 outstretched wings, holding in its claws a prey which tries in vain to
 escape, and bearing this device—_Tenax_.”
 
-0133m
+
 
 
 
@@ -4431,7 +4431,7 @@ have some interesting information to communicate.”
 “Sire, the duke is right, and I believe your majesty will think it
 equally important.”
 
-0137m
+
 
 
 
@@ -4613,7 +4613,7 @@ stammered out:
 “By the telegraph, sire.” Louis XVIII. advanced a step, and folded his
 arms over his chest as Napoleon would have done.
 
-0141m
+
 
 
 
@@ -4787,7 +4787,7 @@ least.”
 must be fatigued after so long a journey; go and rest. Of course you
 stopped at your father’s?” A feeling of faintness came over Villefort.
 
-0145m
+
 
 
 
@@ -4856,7 +4856,7 @@ He was about to begin his repast when the sound of the bell rang sharp
 and loud. The valet opened the door, and Villefort heard someone speak
 his name.
 
-0147m
+
 
 
 
@@ -4898,7 +4898,7 @@ Honor.”
 
 “It is he!” said Villefort, turning pale.
 
-0148m
+
 
 
 
@@ -4967,7 +4967,7 @@ things. But go on, what about the club in the Rue Saint-Jacques?”
 who quitted his own house at nine o’clock in the evening, was found the
 next day in the Seine.”
 
-0151m
+
 
 
 
@@ -5289,7 +5289,7 @@ it required but little to excite the populace to acts of far greater
 violence than the shouts and insults with which they assailed the
 royalists whenever they ventured abroad.
 
-0159m
+
 
 
 
@@ -5352,7 +5352,7 @@ then served Louis XVIII., and you did not show any favor—it was your
 duty; today you serve Napoleon, and you ought to protect him—it is
 equally your duty; I come, therefore, to ask what has become of him?”
 
-0161m
+
 
 
 
@@ -5558,7 +5558,7 @@ and this was now strengthened by gratitude.
 world.” These words carried a ray of hope into Fernand’s heart. Should
 Dantès not return, Mercédès might one day be his.
 
-0165m
+
 
 
 
@@ -5785,7 +5785,7 @@ only protector is removed.”
 Dantès fell on his knees, and prayed earnestly. The door closed; but
 this time a fresh inmate was left with Dantès—Hope.
 
-0173m
+
 
 
 
@@ -5886,7 +5886,7 @@ me a few words in private.”
 
 “What you ask is impossible, monsieur,” continued he, addressing Faria.
 
-0175m
+
 
 
 
@@ -5960,7 +5960,7 @@ keep it for myself. You refuse me my liberty; God will give it me.” And
 the abbé, casting away his coverlet, resumed his place, and continued
 his calculations.
 
-0177m
+
 
 
 
@@ -6168,7 +6168,7 @@ yard-arm; he would not die by what seemed an infamous death. He
 resolved to adopt the second, and began that day to carry out his
 resolve.
 
-0185m
+
 
 
 
@@ -6340,7 +6340,7 @@ would have required a screw-driver to take them off. The table and
 chair had nothing, the pail had once possessed a handle, but that had
 been removed.
 
-0189m
+
 
 
 
@@ -6401,7 +6401,7 @@ it to him or to his companion first.
 The handle of this saucepan was of iron; Dantès would have given ten
 years of his life in exchange for it.
 
-0191m
+
 
 
 
@@ -6476,7 +6476,7 @@ that I hoped my prayers had been heard. After having deprived me of my
 liberty, after having deprived me of death, after having recalled me to
 existence, my God, have pity on me, and do not let me die in despair!”
 
-0193m
+
 
 
 
@@ -6679,7 +6679,7 @@ the bottom of this passage, the depth of which it was impossible to
 measure, he saw appear, first the head, then the shoulders, and lastly
 the body of a man, who sprang lightly into his cell.
 
-0197m
+
 
 
 
@@ -6727,7 +6727,7 @@ to aid you.”
 “I made myself some; and with the exception of a file, I have all that
 are necessary,—a chisel, pincers, and lever.”
 
-0201m
+
 
 
 
@@ -6993,7 +6993,7 @@ quick anxiety; “pray, let me know what it is you have discovered?”
 occupy here, extends in the same direction as the outer gallery, does
 it not?”
 
-0207m
+
 
 
 
@@ -7059,7 +7059,7 @@ which had unconsciously been working in his mind, or rather soul; for
 there are two distinct sorts of ideas, those that proceed from the head
 and those that emanate from the heart.
 
-0209m
+
 
 
 
@@ -7231,7 +7231,7 @@ the help of his chisel, a long stone, which had doubtless been the
 hearth, beneath which was a cavity of considerable depth, serving as a
 safe depository of the articles mentioned to Dantès.
 
-0213m
+
 
 
 
@@ -7310,7 +7310,7 @@ Dantès laid the different things he had been looking at on the table,
 and stood with his head drooping on his breast, as though overwhelmed
 by the perseverance and strength of Faria’s mind.
 
-0215m
+
 
 
 
@@ -8081,7 +8081,7 @@ my throat, and I may perhaps revive.”
 
 “Help! help!” cried the abbé, “I—I—die—I——”
 
-0229m
+
 
 
 
@@ -8181,7 +8181,7 @@ it in a third attack. The physician who prepared for me the remedy I
 have twice successfully taken, was no other than the celebrated
 Cabanis, and he predicted a similar end for me.”
 
-0233m
+
 
 
 
@@ -8423,7 +8423,7 @@ cardinals, and eight other persons paid for the offices the cardinals
 held before their elevation, and thus eight hundred thousand crowns
 entered into the coffers of the speculators.
 
-0239m
+
 
 
 
@@ -8582,7 +8582,7 @@ at the same thing, and overcome by a heavy dinner I had eaten, my head
 dropped on my hands, and I fell asleep about three o’clock in the
 afternoon.
 
-0243m
+
 
 
 
@@ -8687,7 +8687,7 @@ Faria followed him with an excited look.
 “put the two fragments together, and judge for yourself.” Dantès
 obeyed, and the conjointed pieces gave the following:
 
-0245m
+
 
 
 
@@ -9027,7 +9027,7 @@ last trial, and he put the phial to the purple lips of Faria, and
 without having occasion to force open his jaws, which had remained
 extended, he poured the whole of the liquid down his throat.
 
-0255m
+
 
 
 
@@ -9085,7 +9085,7 @@ said another.
 “Oh,” added a third voice, “the shrouds of the Château d’If are not
 dear!”
 
-0257m
+
 
 
 
@@ -9157,7 +9157,7 @@ from his captivity.”
 “Wasn’t his name Faria?” inquired one of the officers who accompanied
 the governor.
 
-0259m
+
 
 
 
@@ -9313,7 +9313,7 @@ he meant to open the sack from top to bottom, and, profiting by their
 alarm, escape; if they tried to catch him, he would use his knife to
 better purpose.
 
-0263m
+
 
 
 
@@ -9458,7 +9458,7 @@ a thirty-six-pound shot tied to his feet.
 
 The sea is the cemetery of the Château d’If.
 
-0267m
+
 
 
 
@@ -9855,7 +9855,7 @@ alarm gun,” replied Dantès. The captain glanced at him, but he had
 lifted the rum to his lips and was drinking it with so much composure,
 that suspicions, if the captain had any, died away.
 
-0277m
+
 
 
 
@@ -9864,7 +9864,7 @@ that suspicions, if the captain had any, died away.
 “At any rate,” murmured he, “if it be, so much the better, for I have
 made a rare acquisition.”
 
-0279m
+
 
 
 
@@ -9987,7 +9987,7 @@ over his features a refined intellectual expression; and he had also
 acquired, being naturally of a goodly stature, that vigor which a frame
 possesses which has so long concentrated all its force within itself.
 
-0283m
+
 
 
 
@@ -10055,7 +10055,7 @@ died with him? It is true, the letter of the Cardinal Spada was
 singularly circumstantial, and Dantès repeated it to himself, from one
 end to the other, for he had not forgotten a word.
 
-0285m
+
 
 
 
@@ -10195,7 +10195,7 @@ Nothing then was altered in the plan, and orders were given to get
 under weigh next night, and, wind and weather permitting, to make the
 neutral island by the following day.
 
-0289m
+
 
 
 
@@ -10398,7 +10398,7 @@ marks have attracted other eyes than those for whom they were made? and
 had the dark and wondrous island indeed faithfully guarded its precious
 secret?
 
-0295m
+
 
 
 
@@ -10603,7 +10603,7 @@ with earth, and grass and weeds had grown there, moss had clung to the
 stones, myrtle-bushes had taken root, and the old rock seemed fixed to
 the earth.
 
-0301m
+
 
 
 
@@ -10686,7 +10686,7 @@ perhaps two guards kept watch on land and sea, while their master
 descended, as I am about to descend, dispelling the darkness before his
 awe-inspiring progress.”
 
-0303m
+
 
 
 
@@ -10846,7 +10846,7 @@ and pressing with all his force on the handle, burst open the
 fastenings. The hinges yielded in their turn and fell, still holding in
 their grasp fragments of the wood, and the chest was open.
 
-0307m
+
 
 
 
@@ -10949,7 +10949,7 @@ expressed great regrets that Dantès had not been an equal sharer with
 themselves in the profits, which amounted to no less a sum than fifty
 piastres each.
 
-0311m
+
 
 
 
@@ -11032,7 +11032,7 @@ secret places completed by the next day, Dantès furnishing the
 dimensions and plan in accordance with which they were to be
 constructed.
 
-0313m
+
 
 
 
@@ -11102,7 +11102,7 @@ anchored exactly opposite the spot from whence, on the
 never-to-be-forgotten night of his departure for the Château d’If, he
 had been put on board the boat destined to convey him thither.
 
-0315m
+
 
 
 
@@ -11192,7 +11192,7 @@ felt the sacredness of his grief, and kindly refrained from questioning
 him as to its cause, while, with instinctive delicacy, they left him to
 indulge his sorrow alone.
 
-0317m
+
 
 
 
@@ -11335,7 +11335,7 @@ the double misery of seeing the hateful canal carry off his customers
 and his profits, and the daily infliction of his peevish partner’s
 murmurs and lamentations.
 
-0323m
+
 
 
 
@@ -11405,7 +11405,7 @@ footstep was heard descending the wooden staircase that led from the
 upper floor, and, with many bows and courteous smiles, the host of the
 Pont du Gard besought his guest to enter.
 
-0319m
+
 
 
 
@@ -11436,7 +11436,7 @@ Caderousse, at your service.”
 are the same. You formerly lived, I believe in the Allées de Meilhan,
 on the fourth floor?”
 
-0325m
+
 
 
 
@@ -11487,7 +11487,7 @@ boast with truth of being an honest man; and,” continued he
 significantly, with a hand on his breast and shaking his head, “that is
 more than everyone can say nowadays.”
 
-0327m
+
 
 
 
@@ -11566,7 +11566,7 @@ have scarcely numbered their thirtieth year, unless it be of
 imprisonment?” Caderousse wiped away the large beads of perspiration
 that gathered on his brow.
 
-0329m
+
 
 
 
@@ -11887,7 +11887,7 @@ his seat and go towards the door, as though to ascertain if his horse
 were sufficiently refreshed to continue his journey, Caderousse and his
 wife exchanged looks of deep meaning.
 
-0335m
+
 
 
 
@@ -12174,7 +12174,7 @@ accomplices.’ I confess I had my fears, in the state in which politics
 then were, and I held my tongue. It was cowardly, I confess, but it was
 not criminal.”
 
-0341m
+
 
 
 
@@ -12345,7 +12345,7 @@ without protecting them openly, as you know, gave countenance to
 volunteer assistance. Fernand sought and obtained leave to go and serve
 in Greece, still having his name kept on the army roll.
 
-0345m
+
 
 
 
@@ -12514,7 +12514,7 @@ friend only, and thus it cannot be divided. Take the diamond, then, and
 sell it; it is worth fifty thousand francs, and I repeat my wish that
 this sum may suffice to release you from your wretchedness.”
 
-0351m
+
 
 
 
@@ -12577,7 +12577,7 @@ Caderousse started and turned pale.
 “False!” he muttered. “False! Why should that man give me a false
 diamond?”
 
-0349m
+
 
 
 
@@ -12603,15 +12603,15 @@ large sum of money, but it is not a fortune.”
 
 -------- VOLUME TWO --------
 
-20009m
 
 
 
-20011m
 
 
 
-20019m
+
+
+
 
 
 
@@ -12699,7 +12699,7 @@ with a laugh, “does not do things in that way.”
 
 “Ready money.”
 
-20023m
+
 
 
 
@@ -12783,7 +12783,7 @@ resolute and very dangerous man.”
 soldiers. That man made a deep impression on me; I shall never forget
 his countenance!”
 
-20025m
+
 
 
 
@@ -12860,7 +12860,7 @@ at the same time?”
 
 “Precisely.”
 
-20027m
+
 
 
 
@@ -12931,7 +12931,7 @@ certificate placed beneath Morrel’s petition, and discovered that the
 note in the bracket was the same writing as the certificate—that is to
 say, was in Villefort’s handwriting.
 
-20029m
+
 
 
 
@@ -13036,7 +13036,7 @@ But this vessel which, like the _Pharaon_, came from Calcutta, had been
 in for a fortnight, while no intelligence had been received of the
 _Pharaon_.
 
-20033m
+
 
 
 
@@ -13111,7 +13111,7 @@ covered with perspiration.
 “What is the amount?” asked Morrel with a voice he strove to render
 firm.
 
-20035m
+
 
 
 
@@ -13295,7 +13295,7 @@ hearty.”
 
 “Well, now tell your story, Penelon.”
 
-20039m
+
 
 
 
@@ -13326,7 +13326,7 @@ in two reefs in the top-sails,’ cried the captain; ‘let go the
 bowlin’s, haul the brace, lower the top-gallant sails, haul out the
 reef-tackles on the yards.’”
 
-20041m
+
 
 
 
@@ -13357,7 +13357,7 @@ he.”
 
 “Well done!” said the Englishman.
 
-20043m
+
 
 
 
@@ -13451,7 +13451,7 @@ first; the seamen followed him and Emmanuel brought up the rear. “Now,”
 said the owner to his wife and daughter, “leave me; I wish to speak
 with this gentleman.”
 
-20045m
+
 
 
 
@@ -13606,7 +13606,7 @@ from his new master.
 “Worthy fellows!” said Morrel,  as he went away, “may your new master
 love you as I loved you, and be more fortunate than I have been!”
 
-20049m
+
 
 
 
@@ -13778,7 +13778,7 @@ remained at the same spot standing mute and motionless. An instant
 afterwards the door opened, she felt two arms encircle her, and a mouth
 pressed her forehead. She looked up and uttered an exclamation of joy.
 
-20053m
+
 
 
 
@@ -13973,7 +13973,7 @@ pressed against each other for a moment.
 
 “You know it is not my fault,” said Morrel.
 
-20057m
+
 
 
 
@@ -14105,7 +14105,7 @@ fell from his hands.
 joy—“saved, you are saved!” And she threw herself into his arms,
 holding in her extended hand a red, netted silk purse.
 
-20061m
+
 
 
 
@@ -14159,7 +14159,7 @@ incredible, unheard-of, fabulous facts. But his son came in.
 The lookout has signalled her, and they say she is now coming into
 port.”
 
-20063m
+
 
 
 
@@ -14199,7 +14199,7 @@ low tone:
 wilt do hereafter, and let my gratitude remain in obscurity like your
 good deeds.”
 
-20064m
+
 
 
 
@@ -14708,7 +14708,7 @@ serious matter.”
 
 “I, who have nothing to lose,—I should go.”
 
-20075m
+
 
 
 
@@ -14900,7 +14900,7 @@ palaces, for instance, those of Raoul in the _Huguenots_, and really I
 have nothing to complain of, for what I see makes me think of the
 wonders of the _Arabian Nights_.”
 
-20079m
+
 
 
 
@@ -14965,7 +14965,7 @@ Ali approached his master, took his hand, and kissed it.
 “Would it be impertinent, Signor Sinbad,” said Franz, “to ask you the
 particulars of this kindness?”
 
-20081m
+
 
 
 
@@ -15040,7 +15040,7 @@ blue cloak.”
 that it is not my fault I have delayed it so long—it will happen one
 day or the other.”
 
-20083m
+
 
 
 
@@ -15212,7 +15212,7 @@ which did not escape the young man, “when I have completed my affairs
 in Paris, I shall go and die in the East; and should you wish to see me
 again, you must seek me at Cairo, Bagdad, or Ispahan.”
 
-20087m
+
 
 
 
@@ -15425,7 +15425,7 @@ there were two Corsican brigands?”
 nor Satan, they say, and would at any time run fifty leagues out of his
 course to do a poor devil a service.”
 
-20093m
+
 
 
 
@@ -15719,7 +15719,7 @@ was musing over this answer, which did not seem very clear.
 “But,” said Franz, in his turn interrupting his host’s meditations,
 “you had some motive for coming here, may I beg to know what it was?”
 
-20099m
+
 
 
 
@@ -15794,7 +15794,7 @@ since the days of Mastrilla.”
 coachman to leave the city by the Porta del Popolo, and to re-enter by
 the Porta San Giovanni?”
 
-20101m
+
 
 
 
@@ -15966,7 +15966,7 @@ houses, and trees. Then, with his knife, he began to carve all sorts of
 objects in wood; it was thus that Pinelli, the famous sculptor, had
 commenced.
 
-20105m
+
 
 
 
@@ -16032,7 +16032,7 @@ became so expert, that Teresa overcame the terror she at first felt at
 the report, and amused herself by watching him direct the ball wherever
 he pleased, with as much accuracy as if he placed it by hand.
 
-20107m
+
 
 
 
@@ -16091,7 +16091,7 @@ bandits. There he told the chief all—his affection for the prisoner,
 their promises of mutual fidelity, and how every night, since he had
 been near, they had met in some neighboring ruins.
 
-20109m
+
 
 
 
@@ -16162,7 +16162,7 @@ you coming?’
 
 “‘I follow you.’
 
-20111m
+
 
 
 
@@ -16277,7 +16277,7 @@ the old man with one hand, while with the other he tore open his vest.
 “‘Thou hast done well!’ returned the old man in a hoarse voice;
 ‘embrace me, my son.’
 
-20115m
+
 
 
 
@@ -16524,7 +16524,7 @@ As Luigi spoke thus, he left her. Teresa followed him with her eyes
 into the darkness as long as she could, and when he had quite
 disappeared, she went into the house with a sigh.
 
-20121m
+
 
 
 
@@ -16712,7 +16712,7 @@ mistress:
 “‘Ah,’ said he—‘good, good! You are dressed; it is now my turn to dress
 myself.’
 
-20125m
+
 
 
 
@@ -16844,7 +16844,7 @@ betrothed.’
 “An hour afterwards Luigi Vampa was chosen captain, vice Cucumetto,
 deceased.”
 
-20129m
+
 
 
 
@@ -16904,7 +16904,7 @@ cigar, “really, I thought you had more courage.”
 So saying, the two young men went down the staircase, and got into the
 carriage.
 
-20131m
+
 
 
 
@@ -17057,7 +17057,7 @@ rays of the moon, which, entering through the broken ceiling, shed
 their refulgent beams on feet cased in elegantly made boots of polished
 leather, over which descended fashionably cut trousers of black cloth.
 
-20135m
+
 
 
 
@@ -17277,7 +17277,7 @@ ruined grandeur of the Colosseum. And the more he thought, the more
 entire was his conviction, that the person who wore the mantle was no
 other than his former host and entertainer, “Sinbad the Sailor.”
 
-20139m
+
 
 
 
@@ -17486,7 +17486,7 @@ place of sentiment as the Colosseum, and yet to find nothing better to
 talk about than the dead! All I can say is, if ever I should get such a
 chance, the living should be my theme.”
 
-20143m
+
 
 
 
@@ -17713,7 +17713,7 @@ unaccountable awe and misgiving.
 her _lorgnette_ at the box, “what do you think of our opposite
 neighbor?”
 
-20147m
+
 
 
 
@@ -18166,7 +18166,7 @@ early riser; and I can answer for his having been up these two hours.”
 “Then you really consider we shall not be intruding if we pay our
 respects to him directly?”
 
-20155m
+
 
 
 
@@ -18228,7 +18228,7 @@ recognized not only the mysterious visitant to the Colosseum, and the
 occupant of the box at the Teatro Argentina, but also his extraordinary
 host of Monte Cristo.
 
-20157m
+
 
 
 
@@ -18655,7 +18655,7 @@ dressing-room, opening into a bedroom, and, when the door of
 communication was shut, the inmates were quite alone. On chairs were
 laid elegant masquerade costumes of blue and white satin.
 
-20167m
+
 
 
 
@@ -18711,7 +18711,7 @@ opened. A brotherhood of penitents, clothed from head to foot in robes
 of gray sackcloth, with holes for the eyes, and holding in their hands
 lighted tapers, appeared first; the chief marched at the head.
 
-20169m
+
 
 
 
@@ -18844,7 +18844,7 @@ of his race, has yet murdered his benefactor; and who, now unable to
 kill anyone, because his hands are bound, wishes to see his companion
 in captivity perish. No, no—look, look!”
 
-20172m
+
 
 
 
@@ -18920,7 +18920,7 @@ such a sight; and I understand what the count said—that when you have
 once habituated yourself to a similar spectacle, it is the only one
 that causes you any emotion.”
 
-20175m
+
 
 
 
@@ -18964,7 +18964,7 @@ around him were engaged. He rose in his turn, and seizing handfuls of
 confetti and sweetmeats, with which the carriage was filled, cast them
 with all the force and skill he was master of.
 
-20177m
+
 
 
 
@@ -19147,7 +19147,7 @@ to be harnessed, while they substituted evening dress for that which
 they had on, and which was somewhat the worse for the numerous combats
 they had sustained.
 
-20181m
+
 
 
 
@@ -19238,7 +19238,7 @@ being confounded with M. de Rothschild; and you have seen her?”
 
 “Her?”
 
-20183m
+
 
 
 
@@ -19316,7 +19316,7 @@ with a red seal? Franz complimented Albert, who looked at himself in
 the glass with an unequivocal smile of satisfaction. They were thus
 engaged when the Count of Monte Cristo entered.
 
-20185m
+
 
 
 
@@ -19478,7 +19478,7 @@ the Duke of Bracciano’s, but also return to Florence alone.”
 shall fix myself at Rome for six weeks, at least. I adore Rome, and I
 have always had a great taste for archæology.”
 
-20189m
+
 
 
 
@@ -19666,7 +19666,7 @@ visible save a few lights that burnt behind the windows.
 
 The Carnival was over.
 
-20193m
+
 
 
 
@@ -19840,7 +19840,7 @@ the Viscount of Morcerf?”
 
 “Is the Baron Franz d’Épinay.”
 
-20199m
+
 
 
 
@@ -20063,7 +20063,7 @@ covered it with kisses. “Ah,” said the count, “you have, then, not
 forgotten that I saved your life; that is strange, for it is a week
 ago.”
 
-20203m
+
 
 
 
@@ -20305,7 +20305,7 @@ carbines were levelled at the count.
 countenance disturbed, “well, my dear Vampa, it appears to me that you
 receive a friend with a great deal of ceremony.”
 
-20207m
+
 
 
 
@@ -20344,7 +20344,7 @@ count, who has all our lives in his hands? By heavens! if I thought one
 of you knew that the young gentleman was the friend of his excellency,
 I would blow his brains out with my own hand!”
 
-20211m
+
 
 
 
@@ -20484,7 +20484,7 @@ and I hope you will not entertain any resentment at what has occurred.”
 your mistakes in so gentlemanly a way, that one almost feels obliged to
 you for having committed them.”
 
-20214m
+
 
 
 
@@ -20730,7 +20730,7 @@ It was the first time the hand of Franz had come in contact with that
 of the mysterious individual before him, and unconsciously he shuddered
 at its touch, for it felt cold and icy as that of a corpse.
 
-20219m
+
 
 
 
@@ -20868,7 +20868,7 @@ found the necessity of asking the count’s assistance, you promptly went
 to him, saying, ‘My friend Albert de Morcerf is in danger; help me to
 deliver him.’ Was not that nearly what you said?”
 
-20222m
+
 
 
 
@@ -21062,7 +21062,7 @@ them at Borel’s, and be sure you say they are for me.”
 
 “At what o’clock, sir, do you breakfast?”
 
-20227m
+
 
 
 
@@ -21437,7 +21437,7 @@ d’Épinay.”
 
 “Ah, true,” said Debray, “you did fight some time ago; about what?”
 
-20235m
+
 
 
 
@@ -21478,7 +21478,7 @@ anniversary of the day on which my father was miraculously preserved;
 therefore, as far as it lies in my power, I endeavor to celebrate it by
 some——”
 
-20237m
+
 
 
 
@@ -21760,7 +21760,7 @@ the Italian banditti.”
 “No Count of Monte Cristo” added Debray. “There is half-past ten
 striking, Albert.”
 
-20243m
+
 
 
 
@@ -21837,7 +21837,7 @@ Morrel, who looked at Monte Cristo with wonder. But, at the same time,
 the intonation was so soft that, however strange the speech might seem,
 it was impossible to be offended at it.
 
-20245m
+
 
 
 
@@ -22010,7 +22010,7 @@ the little I do know, but also a great deal I do not know.”
 “It seems to me,” returned the count, smiling, “that you played a
 sufficiently important part to know as well as myself what happened.”
 
-20249m
+
 
 
 
@@ -22174,7 +22174,7 @@ had been electrified.
 
 “Thomson & French,” said he; “do you know this house, monsieur?”
 
-20253m
+
 
 
 
@@ -22240,7 +22240,7 @@ reply. “Take care, you are going to immure a traveller, Sinbad the
 Sailor, a man who comes to see Paris; you are going to make a patriarch
 of him.”
 
-20255m
+
 
 
 
@@ -22489,7 +22489,7 @@ disagreement is the only one that has ever taken place between the
 count and countess, who are still as much united, although married more
 than twenty years, as on the first day of their wedding.”
 
-20261m
+
 
 
 
@@ -22641,7 +22641,7 @@ a second apprenticeship, without any other hope or any other desire
 than that of one day becoming useful to your fellow-creatures; this,
 indeed, is praiseworthy,—nay, more, it is sublime.”
 
-20265m
+
 
 
 
@@ -22820,7 +22820,7 @@ less alarm my father and myself.”
 
 “No, madame; but do you not remember that he spoke of the fact to you?”
 
-20269m
+
 
 
 
@@ -23212,7 +23212,7 @@ steward appeared.
 “Certainly, you must give the orders, for I intend residing at the
 house.”
 
-20277m
+
 
 
 
@@ -23380,7 +23380,7 @@ could not restrain himself.
 
 “Where he fell.”
 
-20281m
+
 
 
 
@@ -23551,7 +23551,7 @@ And the count, humming an air from _Lucia_, went to sit down on a
 bench, while Bertuccio followed him, collecting his thoughts. Bertuccio
 remained standing before him.
 
-20285m
+
 
 
 
@@ -23773,7 +23773,7 @@ tenderly, and returned together to the house. The man was M. de
 Villefort; I fully believed that when he went out in the night he would
 be forced to traverse the whole of the garden alone.”
 
-20291m
+
 
 
 
@@ -23812,7 +23812,7 @@ foliage, that made a background for the shrubs and flowers. In order to
 go from the door to the house, or from the house to the door, M. de
 Villefort would be obliged to pass by one of these clumps of trees.
 
-20293m
+
 
 
 
@@ -23891,7 +23891,7 @@ cried feebly. In my turn I uttered a cry, but a cry of joy.
 the life of a human creature, in exchange for the life I have taken
 away.’”
 
-20295m
+
 
 
 
@@ -24059,7 +24059,7 @@ imagination than to his veracity. I became angry; he began to laugh, I
 threatened to strike him, and he made two steps backwards. ‘You cannot
 beat me,’ said he; ‘you have no right, for you are not my father.’
 
-20299m
+
 
 
 
@@ -24127,7 +24127,7 @@ perfect tranquillity was restored, and the vigilance of the
 custom-house officers was redoubled, and their strictness was increased
 at this time, in consequence of the fair at Beaucaire.
 
-20301m
+
 
 
 
@@ -24190,7 +24190,7 @@ the year——”
 
 “The evening of the 3rd.”
 
-20303m
+
 
 
 
@@ -24428,7 +24428,7 @@ journey on purpose to see him, if it is worth while.’
 a flash of lightning so vivid, that it quite eclipsed the light of the
 lamp.
 
-20307m
+
 
 
 
@@ -24477,7 +24477,7 @@ thunders.’
 “‘Particularly when there is money in the house, eh?’ answered
 Caderousse, double-locking the door.
 
-20311m
+
 
 
 
@@ -24523,7 +24523,7 @@ livid lightning illumined the room, and the thunder, rolling away in
 the distance, seemed to withdraw unwillingly from the cursed abode.
 ‘Mercy!’ said Caderousse, crossing himself.
 
-20312m
+
 
 
 
@@ -24712,7 +24712,7 @@ over the room. La Carconte still kept her eyes fixed on her husband,
 but as he made no sign of changing his position, she extended her hard,
 bony hand, and touched him on the forehead.
 
-20317m
+
 
 
 
@@ -24934,7 +24934,7 @@ confidence in me.”
 “Yes; you. How comes it, that having both a sister and an adopted son,
 you have never spoken to me of either?”
 
-20323m
+
 
 
 
@@ -25413,7 +25413,7 @@ have met with an eligible spot, visit it, and if it possess the
 advantages desired, purchase it at once in your own name. The corvette
 must now, I think, be on her way to Fécamp, must she not?”
 
-20333m
+
 
 
 
@@ -25488,7 +25488,7 @@ room. With a slight inclination of the head, Danglars signed to the
 count to be seated, pointing significantly to a gilded armchair,
 covered with white satin embroidered with gold. The count sat down.
 
-20335m
+
 
 
 
@@ -26033,7 +26033,7 @@ his leave; while Monte Cristo, unwilling by prolonging his stay to
 destroy the advantages he hoped to obtain, made a farewell bow and
 departed, leaving Danglars to endure the angry reproaches of his wife.
 
-20347m
+
 
 
 
@@ -26194,7 +26194,7 @@ high praise given to them.”
 “They do, indeed. May I inquire if you are acquainted with Madame
 Danglars?”
 
-20351m
+
 
 
 
@@ -26282,7 +26282,7 @@ been alive to speak our thanks.”
 The child stuck out his lips and turned away his head in a disdainful
 manner, saying, “He’s too ugly.”
 
-20353m
+
 
 
 
@@ -26339,7 +26339,7 @@ a couple of dull, sluggish, stupid brutes, was a slow, pottering pace,
 kept up with so much difficulty that Madame de Villefort was more than
 two hours returning to her residence in the Faubourg Saint-Honoré.
 
-20355m
+
 
 
 
@@ -26371,7 +26371,7 @@ days’ rest, with plenty of barley for their sole food during that time,
 will bring them back to as fine, that is as terrifying, a condition as
 they were in yesterday.
 
-20356m
+
 
 
 
@@ -26420,11 +26420,11 @@ drove that same night to No. 30 in the Avenue des Champs-Élysées.
 
 -------- VOLUME THREE --------
 
-30009m
 
 
 
-30011m
+
+
 
 
 
@@ -26449,7 +26449,7 @@ strict fidelity to government principles, a profound contempt for
 theories and theorists, a deep-seated hatred of ideality,—these were
 the elements of private and public life displayed by M. de Villefort.
 
-30023m
+
 
 
 
@@ -26776,7 +26776,7 @@ are theologizing in a social way, or even philosophically, and I will
 say to you, rude as it may seem, ‘My brother, you sacrifice greatly to
 pride; you may be above others, but above you there is God.’”
 
-30029m
+
 
 
 
@@ -26842,7 +26842,7 @@ check the execution of my plans.”
 is an axiom of criminal law, and, consequently, you understand its full
 application.”
 
-30031m
+
 
 
 
@@ -27254,7 +27254,7 @@ for a few minutes,” continued she; and without awaiting any reply,
 disappeared behind a clump of trees, and escaped to the house by a
 lateral alley.
 
-30041m
+
 
 
 
@@ -27321,7 +27321,7 @@ M. Delaunay. We have quitted business.’
 
 “‘How long?’ inquired the astonished merchant.
 
-30043m
+
 
 
 
@@ -27499,7 +27499,7 @@ gratitude.”
 “Oh, Heaven,” exclaimed Julie, clasping her hands, “in what did he
 believe, then?”
 
-30047m
+
 
 
 
@@ -27741,7 +27741,7 @@ adopted the costume of my calling.”
 life by such a name. Consider, by becoming a gardener I effectually
 screen our meetings from all suspicion or danger.”
 
-30053m
+
 
 
 
@@ -27816,7 +27816,7 @@ murmur escaped me. I have been bound by my promises as rigidly as any
 knight of olden times. Come, come, dearest Valentine, confess that what
 I say is true, lest I be tempted to call you unjust.”
 
-30055m
+
 
 
 
@@ -27987,7 +27987,7 @@ for the fear that my doing so might create suspicions as to the cause
 of my silence; so I summoned up all my courage, and read it as firmly
 and as steadily as I could.”
 
-30059m
+
 
 
 
@@ -28256,7 +28256,7 @@ before.”
 “It is strange, but neither do I recollect meeting with you,” observed
 Valentine, raising her beautiful eyes to the count.
 
-30065m
+
 
 
 
@@ -28442,7 +28442,7 @@ passion for the occult sciences, which speak to the imagination like
 poetry, and are reducible to figures, like an algebraic equation; but
 go on, I beg of you; what you say interests me to the greatest degree.”
 
-30069m
+
 
 
 
@@ -28689,7 +28689,7 @@ does not escape the eye of God. The Orientals are stronger than we are
 in cases of conscience, and, very prudently, have no hell—that is the
 point.”
 
-30075m
+
 
 
 
@@ -28756,7 +28756,7 @@ alembics and crucibles? For you must indeed be a great chemist, and the
 elixir you administered to my son, which recalled him to life almost
 instantaneously——”
 
-30077m
+
 
 
 
@@ -28813,7 +28813,7 @@ to ask it of you.”
 “But I,” said Monte Cristo, rising as he spoke—“I am gallant enough to
 offer it you.”
 
-30079m
+
 
 
 
@@ -28900,7 +28900,7 @@ without escort, while the addition of a third, in the person of her
 mother’s admitted lover, enabled Mademoiselle Danglars to defy malice
 and ill-nature. One must take the world as one finds it.
 
-30083m
+
 
 
 
@@ -29093,7 +29093,7 @@ the head, while, with a cold smile, she directed the attention of her
 mother to an opposite box on the first circle, in which sat the
 Countess G——, and where Morcerf had just made his appearance.
 
-30087m
+
 
 
 
@@ -29328,7 +29328,7 @@ pray settle it with him as may be most agreeable to you; for my own
 
 part, I care nothing about the count or his mysterious doings.”
 
-30093m
+
 
 
 
@@ -29546,7 +29546,7 @@ featherless bipeds, to quote the late Diogenes.”
 enjoy the seraphic strains that proceed from the seven choirs of
 paradise?”
 
-30097m
+
 
 
 
@@ -29607,7 +29607,7 @@ though meaning smile passed over his lips. Haydée, whose soul seemed
 centred in the business of the stage, like all unsophisticated natures,
 delighted in whatever addressed itself to the eye or ear.
 
-30099m
+
 
 
 
@@ -29635,7 +29635,7 @@ after your princely gift you saved the life of my dear friend, Madame
 de Villefort, which was endangered by the very animals your generosity
 restored to me.”
 
-30101m
+
 
 
 
@@ -29843,7 +29843,7 @@ judgment, and does not smile on the proposed union. I cannot account
 for it, but she seems to entertain some prejudice against the
 Danglars.”
 
-30107m
+
 
 
 
@@ -30023,7 +30023,7 @@ so much candor towards me, and I gratefully accept the exclusion which
 you propose. You say you desire my mother’s good opinion; I assure you
 it is already yours to a very unusual extent.”
 
-30111m
+
 
 
 
@@ -30207,7 +30207,7 @@ engagement contemplated for him?”
 
 “Indeed?”
 
-30115m
+
 
 
 
@@ -30338,7 +30338,7 @@ visit?”
 “Ah, so much the better, I feared this little precaution might have
 been forgotten.”
 
-30119m
+
 
 
 
@@ -30552,7 +30552,7 @@ count told Baptistin to leave the plate within reach of his guest, who
 began by sipping the Alicante with an expression of great satisfaction,
 and then delicately steeped his biscuit in the wine.
 
-30123m
+
 
 
 
@@ -30765,7 +30765,7 @@ she be wanted in any way?”
 
 “Yes, sir,” said the major, “she has——”
 
-30127m
+
 
 
 
@@ -31034,7 +31034,7 @@ France.”
 Turin, from Turin to Chambéry, from Chambéry to Pont-de-Beauvoisin, and
 from Pont-de-Beauvoisin to Paris.”
 
-30133m
+
 
 
 
@@ -31204,7 +31204,7 @@ of your meeting. Are you prepared to embrace your worthy father?”
 
 “I hope you do not doubt it.”
 
-30137m
+
 
 
 
@@ -31233,7 +31233,7 @@ to meet again!”
 
 “Will you not embrace me, sir?” said Andrea.
 
-30139m
+
 
 
 
@@ -31555,7 +31555,7 @@ know you, as he is to pay your money.”
 
 “And how shall I be dressed?” demanded Andrea.
 
-30145m
+
 
 
 
@@ -31580,7 +31580,7 @@ related!” Then, after an instant of gloomy reflection, “Come, I will go
 to see the Morrels,” said he; “I think that disgust is even more
 sickening than hatred.”
 
-30147m
+
 
 
 
@@ -31680,7 +31680,7 @@ other.”
 “If we are so, it is because we generally judge under the influence of
 excitement. But return to your question.”
 
-30151m
+
 
 
 
@@ -31975,7 +31975,7 @@ say how sincerely I ask pardon for having grieved you. But, indeed, I
 am not prejudiced beyond the power of conviction. Tell me what this
 Count of Monte Cristo has done for you.”
 
-30157m
+
 
 
 
@@ -32044,7 +32044,7 @@ while it left me unharmed.”
 for your safety? When you are away, I no longer pray for myself, but
 for you.”
 
-30159m
+
 
 
 
@@ -32261,7 +32261,7 @@ the same course of life which you have hitherto done, and thus, instead
 of losing, you will be a gainer by the change, as it will secure to you
 two children instead of one, to watch over and comfort you.”
 
-30165m
+
 
 
 
@@ -32473,7 +32473,7 @@ perfected her in the art that she guessed the old man’s meaning as
 quickly as if he himself had been able to seek for what he wanted. At
 the word _Notary_, Noirtier made a sign to her to stop.
 
-30169m
+
 
 
 
@@ -32538,7 +32538,7 @@ notary; therefore I shall go at once and fetch one.” Barrois
 acknowledged no master but Noirtier, and never allowed his desires in
 any way to be contradicted.
 
-30171m
+
 
 
 
@@ -32729,7 +32729,7 @@ therefore, one of my colleagues will help me, and, contrary to custom,
 will assist in the dictation of the testament. Are you satisfied, sir?”
 continued the notary, addressing the old man.
 
-30175m
+
 
 
 
@@ -32914,7 +32914,7 @@ mean, is it not, dear grandpapa?”
 “Yes, yes, yes,” signed the paralytic, casting on Valentine a look of
 joyful gratitude for having guessed his meaning.
 
-30179m
+
 
 
 
@@ -33055,7 +33055,7 @@ call the power which has destroyed my hopes and my fortune, and may
 blast the prospects of my child also, as it is all occasioned by an old
 man relapsed into second childhood.”
 
-30183m
+
 
 
 
@@ -33140,7 +33140,7 @@ Villefort, selecting a new point of attack. “That is a serious thing.”
 Monte Cristo, who pretended not to be listening, heard however, every
 word that was said.
 
-30185m
+
 
 
 
@@ -33445,7 +33445,7 @@ to endeavor to understand the secret part played by these insect-actors
 when they occupy themselves simply with pulling different pieces of
 string.”
 
-30191m
+
 
 
 
@@ -33577,7 +33577,7 @@ which, on rising suddenly, he let fall from his hand.
 
 “You are gathering your crop, sir?” said Monte Cristo, smiling.
 
-30193m
+
 
 
 
@@ -33606,7 +33606,7 @@ unpleasant. But, sir, once more I beg pardon; perhaps you are an
 officer that I am detaining here.” And he glanced timidly at the
 count’s blue coat.
 
-30197m
+
 
 
 
@@ -33976,7 +33976,7 @@ house.
 
 “Because Don Carlos has fled from Bourges, and has returned to Spain.”
 
-30203m
+
 
 
 
@@ -34112,7 +34112,7 @@ previous visit.
 Elsewhere the count found everything he required—smelling-bottles,
 cigars, knick-knacks.
 
-30207m
+
 
 
 
@@ -34402,7 +34402,7 @@ with something of the gesture Macbeth uses to point out Banquo.
 
 “Then he is not dead?”
 
-30213m
+
 
 
 
@@ -34692,7 +34692,7 @@ Madame Danglars tried to utter a few words, but was not heard. Many
 observations were made, the import of which was a unanimous opinion
 that there was something sinister about the room.
 
-30221m
+
 
 
 
@@ -34767,7 +34767,7 @@ back staircase.
 “Oh, no, sir,” said Madame Danglars; “but you suppose scenes in a
 manner which gives them the appearance of reality.”
 
-30223m
+
 
 
 
@@ -34851,7 +34851,7 @@ refresh these old trees; well, my man, digging, found a box, or rather,
 the iron-work of a box, in the midst of which was the skeleton of a
 newly born infant.”
 
-30225m
+
 
 
 
@@ -35009,7 +35009,7 @@ would rattle as he walked; and the hand with which he leaned upon the
 young man’s shoulder, and which was the first thing Andrea saw, seemed
 of gigantic size.
 
-30229m
+
 
 
 
@@ -35207,7 +35207,7 @@ understand?”
 “Here are two hundred,” said Andrea; and he placed ten gold louis in
 the hand of Caderousse.
 
-30233m
+
 
 
 
@@ -35457,7 +35457,7 @@ for a moment in silence.
 “Come, Hermine,” he said, after a short time, “answer
 candidly,—something vexes you—is it not so?”
 
-30239m
+
 
 
 
@@ -35524,7 +35524,7 @@ the edge of the door, like Nathan in _Athalie_.
 “how easily these husbands, whom we ridicule, gain an advantage over
 us.”
 
-30241m
+
 
 
 
@@ -35596,7 +35596,7 @@ which is the sound of your voice.”
 “Really?” said Danglars. “Well, this surprises me, for I thought you
 took the liveliest interest in all my affairs!”
 
-30243m
+
 
 
 
@@ -35668,7 +35668,7 @@ up in this affair.”
 “Because if you do not possess the 175,000 francs I reclaim, you must
 have lent them to your friends, and M. Debray is one of your friends.”
 
-30245m
+
 
 
 
@@ -35898,7 +35898,7 @@ noise.”
 “Yes, I heard it spoken of, but I did not know the details, and then no
 one can be more ignorant than I am of the affairs in the Bourse.”
 
-30251m
+
 
 
 
@@ -35972,7 +35972,7 @@ this if repeated three or four times will cause death—so pay attention
 to it, my dear Monsieur Danglars. Do you want money? Do you wish me to
 lend you some?”
 
-30253m
+
 
 
 
@@ -36300,7 +36300,7 @@ today.”
 
 “I will.”
 
-30259m
+
 
 
 
@@ -36358,7 +36358,7 @@ nor heard, and was consequently relieved of doubts, he said:
 to Madame Danglars, which she accepted, for her heart beat so violently
 that she felt nearly suffocated.
 
-30261m
+
 
 
 
@@ -36390,7 +36390,7 @@ Villefort dropped his head and sighed.
 “And I,” he said, “I feel that my place is not in the judge’s seat, but
 on the prisoner’s bench.”
 
-30263m
+
 
 
 
@@ -36614,7 +36614,7 @@ attitude, and threw myself down. I rose, and again began digging and
 enlarging the hole; still I found nothing, nothing—the chest was no
 longer there!”
 
-30269m
+
 
 
 
@@ -36632,7 +36632,7 @@ renew my search. I remained in the room and waited.”
 
 “Oh, Heaven!”
 
-30271m
+
 
 
 
@@ -36793,7 +36793,7 @@ transpired in the morning? Do you keep a journal?”
 
 “Do you talk in your sleep?”
 
-30275m
+
 
 
 
@@ -36870,7 +36870,7 @@ electric shock; you have either been working for me or thinking of me.”
 “Possibly,” said Monte Cristo, “I have indeed thought of you, but the
 magnetic wire I was guiding acted, indeed, without my knowledge.”
 
-30277m
+
 
 
 
@@ -36958,7 +36958,7 @@ or a martyrdom, while I return, more contented, more peaceful—shall I
 say more poetic!—than if I had taken Queen Mab or Titania as my
 companion.”
 
-30279m
+
 
 
 
@@ -37164,7 +37164,7 @@ like to see others do so. Does Madame de Morcerf dance?”
 
 “Indeed?”
 
-30283m
+
 
 
 
@@ -37502,7 +37502,7 @@ to the benefactors of man than to his destroyers.”
 “It’s somewhere in the Chaussée d’Antin; but I know neither the street
 nor the number.”
 
-30289m
+
 
 
 
@@ -37607,7 +37607,7 @@ with English coolness, and having finished:
 
 “I understand,” said he, “perfectly.”
 
-30293m
+
 
 
 
@@ -37726,7 +37726,7 @@ Italian custom, and, as is usual in countries where the luxuries of the
 table—the rarest of all luxuries in their complete form—are well
 understood, the supper-table was loaded with wax-lights and flowers.
 
-30297m
+
 
 
 
@@ -37945,7 +37945,7 @@ scarcely to be understood. Yet the Parisian world is so strange, that
 even all this might not have won attention had there not been connected
 with it a mysterious story gilded by an immense fortune.
 
-30301m
+
 
 
 
@@ -38037,7 +38037,7 @@ papers, but his noble opposition to the wishes of the court is now
 getting him into favor with the journalists. They talk of making him an
 ambassador.”
 
-30303m
+
 
 
 
@@ -38311,7 +38311,7 @@ The countess stopped for a moment, as if gasping for breath. “Yes,” she
 said, “and you have still preserved this love in your heart—one can
 only love once—and did you ever see her again?”
 
-30309m
+
 
 
 
@@ -38550,7 +38550,7 @@ when one is in trouble one should have the power of weeping. Where is
 Valentine, sir? It is on her account I am here; I wish to see
 Valentine.”
 
-30315m
+
 
 
 
@@ -38749,7 +38749,7 @@ delirium.
 since your wishes coincide with mine, and as soon as M. d’Épinay
 arrives in Paris——”
 
-30319m
+
 
 
 
@@ -38786,7 +38786,7 @@ Valentine screamed.
 
 “It was the fever that disturbed you, madame,” said Villefort.
 
-30321m
+
 
 
 
@@ -38828,7 +38828,7 @@ send for a notary, but for a doctor!”
 “A doctor?” said she, shrugging her shoulders, “I am not ill; I am
 thirsty—that is all.”
 
-30323m
+
 
 
 
@@ -38901,7 +38901,7 @@ Valentine colored. M. d’Avrigny carried the science of divination
 almost to a miraculous extent, for he was one of the physicians who
 always work upon the body through the mind.
 
-30325m
+
 
 
 
@@ -38980,7 +38980,7 @@ them. The mourning in her heart forbade her assuming this simple
 ornament, though she had not yet had time to put on the outward
 semblance of woe.
 
-30327m
+
 
 
 
@@ -39256,7 +39256,7 @@ wood, on the brink of some abyss, on the bank of some river, I will put
 an end to my existence, as certainly as I am the son of the most honest
 man who ever lived in France.”
 
-30333m
+
 
 
 
@@ -39514,7 +39514,7 @@ draw back. He followed a short distance close under the wall, then
 crossed a path, hid entered a clump of trees. In a moment he had passed
 through them, and could see the house distinctly.
 
-30341m
+
 
 
 
@@ -39552,7 +39552,7 @@ followed by a gentleman in black. They descended, and advanced towards
 the clump of trees, and Morrel soon recognized the other gentleman as
 Doctor d’Avrigny.
 
-30339m
+
 
 
 
@@ -39679,7 +39679,7 @@ dear doctor, that you may be deceived.”
 
 “But?”
 
-30345m
+
 
 
 
@@ -39892,7 +39892,7 @@ fear, there is our safeguard,” pointing to the bed.
 
 “But what has become of M. d’Épinay?” replied Morrel.
 
-30349m
+
 
 
 
@@ -40222,15 +40222,15 @@ threw himself on his bed and slept soundly.
 
 -------- VOLUME FOUR --------
 
-40010m
 
 
 
-40012m
 
 
 
-40020m
+
+
+
 
 
 
@@ -40320,7 +40320,7 @@ cannot be separated from his wife. But where is Franz?”
 “In the first carriage, with M. de Villefort, who considers him already
 as one of the family.”
 
-40024m
+
 
 
 
@@ -40385,7 +40385,7 @@ Chamber.”
 “But tell me,” said Beauchamp, “what is life? Is it not a halt in
 Death’s anteroom?”
 
-40026m
+
 
 
 
@@ -40454,7 +40454,7 @@ Saint-Honoré, and you have my authority to inspect those deeds.”
 Mademoiselle Valentine, who is in deep distress, to think of a husband;
 indeed, I fear——”
 
-40028m
+
 
 
 
@@ -40551,7 +40551,7 @@ will will not bear scrutiny, and is declared null and void.”
 life-time my father’s will shall never be questioned, my position
 forbidding any doubt to be entertained.”
 
-40032m
+
 
 
 
@@ -40627,7 +40627,7 @@ respects to him, not having yet had the honor of doing so.”
 “Pray, sir,” said Villefort with marked uneasiness, “do not disturb
 yourself.”
 
-40032m
+
 
 
 
@@ -40695,7 +40695,7 @@ the dictionary.
 
 “Yes, I understand, grandfather,” said the young girl.
 
-40036m
+
 
 
 
@@ -40776,7 +40776,7 @@ remained standing by her father’s side, and Franz before him, holding
 the mysterious paper in his hand. “Read,” said the old man. Franz
 untied it, and in the midst of the most profound silence read:
 
-40038m
+
 
 
 
@@ -40801,7 +40801,7 @@ devoted to the interests of the Napoleon dynasty, notwithstanding the
 title of baron which Louis XVIII. had just granted to him with his
 estate of Épinay.
 
-400340m
+
 
 
 
@@ -40951,7 +40951,7 @@ it to us.” A significant silence followed these words, and as the
 general did not reply,—“Close the doors,” said the president to the
 door-keeper.
 
-40042m
+
 
 
 
@@ -41034,7 +41034,7 @@ began. The light made the two swords appear like flashes of lightning;
 as for the men, they were scarcely perceptible, the darkness was so
 great.
 
-40044m
+
 
 
 
@@ -41117,7 +41117,7 @@ he came to M. At that letter the old man signified “Yes.”
 at each one Noirtier answered by a negative sign. Valentine hid her
 head between her hands. At length, Franz arrived at the word MYSELF.
 
-40046m
+
 
 
 
@@ -41174,7 +41174,7 @@ entertain evil designs against her; besides, the most corrupt minds
 only suspect evil when it would answer some interested end—useless
 injury is repugnant to every mind.
 
-40048m
+
 
 
 
@@ -41226,7 +41226,7 @@ Danglars to Andrea.
 the former ones. Danglars immediately advanced towards the door and
 opened it.
 
-40050m
+
 
 
 
@@ -41429,7 +41429,7 @@ that delightful cavatina? Ta, ta, ta, ti, ta, ti, ta, ta; it is
 charming, let them finish—one moment. Bravo, bravi, brava!” The banker
 was enthusiastic in his applause.
 
-40054m
+
 
 
 
@@ -41888,7 +41888,7 @@ his fortune.”
 
 “True, I had forgotten that.”
 
-40062m
+
 
 
 
@@ -41981,7 +41981,7 @@ herself, expressive at once of the most implicit obedience and also of
 the deepest love. Monte Cristo advanced towards her and extended his
 hand, which she as usual raised to her lips.
 
-40064m
+
 
 
 
@@ -42167,7 +42167,7 @@ early childhood, and with the exception of the two scenes I have just
 described to you, all my earliest reminiscences are fraught with
 deepest sadness.”
 
-40068m
+
 
 
 
@@ -42232,7 +42232,7 @@ at the distance of a few paces I saw my father, who was glancing
 anxiously around. Four marble steps led down to the water’s edge, and
 below them was a boat floating on the tide.
 
-40070m
+
 
 
 
@@ -42402,7 +42402,7 @@ indescribable expression of interest and pity.
 
 “Go on, my child,” said the count in the Romaic language.
 
-40074m
+
 
 
 
@@ -42479,7 +42479,7 @@ emotion that the perspiration stood upon her pale brow, and her stifled
 voice seemed hardly able to find utterance, so parched and dry were her
 throat and lips.
 
-40076m
+
 
 
 
@@ -42536,7 +42536,7 @@ replied one, ‘is to communicate to you the will of his highness. Do you
 see this firman?’—‘I do,’ said my father. ‘Well, read it; he demands
 your head.’
 
-40078m
+
 
 
 
@@ -42618,7 +42618,7 @@ death of my father,” said Haydée, in a tone of chastened anger.
 
 “Then,” said Albert, “you became the property of this man?”
 
-40080m
+
 
 
 
@@ -42843,7 +42843,7 @@ make would be well received, he did not consider it necessary to adopt
 any manœuvres in order to gain his end, but went at once straight to
 the point.
 
-40086m
+
 
 
 
@@ -43137,7 +43137,7 @@ your carriage and horses.”
 “What you have just said induces me to hope that you intend
 breakfasting with me.”
 
-40092m
+
 
 
 
@@ -43218,7 +43218,7 @@ us talk the matter over quietly,” said the count.
 
 “I have.”
 
-40094m
+
 
 
 
@@ -43566,7 +43566,7 @@ it again;” and he read the paragraph for the third time, laying a
 stress on each word as he proceeded. “But the paper nowhere identifies
 this Fernand with your father.”
 
-40100m
+
 
 
 
@@ -43686,7 +43686,7 @@ by switching them violently with his stick; after which ebullition he
 departed—not, however, without walking several times to the door of the
 press-room, as if he had half a mind to enter.
 
-40104m
+
 
 
 
@@ -43863,7 +43863,7 @@ Morrel. “And now remember one thing, Monsieur Officer, that my
 grandfather commands you not to take any rash or ill-advised step which
 would be likely to compromise our happiness.”
 
-40108m
+
 
 
 
@@ -44059,7 +44059,7 @@ half of the liquid offered him.
 
 “Frightful.”
 
-40112m
+
 
 
 
@@ -44148,7 +44148,7 @@ reigned throughout the house.
 d’Avrigny, looking around him, “perhaps I might prevent suffocation.
 But there is nothing which would do!—nothing!”
 
-40114m
+
 
 
 
@@ -44235,7 +44235,7 @@ the room.
 
 “The chemist who came here with me.”
 
-40116m
+
 
 
 
@@ -44383,7 +44383,7 @@ were, beautiful. The same flower of innocence had flourished, or was
 still flourishing, on their brow, that is seen on the brow of the
 culprit in your house.”
 
-40120m
+
 
 
 
@@ -44456,7 +44456,7 @@ mysterious darkness of the tomb. When crime has been committed, and
 God, doubtless in anger, turns away his face, it is for the physician
 to bring the culprit to justice.”
 
-40122m
+
 
 
 
@@ -44510,7 +44510,7 @@ approach after having struck your father, your wife, perhaps your son.”
 
 Villefort, suffocating, pressed the doctor’s arm.
 
-40124m
+
 
 
 
@@ -44743,7 +44743,7 @@ addressed. “But,” continued the porter, “he would not take them.”
 Andrea turned pale, but as it was dark his pallor was not perceptible.
 “What? he would not take them?” said he with slight emotion.
 
-40130m
+
 
 
 
@@ -44801,7 +44801,7 @@ opposite side.
 
 “He lives at the end of the yard, on the left, on the third story.”
 
-40132m
+
 
 
 
@@ -44898,7 +44898,7 @@ rich—he has an annuity.”
 
 “I have?”
 
-40134m
+
 
 
 
@@ -45094,7 +45094,7 @@ capital.”
 
 “Yes, my prince. But unfortunately I must wait.”
 
-40138m
+
 
 
 
@@ -45277,7 +45277,7 @@ Andrea took the pen with an imperceptible smile and began.
 “The house, as I said, is between the court and the garden; in this
 way, do you see?” Andrea drew the garden, the court and the house.
 
-40142m
+
 
 
 
@@ -45660,7 +45660,7 @@ want all my household at Auteuil.”
 “You are a fool, M. Baptistin. Thieves might strip the house—it would
 annoy me less than to be disobeyed.” Baptistin bowed.
 
-40150m
+
 
 
 
@@ -45722,7 +45722,7 @@ back staircase, or by the window in the dressing-room.
 The clock of the Invalides struck a quarter to twelve; the west wind
 bore on its moistened gusts the doleful vibration of the three strokes.
 
-40152m
+
 
 
 
@@ -45794,7 +45794,7 @@ Ali raised his hatchet.
 “Don’t stir,” whispered Monte Cristo, “and put down your hatchet; we
 shall require no arms.”
 
-40154m
+
 
 
 
@@ -45844,7 +45844,7 @@ illuminated. He turned.
 “Ah, good-evening, my dear M. Caderousse,” said Monte Cristo; “what are
 you doing here, at such an hour?”
 
-40156m
+
 
 
 
@@ -46000,7 +46000,7 @@ interrogation.
 “You lie! This man is still your friend, and you, perhaps, make use of
 him as your accomplice.”
 
-40160m
+
 
 
 
@@ -46086,7 +46086,7 @@ restrains me from crushing thy skull, rascal.”
 
 The count withdrew his foot.
 
-40162m
+
 
 
 
@@ -46180,7 +46180,7 @@ small annuity; for, if you return home safely, then——”
 
 “Then?” asked Caderousse, shuddering.
 
-40164m
+
 
 
 
@@ -46362,7 +46362,7 @@ forgiven you, and I will forgive you also.’”
 elbows. “You knew I should be killed on leaving this house, and did not
 warn me!”
 
-40168m
+
 
 
 
@@ -46621,7 +46621,7 @@ Lieutenant-général the Count of Morcerf, peer of France.”
 
 “What must then be done?”
 
-40174m
+
 
 
 
@@ -46702,7 +46702,7 @@ him more by a mild look than by his extended hand.
 
 “My friend,” said he, “here is a proof of it.”
 
-40176m
+
 
 
 
@@ -46770,7 +46770,7 @@ forsook the young man, and was succeeded by a still greater grief.
 
 “Well,” said Beauchamp, “what still oppresses you, my friend?”
 
-40178m
+
 
 
 
@@ -46795,7 +46795,7 @@ it ruin and death—a fatal secret, known only when the storm bursts. Go,
 my friend, reserve your strength for the moment when the crash shall
 come.”
 
-40179m
+
 
 
 
@@ -47242,7 +47242,7 @@ horse at full speed on the high road made Albert look up. He was
 disagreeably surprised to see his own valet de chambre, whom he had not
 brought, that he might not inconvenience Monte Cristo.
 
-40188m
+
 
 
 
@@ -47313,7 +47313,7 @@ exhaustion; he was at the window, calling:
 
 “Ali, a horse for M. de Morcerf—quick! he is in a hurry!”
 
-40190m
+
 
 
 
@@ -47448,7 +47448,7 @@ with a proud look and insolent demeanor; he alighted, passed through
 the corridors, and entered the house without observing the hesitation
 of the door-keepers or the coolness of his colleagues.
 
-40194m
+
 
 
 
@@ -47513,7 +47513,7 @@ possible, and I will furnish the house with all necessary information.”
 The president rang the bell. “Does the House approve that the
 examination should take place today?”
 
-40196m
+
 
 
 
@@ -47699,7 +47699,7 @@ impression on you?’—‘On them depended my father’s life,’ replied she.
 ‘I am Haydée, the daughter of Ali Tepelini, pasha of Yanina, and of
 Vasiliki, his beloved wife.’
 
-40202m
+
 
 
 
@@ -47784,7 +47784,7 @@ music; and by thus watching the course of the life of others, I learned
 what had transpired this morning in the House of Peers, and what was to
 take place this evening; then I wrote.’
 
-40204m
+
 
 
 
@@ -47845,7 +47845,7 @@ to defend himself. They expected that his stupefied silence would be
 followed by a fiery outburst. ‘Well,’ asked the president, ‘what is
 your decision?’
 
-40206m
+
 
 
 
@@ -48043,7 +48043,7 @@ Cavalcanti because he appeared disposed to interfere between us. In one
 respect you are right, for I am ready to quarrel with everyone today;
 but you have the first claim, M. Danglars.”
 
-40212m
+
 
 
 
@@ -48291,7 +48291,7 @@ Mercédès raised herself on her feverish arm.
 “M. de Monte Cristo!” she exclaimed; “and how is he connected with the
 question you asked me?”
 
-40219m
+
 
 
 
@@ -48349,7 +48349,7 @@ got into Albert’s _coupé_; and, as the young man had no reason to
 conceal where he was going, he called aloud, “To the Opera.” In his
 impatience he arrived before the beginning of the performance.
 
-40221m
+
 
 
 
@@ -48662,7 +48662,7 @@ made a sign to him, and he went out, closing the door after him.
 
 “Who are you, madame?” said the count to the veiled woman.
 
-40227m
+
 
 
 
@@ -48739,7 +48739,7 @@ bear your absence and my solitude.”
 “But,” exclaimed Monte Cristo, “why was I absent? And why were you
 alone?”
 
-40231m
+
 
 
 
@@ -49106,7 +49106,7 @@ houses, and which without the twenty millions and the legacies to my
 servants, may still amount to sixty millions.”
 
 
-40241m
+
 
 
 
@@ -49445,7 +49445,7 @@ had stepped back as Morcerf approached, and remained at a short
 distance. “And to you also, M. Morrel, my thanks are due. Come, there
 cannot be too many.”
 
-40248m
+
 
 
 
@@ -49604,7 +49604,7 @@ understood than among our hot-headed Parisians. Seek quietude and
 oblivion, so that you may return peaceably to France after a few years.
 Am I not right, M. de Château-Renaud?”
 
-40252m
+
 
 
 
@@ -49672,7 +49672,7 @@ you, but the Count of Morcerf has called me.”
 “Because the count is doubtless aware that I accompanied you to the
 meeting this morning.”
 
-40254m
+
 
 
 
@@ -49934,7 +49934,7 @@ you meet with any obstacle to remember that I have some power in this
 world, that I am happy to use that power in the behalf of those I love,
 and that I love you, Morrel.”
 
-40260m
+
 
 
 
@@ -50135,7 +50135,7 @@ honor of your visit I alluded to.”
 “You know that we shall fight till one of us is dead,” said the
 general, whose teeth were clenched with rage.
 
-40262m
+
 
 
 
@@ -50188,7 +50188,7 @@ show you today a face which the happiness of revenge makes young
 again—a face you must often have seen in your dreams since your
 marriage with Mercédès, my betrothed!”
 
-40268m
+
 
 
 
@@ -50234,7 +50234,7 @@ And at the very moment when the wheels of that coach crossed the
 gateway a report was heard, and a thick smoke escaped through one of
 the panes of the window, which was broken by the explosion.
 
-40270m
+
 
 
 
@@ -50279,7 +50279,7 @@ thinking of it.”
 
 “Bravo,” said Maximilian.
 
-40272m
+
 
 
 
@@ -50357,7 +50357,7 @@ must run away, for they would send here for me, or, rather, farewell
 till I see you again. Stay with grandpapa, Maximilian; I promise you
 not to persuade them to stay.”
 
-40274m
+
 
 
 
@@ -50416,7 +50416,7 @@ answered better than count.
 Villefort. “Prince Cavalcanti appears to be a young man of rare
 qualities.”
 
-40276m
+
 
 
 
@@ -50485,7 +50485,7 @@ have done from an electric shock.
 “It is, my dear Valentine,” said the baroness, “that you are,
 doubtless, suffering.”
 
-40280m
+
 
 
 
@@ -50573,7 +50573,7 @@ that moment; they heard the cause of the disturbance.
 
 “I told you so!” exclaimed Madame de Villefort. “Poor child!”
 
-40278m
+
 
 
 
@@ -50633,7 +50633,7 @@ is going to accuse you of weakness before God?”
 A mournful sob burst from Villefort’s heart; he approached the doctor,
 and seizing his arm,—“Valentine,” said he, “it is Valentine’s turn!”
 
-40284m
+
 
 
 
@@ -50698,7 +50698,7 @@ noble a woman!”
 the countess. But let us return to yourself. You have hastened to
 me—can I have the happiness of being useful to you?”
 
-40286m
+
 
 
 
@@ -51116,7 +51116,7 @@ contained in the hollow of his hand, and swallowed them.
 everyone, and you, M. de Villefort, will yourself see that no one
 deviates from them.”
 
-40294m
+
 
 
 
@@ -51226,7 +51226,7 @@ words, sir; I will not marry count Andrea Cavalcanti.”
 Danglars leaped from his chair and raised his eyes and arms towards
 heaven.
 
-40298m
+
 
 
 
@@ -51332,7 +51332,7 @@ suited me to marry you as soon as possible, on account of certain
 commercial speculations I am desirous of entering into.” Eugénie became
 uneasy.
 
-40302m
+
 
 
 
@@ -51517,22 +51517,22 @@ Eugénie that the horses were to the carriage, and that the baroness was
 waiting for her to pay her visits. We have seen them at Villefort’s;
 they proceeded then on their course.
 
-40306m
+
 
 
 
 
 -------- VOLUME FIVE --------
 
-50009m
 
 
 
-50011m
 
 
 
-50019m
+
+
+
 
 
 
@@ -51756,7 +51756,7 @@ totally different affair.”
 when you asked me to propose you. ‘Oh, I never make matches, my dear
 prince, it is my settled principle.’” Andrea bit his lips.
 
-50025m
+
 
 
 
@@ -51838,7 +51838,7 @@ entertainments of the fashionable world are collections of flowers
 which attract inconstant butterflies, famished bees, and buzzing
 drones.
 
-50025m
+
 
 
 
@@ -52010,7 +52010,7 @@ and disappeared in the second drawing-room.
 “Possibly,” said Danglars; “was not this murdered man an old
 galley-slave?”
 
-50025m
+
 
 
 
@@ -52162,7 +52162,7 @@ a woman; he perfectly understood them, and undertook to procure for me
 a man’s passport, and two days after I received this, to which I have
 added with my own hand, ‘travelling with his sister.’”
 
-50035m
+
 
 
 
@@ -52267,7 +52267,7 @@ which she also cut off, without expressing the least regret; on the
 contrary, her eyes sparkled with greater pleasure than usual under her
 ebony eyebrows.
 
-50039m
+
 
 
 
@@ -52630,7 +52630,7 @@ led in Paris.
 “Now then,” said Andrea, while dressing himself, “I’ll wait till he
 leaves, and then I’ll slip away.”
 
-50047m
+
 
 
 
@@ -52723,7 +52723,7 @@ were advanced to the rank of brigadier, and quite prepared for the
 fire, he had climbed out on the roof and was crouching down against the
 chimney-pots.
 
-50049m
+
 
 
 
@@ -52831,7 +52831,7 @@ for mercy’s sake do not deliver me up!”
 “Well, conceal me somewhere; you can say you were needlessly alarmed;
 you can turn their suspicions and save my life!”
 
-50053m
+
 
 
 
@@ -52867,7 +52867,7 @@ such ferocious honor.
 “Why, you said,” answered Mademoiselle Danglars, “that you would be
 condemned to die like the worst criminals.”
 
-50055m
+
 
 
 
@@ -52890,7 +52890,7 @@ Eugénie covered her face with her hands.
 “Oh, oh!” said Andrea, “you need not be ashamed, even though you did
 post after me. Was I not nearly your husband?”
 
-50056m
+
 
 
 
@@ -53219,7 +53219,7 @@ The procureur shook his head.
 
 “For all, even for myself among the rest,” replied Villefort.
 
-50063m
+
 
 
 
@@ -53288,7 +53288,7 @@ mankind treated me as a brother? Have men loved me? Have they spared
 me? Has anyone shown the mercy towards me that you now ask at my hands?
 No, madame, they struck me, always struck me!
 
-50065m
+
 
 
 
@@ -53552,7 +53552,7 @@ the death intended, caused life to circulate in your veins.”
 “Poison—death!” exclaimed Valentine, half believing herself under the
 influence of some feverish hallucination; “what are you saying, sir?”
 
-50071m
+
 
 
 
@@ -53630,7 +53630,7 @@ influence of delirium.”
 
 “Then you do not know who it is that attempts your life?”
 
-50073m
+
 
 
 
@@ -53747,7 +53747,7 @@ left the room. She only witnessed the withdrawal of the arm—the fair
 round arm of a woman but twenty-five years old, and who yet spread
 death around her.
 
-50077m
+
 
 
 
@@ -54015,7 +54015,7 @@ sick-nurse. She screamed aloud; then running to the door exclaimed:
 
 “Help, help!”
 
-50083m
+
 
 
 
@@ -54047,7 +54047,7 @@ heaven.
 “I say that Valentine is dead!” replied d’Avrigny, in a voice terrible
 in its solemn calmness.
 
-50085m
+
 
 
 
@@ -54105,7 +54105,7 @@ Villefort’s apartment, he beheld her extended lifeless on the floor.
 “Go to the assistance of Madame de Villefort,” he said to the nurse.
 “Madame de Villefort is ill.”
 
-50087m
+
 
 
 
@@ -54164,7 +54164,7 @@ to the door.
 
 “Yes, yes, yes!” continued the old man.
 
-50089m
+
 
 
 
@@ -54182,7 +54182,7 @@ dead!” and another voice which, like an echo repeated:
 
 “Dead,—dead!”
 
-50090m
+
 
 
 
@@ -54272,7 +54272,7 @@ last farewell, sir, of her sad remains; take the hand you expected to
 possess once more within your own, and then separate yourself from her
 forever. Valentine now requires only the ministrations of the priest.”
 
-50093m
+
 
 
 
@@ -54334,7 +54334,7 @@ friend.”
 “Oh, you rave, sir,” exclaimed Villefort, in vain endeavoring to escape
 the net in which he was taken.
 
-50095m
+
 
 
 
@@ -54500,7 +54500,7 @@ unclosed the lips.
 
 “Alas,” said d’Avrigny, “she is indeed dead, poor child!”
 
-50099m
+
 
 
 
@@ -54533,7 +54533,7 @@ accompany this gentleman. Here is the key of the door, so that you can
 go in and out as you please; you will bring the priest with you, and
 will oblige me by introducing him into my child’s room.”
 
-50101m
+
 
 
 
@@ -54687,7 +54687,7 @@ stepmother? Do you know?”
 “She is spending the day with the wife of the worthy gentleman who is
 receiving us.”
 
-50105m
+
 
 
 
@@ -54885,7 +54885,7 @@ Suddenly he rallied, made a violent effort to restrain himself, and
 then a smile gradually widened the features of his disturbed
 countenance.
 
-50109m
+
 
 
 
@@ -54963,7 +54963,7 @@ letter yesterday?”
 
 “I have brought my receipt.”
 
-50111m
+
 
 
 
@@ -55044,7 +55044,7 @@ Morcerf and her son.”
 
 “The mother retires into the country, and the son enters the army.”
 
-50113m
+
 
 
 
@@ -55177,7 +55177,7 @@ exterior boulevards, it reached the cemetery. More than fifty private
 carriages followed the twenty mourning-coaches, and behind them more
 than five hundred persons joined in the procession on foot.
 
-50117m
+
 
 
 
@@ -55196,7 +55196,7 @@ Beauchamp did the same.
 The count looked attentively through every opening in the crowd; he was
 evidently watching for someone, but his search ended in disappointment.
 
-50119m
+
 
 
 
@@ -55263,7 +55263,7 @@ said so yourself.”
 Morcerf’s. Do you recollect that ball, count, where you produced such
 an effect?”
 
-50121m
+
 
 
 
@@ -55327,7 +55327,7 @@ by every member of the family whenever he visited the Rue Meslay.
 
 “Maximilian has just returned, has he not, madame?” asked the count.
 
-50123m
+
 
 
 
@@ -55408,7 +55408,7 @@ entreat you.”
 “I make a hasty resolution?” said Morrel, shrugging his shoulders; “is
 there anything extraordinary in a journey?”
 
-50125m
+
 
 
 
@@ -55474,7 +55474,7 @@ the first, failed in releasing him from the count’s iron grasp.
 
 “I will prevent you.”
 
-50127m
+
 
 
 
@@ -55973,7 +55973,7 @@ right, sir, and no one can doubt my position.”
 These were the only words that this proud and violently enamoured woman
 could utter in response to Debray.
 
-50137m
+
 
 
 
@@ -56131,7 +56131,7 @@ without extorting a change of countenance:
 
 “Mother, we have no more money.”
 
-50141m
+
 
 
 
@@ -56192,36 +56192,36 @@ thirty-five francs.”
 Albert then took a pen, and wrote:
 
 
-                                                         Frs. _Coupé_,
-                                                         thirty-five
-                                                         francs........
-                                                         ..............
-                                                         ........ 35.
-                                                         From Châlons
-                                                         to Lyons you
-                                                         will go on by
-                                                         the
-                                                         steamboat..
-                                                         6. From Lyons
-                                                         to Avignon
-                                                         (still by
-                                                         steamboat)....
-                                                         ......... 16.
-                                                         From Avignon
-                                                         to Marseilles,
-                                                         seven
-                                                         francs........
-                                                         .......  7.
-                                                         Expenses on
-                                                         the road,
-                                                         about fifty
-                                                         francs........
-                                                         ....... 50.
-                                                         Total.........
-                                                         ..............
-                                                         ..............
-                                                         ............
-                                                         114 frs.
+Frs. _Coupé_, thirty-five francs	35.
+From Châlons to Lyons you will go on by the steamboat	6.
+From Lyons to Avignon (still by steamboat)	16.
+From Avignon to Marseilles, seven francs	7.
+Expenses on the road, about fifty francs	50.
+Total	114 frs.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 “Let us put down 120,” added Albert, smiling. “You see I am generous,
 am I not, mother?”
@@ -56333,7 +56333,7 @@ hand within his own he said, tenderly:
 too well to wish me to remain useless and idle with you; besides, I
 have signed.”
 
-50145m
+
 
 
 
@@ -56538,7 +56538,7 @@ gentleman!”
 “Well, then, lend him the twenty francs,” said the keeper, leaning on
 the other shoulder; “surely you will not refuse a comrade!”
 
-50151m
+
 
 
 
@@ -56596,7 +56596,7 @@ Andrea less than themselves, for the wily youth, instead of making use
 of his privilege of waiting to be claimed on his entry into La Force,
 had maintained a rigid silence.
 
-50153m
+
 
 
 
@@ -56678,7 +56678,7 @@ Andrea threw himself upon the bed; the keeper retired.
 “Oh, no. You must have much to tell me, since you have come to seek
 me.”
 
-50155m
+
 
 
 
@@ -56763,7 +56763,7 @@ play with the thunderbolt they have laid aside for a moment, but which
 they can take up again instantly, if you attempt to intercept their
 movements.”
 
-50157m
+
 
 
 
@@ -57116,7 +57116,7 @@ mine, but in those of others; thus your crime, known by two persons,
 suspected by many, will soon become public, and, as I told you just
 now, you no longer speak to the husband, but to the judge.”
 
-50165m
+
 
 
 
@@ -57195,7 +57195,7 @@ one hand against the other.
 
 “No, no,” she vociferated, “no, you cannot wish that!”
 
-50169m
+
 
 
 
@@ -57210,7 +57210,7 @@ queen herself, I would send to the executioner; but to you I shall be
 merciful. To you I will say, ‘Have you not, madame, put aside some of
 the surest, deadliest, most speedy poison?’”
 
-50170m
+
 
 
 
@@ -57232,7 +57232,7 @@ the surest, deadliest, most speedy poison?’”
 
 “In the name of our child! Ah, for the sake of our child, let me live!”
 
-50167m
+
 
 
 
@@ -57607,7 +57607,7 @@ no importance. The lawyer was a young man with light hair whose face
 expressed a hundred times more emotion than that which characterized
 the prisoner.
 
-50181m
+
 
 
 
@@ -57677,7 +57677,7 @@ fashion. M. de Villefort pressed his hand upon his brow, which, at
 first pale, had become red and burning; then he suddenly arose and
 looked around as though he had lost his senses—he wanted air.
 
-50183m
+
 
 
 
@@ -57719,7 +57719,7 @@ waited anxiously.
 
 “My father is king’s attorney,” replied Andrea calmly.
 
-50179m
+
 
 
 
@@ -57954,7 +57954,7 @@ He put out his hand to remove the object; it was a fan which Madame de
 Villefort had left in the carriage; this fan awakened a recollection
 which darted through his mind like lightning. He thought of his wife.
 
-50189m
+
 
 
 
@@ -58009,7 +58009,7 @@ have performed a good action, and my heart will be lighter.”
 
 And the procureur breathed more freely than he had done for some time.
 
-50191m
+
 
 
 
@@ -58077,7 +58077,7 @@ that he may not see——”
 
 “Then he must be playing in the garden; go and see.”
 
-50193m
+
 
 
 
@@ -58144,7 +58144,7 @@ dishevelled hair, he who had never felt compassion for anyone
 determined to seek his father, that he might have someone to whom he
 could relate his misfortunes,—someone by whose side he might weep.
 
-50195m
+
 
 
 
@@ -58264,7 +58264,7 @@ digging the earth with fury.
 
 “It is not here!” he cried. “It is not here!”
 
-50197m
+
 
 
 
@@ -58345,7 +58345,7 @@ of Monte Cristo appeared on the threshold. The young people uttered a
 cry of joy, while Maximilian raised his head, but let it fall again
 immediately.
 
-50201m
+
 
 
 
@@ -58427,7 +58427,7 @@ Maximilian cast a look of disdain, almost of anger, on the count.
 
 “We must leave you,” said Monte Cristo.
 
-50203m
+
 
 
 
@@ -58491,7 +58491,7 @@ as Noirtier was in the custom of doing when saying “Yes.”
 
 “Good; he accepts,” said Monte Cristo. “Now let us go.”
 
-50205m
+
 
 
 
@@ -58628,7 +58628,7 @@ is Albert de Morcerf!”
 
 “How so?—you were looking the other way.”
 
-50209m
+
 
 
 
@@ -58697,7 +58697,7 @@ Monte Cristo advanced a few steps, which were heard on the gravel.
 Mercédès raised her head, and uttered a cry of terror on beholding a
 man before her.
 
-50211m
+
 
 
 
@@ -58768,7 +58768,7 @@ because you have had strength, because you have had trust in God, and
 God has sustained you. But as for me, I have been a coward; I have
 denied God and he has abandoned me.”
 
-50213m
+
 
 
 
@@ -58825,7 +58825,7 @@ and wicked, or rather, immovable as fate. Then I launched out into the
 path that was opened to me. I overcame every obstacle, and reached the
 goal; but woe to those who stood in my pathway!”
 
-50215m
+
 
 
 
@@ -59015,7 +59015,7 @@ to Dantès, but Monte Cristo found it equally short. Each stroke of the
 oar seemed to awaken a new throng of ideas, which sprang up with the
 flying spray of the sea.
 
-50219m
+
 
 
 
@@ -59086,7 +59086,7 @@ what means no one knows; but he made it, and there is the evidence yet
 remaining of his work. Do you see it?” and the man held the torch to
 the wall.
 
-50223m
+
 
 
 
@@ -59248,7 +59248,7 @@ story touched me more than it would others.”
 
 “Then, sir, since you are so liberal, I ought to offer you something.”
 
-50227m
+
 
 
 
@@ -59339,7 +59339,7 @@ Then, as he departed, he fixed his eyes upon the gloomy prison.
 “Woe,” he cried, “to those who confined me in that wretched prison; and
 woe to those who forgot that I was there!”
 
-50229m
+
 
 
 
@@ -59364,7 +59364,7 @@ little enclosure, railed in, and shaded by four cypress-trees. Morrel
 was leaning against one of these, mechanically fixing his eyes on the
 graves. His grief was so profound that he was nearly unconscious.
 
-50231m
+
 
 
 
@@ -59489,7 +59489,7 @@ a fable, but an allegory.”
 “Immediately; the steamer waits, and in an hour I shall be far from
 you. Will you accompany me to the harbor, Maximilian?”
 
-50233m
+
 
 
 
@@ -59531,7 +59531,7 @@ having examined it in a manner almost reverential, he said:
 
 “Good! I have it still!”
 
-50235m
+
 
 
 
@@ -59609,7 +59609,7 @@ day.”
 “What do you mean?—of whom do you speak? Was it the Englishman who
 carried off 3,000 crowns from here the other day?”
 
-50237m
+
 
 
 
@@ -59680,7 +59680,7 @@ pocket-book, in which he had just placed a letter.
 “Casa Pastrini!” said the _cicerone_ to the coachman, and the carriage
 drove rapidly on.
 
-50239m
+
 
 
 
@@ -59750,7 +59750,7 @@ dull, and rainy, and it was much more pleasant for a traveller to
 remain in the warm carriage than to put his head out of the window to
 make inquiries of a postilion whose only answer was “_Non capisco_.”
 
-50241m
+
 
 
 
@@ -59823,7 +59823,7 @@ the carriage was about to dash; but the vehicle turned to one side,
 leaving the barrier behind and Danglars saw that it was one of the
 ramparts encircling Rome.
 
-50243m
+
 
 
 
@@ -59881,7 +59881,7 @@ certainly not intended to penetrate the fissures of the Campagna, he
 slid down like Peppino, and closing his eyes fell upon his feet. As he
 touched the ground, he opened his eyes.
 
-50245m
+
 
 
 
@@ -60011,7 +60011,7 @@ alternative seemed the most prudent, so he waited until twelve o’clock.
 During all this time a sentinel, who had been relieved at eight
 o’clock, had been watching his door.
 
-50249m
+
 
 
 
@@ -60200,7 +60200,7 @@ indifference. “I shall get them all in time.”
 jest,—“as for that you won’t get them at all. Go to the devil! You do
 not know with whom you have to deal!”
 
-50253m
+
 
 
 
@@ -60239,7 +60239,7 @@ brought a small loaf. “How much?” asked Danglars.
 “Four thousand nine hundred and ninety-eight louis,” said Peppino; “You
 have paid two louis in advance.”
 
-50255m
+
 
 
 
@@ -60527,7 +60527,7 @@ he had been just before from hunger and misery.
 
 “Then who are you?”
 
-50261m
+
 
 
 
@@ -60624,7 +60624,7 @@ stern of the boat, which had been decorated with a blue carpet for his
 accommodation, stood up with his arms crossed. The rowers waited, their
 oars half lifted out of the water, like birds drying their wings.
 
-50265m
+
 
 
 
@@ -60728,7 +60728,7 @@ and alarm the house with his cries. You, count, who are more than
 mortal, will, I am sure, lead me to death by a pleasant path, will you
 not?”
 
-50267m
+
 
 
 
@@ -60788,7 +60788,7 @@ than ours.”
 smile which made him so handsome; “I have descended from a planet
 called grief.”
 
-50269m
+
 
 
 
@@ -60858,7 +60858,7 @@ I have wrought. Now, supposing I am deceived, supposing this man has
 not been unhappy enough to merit happiness. Alas, what would become of
 me who can only atone for evil by doing good?”
 
-50271m
+
 
 
 
@@ -60938,7 +60938,7 @@ possession of the young man, his hands relaxed their hold, the objects
 in the room gradually lost their form and color, and his disturbed
 vision seemed to perceive doors and curtains open in the wall.
 
-50273m
+
 
 
 
@@ -60991,7 +60991,7 @@ in the preservation of these two existences!”
 Valentine seized the count’s hand, and in her irresistible impulse of
 joy carried it to her lips.
 
-50275m
+
 
 
 
@@ -61075,7 +61075,7 @@ Haydée, uttering a cry, sprang into them.
 brother, husband! I love you as my life, for you are the best, the
 noblest of created beings!”
 
-50277m
+
 
 
 
@@ -61100,7 +61100,7 @@ said; “but whether it be for recompense or punishment, I accept my
 fate. Come, Haydée, come!” and throwing his arm around the young girl’s
 waist, he pressed the hand of Valentine, and disappeared.
 
-50279m
+
 
 
 
@@ -61141,7 +61141,7 @@ beckoned him towards them.
 
 “Yes; read it.”
 
-50281m
+
 
 
 
@@ -61176,7 +61176,7 @@ hope_.’—Your friend,
 
 “Edmond Dantès, _Count of Monte Cristo_.”
 
-50282m
+
 
 
 

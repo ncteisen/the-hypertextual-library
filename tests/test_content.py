@@ -23,11 +23,21 @@ def sections(slug, lines):
 
 
 def words(text):
-    # Some chapter title pages in Monte Cristo include image IDs such as 20009m.
-    return Counter(w for w in re.findall(r"[^\W_]+", text.casefold()) if not re.fullmatch(r"\d+m", w))
+    return Counter(re.findall(r"[^\W_]+", text.casefold()))
 
 
 class ContentTests(unittest.TestCase):
+    def test_reader_text_has_no_orphaned_image_names_or_html_tags(self):
+        debris = re.compile(r"^[ \t]*(?:\d{4,}m|\[Illustration\]|cover|/)[ \t]*$|</?(?:img|b|i|p|span)\b[^>]*>",
+                            re.IGNORECASE | re.MULTILINE)
+        for work in json.loads((ROOT / "data.json").read_text(encoding="utf-8"))["books"]:
+            slug = work["uniquename"]
+            text = (ROOT / "books" / slug / "text.txt").read_text(encoding="utf-8")
+            with self.subTest(slug=slug):
+                self.assertIsNone(debris.search(text))
+                if work.get("gutenbergMarkup"):
+                    self.assertEqual(len(re.findall(r"_(?!\{\d+\})", text)) % 2, 0)
+
     def test_all_sections_keep_the_source_words_and_have_body_text(self):
         # These labels correct misprints without shifting existing line links.
         corrections = {

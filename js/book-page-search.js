@@ -210,7 +210,7 @@
         function render() {
             $('selection-tools').hidden = true;
             selected = null;
-            ReaderView.page(model, page, trail.matches, notebook.items(), target, book.verse);
+            ReaderView.page(model, page, trail.matches, notebook.items(), target, book.verse, turn);
             for (const button of document.querySelectorAll('.last')) button.disabled = page === 1;
             for (const button of document.querySelectorAll('.next')) button.disabled = page === total;
             for (const number of document.querySelectorAll('.page_number')) {

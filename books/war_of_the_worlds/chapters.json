@@ -1,5 +1,5 @@
 [
-  {"line": 19, "title": "Contents"},
+  {"line": 19, "title": "Contents", "contents": true},
   {"line": 58, "title": "Book One. The Coming of the Martians · I. The Eve of the War", "skip": 8},
   {"line": 282, "title": "II. The Falling Star", "skip": 2},
   {"line": 427, "title": "III. On Horsell Common", "skip": 2},

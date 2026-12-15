@@ -3,12 +3,50 @@
 		{
 			"title": "Ulysses",
 			"author": "James Joyce",
-			"uniquename": "ulysses"
+			"uniquename": "ulysses",
+			"lineBreaks": [
+				[346, 348], [373, 375], [437, 442], [559, 561], [685, 686],
+				[880, 883], [889, 892], [900, 903], [1114, 1116], [1227, 1229],
+				[1247, 1248], [1264, 1265], [1291, 1296], [1560, 1561], [1655, 1656],
+				[1717, 1718], [1829, 1830], [2066, 2069], [2136, 2137], [2275, 2278],
+				[2810, 2813], [3021, 3022], [3030, 3031], [3163, 3165], [3364, 3367],
+				[3386, 3390], [3480, 3481], [3550, 3553], [4155, 4158], [4441, 4443],
+				[5074, 5075], [5420, 5421], [5454, 5455], [5486, 5487], [6049, 6050],
+				[6124, 6125], [6209, 6212], [6298, 6302], [6532, 6534], [6997, 6998],
+				[7023, 7024], [7039, 7041], [7075, 7076], [7105, 7107], [7139, 7140],
+				[7196, 7197], [7205, 7206], [7237, 7239], [7403, 7406], [7826, 7827],
+				[8499, 8500], [8519, 8521], [8752, 8756], [8767, 8769], [8859, 8862],
+				[8890, 8893], [8919, 8920], [9115, 9116], [9148, 9149], [9326, 9328],
+				[9702, 9724], [9771, 9772], [9913, 9914], [10223, 10224], [10251, 10260],
+				[10291, 10296], [10308, 10316], [12216, 12222], [13162, 13163], [13221, 13222],
+				[13431, 13432], [13638, 13641], [14764, 14765],
+				[14786, 14787], [15145, 15152], [17814, 17815], [18197, 18199], [18208, 18210],
+				[18663, 18665], [18922, 18923], [19973, 19976], [19990, 19993], [20008, 20010],
+				[20296, 20297], [20390, 20393], [20586, 20589], [20620, 20621], [20853, 20854],
+				[20981, 20983], [21165, 21167], [21506, 21509], [21658, 21659], [21722, 21725],
+				[21800, 21802], [21977, 21978], [21984, 21987], [22598, 22604], [22809, 22812],
+				[22820, 22825], [22843, 22846], [23496, 23497], [23552, 23553], [23646, 23647],
+				[23667, 23670], [23746, 23749], [23815, 23819], [23895, 23897], [24234, 24242],
+				[24281, 24282], [24407, 24408], [24448, 24449], [24487, 24488], [24816, 24817],
+				[24869, 24874], [24881, 24882], [24917, 24919], [25003, 25004], [25020, 25021],
+				[25321, 25322], [25334, 25335], [25846, 25847], [26223, 26224], [26554, 26557],
+				[27512, 27513], [28120, 28125], [28135, 28139], [28145, 28149], [28604, 28605],
+				[28669, 28674], [28685, 28703], [28978, 28981], [29245, 29246], [29252, 29253],
+				[29416, 29417]
+			],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "Portrait of the Artist as a Young Man",
 			"author": "James Joyce",
-			"uniquename": "portrait"
+			"uniquename": "portrait",
+			"lineBreaks": [
+				[16, 17], [20, 20], [27, 30], [49, 56], [146, 149],
+				[351, 359], [365, 368], [433, 436], [455, 459], [686, 687],
+				[706, 713], [3364, 3379], [3665, 3667], [7943, 7947], [8444, 8462],
+				[9765, 9766]
+			],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "Dubliners",
@@ -18,188 +56,315 @@
 		{
 			"title": "War and Peace",
 			"author": "Leo Tolstoy",
-			"uniquename": "war_and_peace"
+			"uniquename": "war_and_peace",
+			"lineBreaks": [
+				[15133, 15133], [17843, 17843], [21522, 21522], [25078, 25078], [27649, 27649],
+				[31159, 31159], [35100, 35100], [42342, 42342], [48056, 48056], [50725, 50725],
+				[52856, 52856], [55182, 55182], [57917, 57917], [60548, 60548]
+			],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "Pride and Prejudice",
 			"author": "Jane Austen",
-			"uniquename": "pride_and_prejudice"
+			"uniquename": "pride_and_prejudice",
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "Great Expectations",
 			"author": "Charles Dickens",
-			"uniquename": "great_expectations"
+			"uniquename": "great_expectations",
+			"lineBreaks": [[4353, 4358]],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "A Tale of Two Cities",
 			"author": "Charles Dickens",
-			"uniquename": "tale_of_two_cities"
+			"uniquename": "tale_of_two_cities",
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "The King James Bible",
 			"author": "God",
-			"uniquename": "bible"
+			"uniquename": "bible",
+			"numberedVerses": true,
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "Alice's Adventures in Wonderland",
 			"author": "Lewis Carroll",
-			"uniquename": "alice"
+			"uniquename": "alice",
+			"lineBreaks": [
+				[226, 229], [283, 291], [545, 588], [983, 1021], [1337, 1340],
+				[1352, 1355], [1661, 1662], [1670, 1672], [2651, 2660], [2688, 2697],
+				[2717, 2735], [2812, 2815], [3134, 3162]
+			],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "The Adventures of Sherlock Holmes",
 			"author": "Arthur Conan Doyle",
-			"uniquename": "sherlock_holmes"
+			"uniquename": "sherlock_holmes",
+			"lineBreaks": [[1080, 1081]],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "The Yellow Wallpaper",
 			"author": "Charlotte Perkins Gilman",
-			"uniquename": "yellow_wallpaper"
+			"uniquename": "yellow_wallpaper",
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "The Adventures of Huckleberry Finn",
 			"author": "Mark Twain",
-			"uniquename": "huck_finn"
+			"uniquename": "huck_finn",
+			"lineBreaks": [[11402, 11403]],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "Frankenstein",
 			"author": "Mary Shelley",
-			"uniquename": "frankenstein"
+			"uniquename": "frankenstein",
+			"lineBreaks": [[1475, 1480], [1955, 1956], [2811, 2818], [4833, 4840]],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "Narrative of the Life of Frederick Douglass, an American Slave",
 			"author": "Frederick Douglass",
-			"uniquename": "frederick_douglass"
+			"uniquename": "frederick_douglass",
+			"lineBreaks": [[740, 741], [1601, 1612], [2523, 2524], [3393, 3411], [3477, 3553]],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "Metamorphosis",
 			"author": "Franz Kafka",
-			"uniquename": "metamorphosis"
+			"uniquename": "metamorphosis",
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "The Importance of Being Earnest",
 			"author": "Oscar Wilde",
-			"uniquename": "being_earnest"
+			"uniquename": "being_earnest",
+			"lineBreaks": [[4, 12], [35, 43]],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "The Adventures of Tom Sawyer",
 			"author": "Mark Twain",
-			"uniquename": "tom_sawyer"
+			"uniquename": "tom_sawyer",
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "Moby-Dick; or, The Whale",
 			"author": "Herman Melville",
-			"uniquename": "moby_dick"
+			"uniquename": "moby_dick",
+			"lineBreaks": [
+				[32, 43], [136, 141], [152, 157], [170, 174], [179, 183],
+				[229, 233], [271, 285], [303, 323], [351, 356], [481, 485],
+				[1884, 1907], [6610, 6612], [6617, 6626]
+			],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "The Great Gatsby",
 			"author": "F. Scott Fitzgerald",
-			"uniquename": "great_gatsby"
+			"uniquename": "great_gatsby",
+			"lineBreaks": [
+				[3, 6], [2599, 2602], [3212, 3214], [3223, 3226], [5739, 5740],
+				[6022, 6028], [6032, 6037]
+			],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "Dracula",
 			"author": "Bram Stoker",
-			"uniquename": "dracula"
+			"uniquename": "dracula",
+			"lineBreaks": [[20, 22], [453, 454], [1463, 1464], [6547, 6548]],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "Jane Eyre: An Autobiography",
 			"author": "Charlotte Bronte",
-			"uniquename": "jane_eyre"
+			"uniquename": "jane_eyre",
+			"lineBreaks": [
+				[1, 2], [8, 24], [202, 205], [805, 806], [817, 840],
+				[5191, 5192], [10973, 10974], [12535, 12593], [17370, 17375]
+			],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "Wuthering Heights",
 			"author": "Emily Bronte",
-			"uniquename": "wuthering_heights"
+			"uniquename": "wuthering_heights",
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "Middlemarch",
 			"author": "George Eliot",
-			"uniquename": "middlemarch"
+			"uniquename": "middlemarch",
+			"lineBreaks": [
+				[5, 6], [193, 195], [885, 891], [1324, 1325], [1699, 1701],
+				[1750, 1751], [2018, 2022], [2440, 2441], [2487, 2489], [2656, 2658],
+				[2887, 2890], [3787, 3791], [4213, 4215], [4983, 4993], [5774, 5787],
+				[6283, 6287], [6822, 6824], [7187, 7191], [7631, 7633], [7809, 7812],
+				[8245, 8248], [8573, 8579], [9179, 9182], [9626, 9628], [10103, 10112],
+				[10586, 10587], [10932, 10940], [11104, 11105], [11728, 11734], [12144, 12145],
+				[12603, 12605], [12845, 12850], [13163, 13170], [13601, 13613], [14236, 14250],
+				[14824, 14825], [15028, 15029], [15454, 15468], [15927, 15934], [16493, 16495],
+				[16694, 16696], [17151, 17159], [17417, 17420], [17444, 17445], [18654, 18661],
+				[18720, 18721], [18786, 18799], [18879, 18884], [19257, 19260], [19431, 19436],
+				[19835, 19844], [20316, 20318], [21245, 21261], [21728, 21732], [21914, 21923],
+				[22713, 22726], [23127, 23135], [23877, 23882], [24006, 24007], [24968, 24970],
+				[25756, 25762], [26423, 26426], [26496, 26497], [26630, 26632], [26997, 27002],
+				[27301, 27313], [27601, 27602], [28011, 28012], [29173, 29175], [29329, 29330],
+				[29487, 29488], [30216, 30225], [30611, 30614], [30885, 30886], [31405, 31410],
+				[31808, 31809], [31956, 31960], [32268, 32272]
+			],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "The Picture of Dorian Gray",
 			"author": "Oscar Wilde",
-			"uniquename": "dorian_gray"
+			"uniquename": "dorian_gray",
+			"lineBreaks": [
+				[3209, 3212], [3233, 3235], [3242, 3248], [6110, 6123], [6136, 6137],
+				[8184, 8185]
+			],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "The Time Machine",
 			"author": "H. G. Wells",
-			"uniquename": "time_machine"
+			"uniquename": "time_machine",
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "The War of the Worlds",
 			"author": "H. G. Wells",
-			"uniquename": "war_of_the_worlds"
+			"uniquename": "war_of_the_worlds",
+			"lineBreaks": [[11, 14]],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "The Souls of Black Folk",
 			"author": "W. E. B. Du Bois",
 			"uniquename": "souls_of_black_folk",
+			"lineBreaks": [
+				[84, 96], [217, 219], [227, 228], [388, 397], [1581, 1588],
+				[1942, 1949], [2267, 2270], [2805, 2811], [4125, 4127], [4763, 4765],
+				[4773, 4784], [5044, 5045], [5079, 5083], [5238, 5243], [5434, 5438],
+				[5657, 5661], [5757, 5765], [6331, 6338], [6447, 6449], [6528, 6530],
+				[6536, 6539], [6565, 6568], [6593, 6594], [6621, 6624], [6629, 6635]
+			],
+			"gutenbergMarkup": true,
 			"sort_author": "Du Bois"
 		},
 		{
 			"title": "The Call of the Wild",
 			"author": "Jack London",
-			"uniquename": "call_of_the_wild"
+			"uniquename": "call_of_the_wild",
+			"lineBreaks": [[30, 33]],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "White Fang",
 			"author": "Jack London",
-			"uniquename": "white_fang"
+			"uniquename": "white_fang",
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "The Secret Garden",
 			"author": "Frances Hodgson Burnett",
-			"uniquename": "secret_garden"
+			"uniquename": "secret_garden",
+			"lineBreaks": [[279, 282], [3404, 3407], [8703, 8707], [8972, 8973]],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "Anne of Green Gables",
 			"author": "L. M. Montgomery",
-			"uniquename": "anne_of_green_gables"
+			"uniquename": "anne_of_green_gables",
+			"lineBreaks": [
+				[343, 344], [1861, 1862], [2948, 2949], [4830, 4833], [4860, 4861],
+				[4879, 4880], [4894, 4895], [5264, 5265], [8090, 8091], [9131, 9132]
+			],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "The Count of Monte Cristo",
 			"author": "Alexandre Dumas and Auguste Maquet",
-			"uniquename": "count_of_monte_cristo"
+			"uniquename": "count_of_monte_cristo",
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "Crime and Punishment",
 			"author": "Fyodor Dostoyevsky",
-			"uniquename": "crime_and_punishment"
+			"uniquename": "crime_and_punishment",
+			"lineBreaks": [[433, 434], [438, 439], [6387, 6388]],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "The Brothers Karamazov",
 			"author": "Fyodor Dostoyevsky",
-			"uniquename": "brothers_karamazov"
+			"uniquename": "brothers_karamazov",
+			"lineBreaks": [
+				[4518, 4519], [4551, 4552], [4639, 4640], [4652, 4677], [4689, 4692],
+				[4710, 4727], [10324, 10329], [10351, 10356], [10456, 10462], [11504, 11507],
+				[20015, 20017], [20660, 20661], [20666, 20667], [20672, 20673], [20678, 20679],
+				[20684, 20685], [20692, 20693], [20698, 20699], [20932, 20938], [28441, 28454]
+			],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "The Scarlet Letter",
 			"author": "Nathaniel Hawthorne",
-			"uniquename": "scarlet_letter"
+			"uniquename": "scarlet_letter",
+			"lineBreaks": [[11, 20]],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "Uncle Tom's Cabin",
 			"author": "Harriet Beecher Stowe",
-			"uniquename": "uncle_toms_cabin"
+			"uniquename": "uncle_toms_cabin",
+			"lineBreaks": [
+				[1, 3], [65, 69], [1326, 1328], [1333, 1335], [1363, 1364],
+				[4429, 4430], [5469, 5471], [6662, 6665], [6762, 6764],
+				[12266, 12269], [12282, 12285], [12297, 12298], [13427, 13428], [14841, 14846],
+				[14851, 14856], [15109, 15112], [15740, 15745], [15753, 15758], [16282, 16285],
+				[16300, 16304], [16638, 16641], [17460, 17464], [17676, 17677], [17684, 17686],
+				[17691, 17692], [18357, 18364], [18531, 18544], [18613, 18626], [19324, 19331],
+				[19760, 19761], [20754, 20755]
+			],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "The Jungle",
 			"author": "Upton Sinclair",
-			"uniquename": "the_jungle"
+			"uniquename": "the_jungle",
+			"lineBreaks": [[323, 326], [2970, 2971], [6284, 6289], [6294, 6301]],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "Treasure Island",
 			"author": "Robert Louis Stevenson",
-			"uniquename": "treasure_island"
+			"uniquename": "treasure_island",
+			"lineBreaks": [
+				[19, 35], [137, 138], [266, 269], [1394, 1394], [4850, 4851],
+				[4902, 4905], [6719, 6720], [6892, 6893], [7455, 7456]
+			],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "A Christmas Carol in Prose; Being a Ghost Story of Christmas",
 			"author": "Charles Dickens",
-			"uniquename": "christmas_carol"
+			"uniquename": "christmas_carol",
+			"lineBreaks": [[3, 5], [19, 21], [424, 425]],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "Leaves of Grass",
 			"author": "Walt Whitman",
 			"uniquename": "leaves_of_grass",
+			"gutenbergMarkup": true,
 			"verse": true
 		},
 		{
@@ -210,39 +375,55 @@
 		{
 			"title": "The Odyssey",
 			"author": "Homer",
-			"uniquename": "odyssey"
+			"uniquename": "odyssey",
+			"lineBreaks": [[45, 48], [334, 335]],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "Sense and Sensibility",
 			"author": "Jane Austen",
-			"uniquename": "sense_and_sensibility"
+			"uniquename": "sense_and_sensibility",
+			"lineBreaks": [[5989, 5992], [12099, 12100]],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "Emma",
 			"author": "Jane Austen",
-			"uniquename": "emma"
+			"uniquename": "emma",
+			"lineBreaks": [
+				[2282, 2285], [2326, 2337], [2394, 2395], [2400, 2401], [2616, 2620],
+				[9499, 9500], [14751, 14752], [15343, 15344]
+			],
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "Persuasion",
 			"author": "Jane Austen",
-			"uniquename": "persuasion"
+			"uniquename": "persuasion",
+			"gutenbergMarkup": true
 		},
 		{
 			"title": "Northanger Abbey",
 			"author": "Jane Austen",
 			"uniquename": "northanger_abbey",
+			"lineBreaks": [[111, 112], [117, 118], [124, 126], [131, 133], [138, 139]],
 			"gutenbergMarkup": true
 		},
 		{
 			"title": "Mansfield Park",
 			"author": "Jane Austen",
 			"uniquename": "mansfield_park",
+			"lineBreaks": [[5398, 5399], [5404, 5405], [10058, 10059], [10191, 10192]],
 			"gutenbergMarkup": true
 		},
 		{
 			"title": "The Tenant of Wildfell Hall",
 			"author": "Anne Brontë",
 			"uniquename": "tenant_of_wildfell_hall",
+			"lineBreaks": [
+				[1, 2], [497, 498], [6091, 6124], [6981, 6984], [8676, 8679],
+				[18067, 18068]
+			],
 			"sort_author": "Bronte",
 			"gutenbergMarkup": true
 		},
@@ -250,6 +431,28 @@
 			"title": "The Mysteries of Udolpho",
 			"author": "Ann Radcliffe",
 			"uniquename": "mysteries_of_udolpho",
+			"lineBreaks": [
+				[1, 4], [15, 19], [220, 221], [286, 299], [631, 635],
+				[682, 690], [697, 705], [717, 720], [727, 730], [737, 740],
+				[748, 755], [832, 834], [1148, 1160], [1301, 1302], [1522, 1531],
+				[2077, 2086], [2099, 2101], [2347, 2355], [2414, 2423], [3061, 3067],
+				[3121, 3123], [3190, 3199], [3219, 3245], [3586, 3589], [4191, 4207],
+				[4270, 4278], [4443, 4446], [5033, 5039], [5206, 5209], [6134, 6143],
+				[7018, 7020], [7180, 7197], [7379, 7410], [7417, 7419], [7626, 7629],
+				[7774, 7897], [7904, 7912], [8019, 8023], [8030, 8048], [9007, 9095],
+				[9107, 9108], [9181, 9182], [9316, 9317], [9675, 9680], [10574, 10577],
+				[12009, 12011], [12906, 12907], [13069, 13072], [13729, 13733], [14402, 14403],
+				[14697, 14701], [15156, 15159], [15625, 15629], [15865, 15868], [16514, 16517],
+				[16712, 16716], [17302, 17309], [18390, 18399], [18470, 18496], [18703, 18724],
+				[18806, 18809], [19624, 19633], [19738, 19741], [19823, 19826], [20460, 20464],
+				[20536, 20599], [20606, 20611], [21086, 21090], [21172, 21250], [21641, 21644],
+				[21949, 21955], [22672, 22678], [22973, 22974], [23076, 23078], [23470, 23474],
+				[23820, 23830], [23924, 23982], [24126, 24131], [24708, 24712], [24762, 24777],
+				[25210, 25215], [25355, 25356], [25714, 25718], [26214, 26222], [26264, 26281],
+				[26440, 26444], [26545, 26558], [26566, 26567], [26692, 26696], [27419, 27422],
+				[27887, 27889], [28282, 28286], [28436, 28440], [29020, 29026], [29428, 29431],
+				[29488, 29536], [29712, 29718]
+			],
 			"gutenbergMarkup": true
 		},
 		{

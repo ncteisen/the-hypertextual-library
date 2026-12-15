@@ -153,7 +153,9 @@ class GeneratorTests(unittest.TestCase):
     def test_bad_optional_fields_are_rejected_before_rendering(self):
         for key, value in (
             ("sort_author", []), ("sort_author", "  "), ("verse", "false"),
-            ("verse", 1), ("gutenbergMarkup", "false"), ("translator", 4), ("source", "/local/path"),
+            ("verse", 1), ("gutenbergMarkup", "false"), ("numberedVerses", 1),
+            ("lineBreaks", [1]), ("lineBreaks", [[False, 1]]), ("lineBreaks", [[2, 1]]),
+            ("lineBreaks", [[1, 50]]), ("translator", 4), ("source", "/local/path"),
             ("source", "https://"), ("source", "http://[missing"),
             ("source", "https://example.com:abc/"), ("source", {}),
         ):
@@ -193,7 +195,8 @@ class GeneratorTests(unittest.TestCase):
     def test_chapter_ranges_cannot_overlap_or_leave_the_text(self):
         good = {"line": 1, "title": "Chapter", "skip": 2}
         for chapters in ([], [dict(good, line=0)], [dict(good, line=True)], [dict(good, title=" ")],
-                         [dict(good, skip=-1)], [dict(good, line=2)], [good, dict(good, line=2, skip=0)]):
+                         [dict(good, skip=-1)], [dict(good, contents=1)], [dict(good, line=2)],
+                         [good, dict(good, line=2, skip=0)]):
             with self.subTest(chapters=chapters):
                 with self.assertRaises(ValueError):
                     generator.validate_chapters(chapters, "line one\nline two", "test")

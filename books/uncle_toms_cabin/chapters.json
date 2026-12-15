@@ -1,5 +1,6 @@
 [
-  {"line": 8, "title": "Contents"},
+  {"line": 8, "title": "Contents", "contents": true},
+  {"line": 61, "title": "List of Illustrations"},
   {"line": 74, "title": "Volume I · Chapter I. In Which the Reader Is Introduced to a Man of Humanity", "skip": 4},
   {"line": 528, "title": "Chapter II. The Mother", "skip": 2},
   {"line": 678, "title": "Chapter III. The Husband and Father", "skip": 2},

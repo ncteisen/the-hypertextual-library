@@ -1,5 +1,5 @@
 [
-  {"line": 14, "title": "Contents"},
+  {"line": 14, "title": "Contents", "contents": true},
   {"line": 144, "title": "Part I · Book I. The History Of A Family · Chapter I. Fyodor Pavlovitch Karamazov", "skip": 12},
   {"line": 278, "title": "Chapter II. He Gets Rid Of His Eldest Son", "skip": 2},
   {"line": 395, "title": "Chapter III. The Second Marriage And The Second Family", "skip": 2},

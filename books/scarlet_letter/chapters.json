@@ -1,6 +1,6 @@
 [
   {"line": 32, "title": "Preface to the Second Edition"},
-  {"line": 69, "title": "Contents"},
+  {"line": 69, "title": "Contents", "contents": true},
   {"line": 132, "title": "List of Illustrations"},
   {"line": 208, "title": "The Custom-House"},
   {"line": 1587, "title": "I. The Prison-Door", "skip": 3},

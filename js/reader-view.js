@@ -54,7 +54,7 @@ const ReaderView = (() => {
 
     // Hidden punctuation still counts in Range.toString(), keeping selections
     // aligned with the source even after an italic phrase or a two-character dash.
-    function typeset(span, text, ranges, italic) {
+    function typeset(span, text, ranges, italic, base = 0) {
         let parent = span;
         function hide(value) {
             const token = element('span', '', value);
@@ -69,15 +69,15 @@ const ReaderView = (() => {
         let offset = 0;
         for (const match of text.matchAll(/_\{(\d+)\}|_|--/g)) {
             const start = match.index;
-            renderText(parent, text.slice(offset, start), ranges, true, offset);
+            renderText(parent, text.slice(offset, start), ranges, true, base + offset);
             if (match[1]) {
                 hide('_{');
                 const sub = element('sub');
-                renderText(sub, match[1], ranges, true, start + 2);
+                renderText(sub, match[1], ranges, true, base + start + 2);
                 parent.append(sub);
                 hide('}');
             } else if (match[0] === '--') {
-                renderText(parent, '—', ranges, true, start);
+                renderText(parent, '—', ranges, true, base + start);
                 hide('-');
             } else {
                 italic = !italic;
@@ -87,10 +87,36 @@ const ReaderView = (() => {
             }
             offset = start + match[0].length;
         }
-        renderText(parent, text.slice(offset), ranges, true, offset);
+        renderText(parent, text.slice(offset), ranges, true, base + offset);
     }
 
-    function page(model, pageNumber, matches, notes, target, verse) {
+    function contentsRow(paragraph, destination, turn) {
+        paragraph.classList.add('contents-row');
+        const title = element('span', 'contents-text');
+        // The page number navigates. Words in both columns retain click-to-search.
+        const jump = element('button', 'contents-jump', destination.page + ' →');
+        jump.setAttribute('aria-label', 'Go to ' + destination.title + ', page ' + destination.page);
+        jump.onclick = () => turn(destination.page);
+        paragraph.append(title, jump);
+        return title;
+    }
+
+    // Some verses start halfway through a source line. Keep their numbers
+    // selectable and leave the rest of the line at its original offsets.
+    function numberedLine(span, text, ranges) {
+        let start = 0;
+        for (const match of text.matchAll(/\b\d+:\d+\b/g)) {
+            typeset(span, text.slice(start, match.index), ranges, false, start);
+            if (match.index) span.append(document.createElement('br'));
+            const label = element('span', 'verse-number');
+            renderText(label, match[0], ranges, true, match.index);
+            span.append(label);
+            start = match.index + match[0].length;
+        }
+        typeset(span, text.slice(start), ranges, false, start);
+    }
+
+    function page(model, pageNumber, matches, notes, target, verse, turn) {
         const body = document.getElementById('page-text');
         body.replaceChildren();
         body.classList.toggle('verse', !!verse);
@@ -122,32 +148,57 @@ const ReaderView = (() => {
         summary.replaceChildren();
         renderText(summary, chapter.title, chapter.skip ? byLine.get(chapter.line) || [] : [], false);
         summary.setAttribute('aria-label', chapter.title + ' · Choose a chapter');
-        let paragraph;
+        let paragraph, container;
         for (const line of pageLines) {
             const text = model.lines[line - 1];
             if (!text.trim()) { paragraph = null; continue; }
             const section = model.chapterForLine(line);
             const heading = section.skip && line === section.line;
             if (heading && section === chapter) continue;
-            if (!paragraph || heading) {
+            const row = model.contentsRows.get(line);
+            const tab = model.gutenbergMarkup ? text.indexOf('\t') : -1;
+            if (!paragraph || heading || tab >= 0 || (section.contents && (!row || row.line === line))) {
                 paragraph = element(heading ? 'h3' : 'p', 'reader-paragraph');
                 body.append(paragraph);
+                container = row ? contentsRow(paragraph, row.destination, turn) : paragraph;
+                if (section.contents && !row) paragraph.classList.add('contents-heading');
+                if (/^\s*\[Illustration:/.test(text)) paragraph.classList.add('illustration-caption');
             } else {
-                paragraph.append(verse ? document.createElement('br') : ' ');
+                container.append(model.joinsPrevious(line) ? model.separator(line) : document.createElement('br'));
             }
             const span = element('span', 'reader-line');
             span.dataset.line = line;
             span.id = 'L' + line;
+            const indent = model.indents.get(line);
+            if (indent) span.style.paddingInlineStart = 'min(35%, ' + indent * .45 + 'em)';
             if (target && target.line === line) span.classList.add('reader-line--target');
-            paragraph.append(span);
+            container.append(span);
             const ranges = byLine.get(line) || [];
-            if (model.gutenbergMarkup) {
-                if (/^\s*\*(?:\s+\*)+\s*$/.test(text)) paragraph.classList.add('section-break');
-                typeset(span, text, ranges, model.startsItalic(line));
-            } else {
-                renderText(span, text, ranges);
+            const prefix = row?.line === line && text.match(/^\s*(?:(?:chapter|stave)\s+)?(?:[IVXLCDM]+|\d+|the last)\b[.:]?\s*—?\s*(?=[^.:—\s])/i);
+            const offset = prefix ? prefix[0].length : 0;
+            if (prefix) {
+                const label = element('span', 'contents-label');
+                renderText(label, prefix[0], ranges);
+                span.append(label);
+                container.classList.add('contents-numbered');
+                if (!/chapter|stave/i.test(prefix[0])) container.classList.add('short-label');
             }
-            if (heading) paragraph = null;
+            if (tab >= 0) {
+                // The tab stays in the first cell for selections and source offsets.
+                paragraph.classList.add('column-row');
+                const left = element('span'), right = element('span');
+                typeset(left, text.slice(0, tab + 1), ranges, model.startsItalic(line));
+                typeset(right, text.slice(tab + 1), ranges, false, tab + 1);
+                span.append(left, right);
+            } else if (model.numberedVerses) {
+                numberedLine(span, text, ranges);
+            } else if (model.gutenbergMarkup) {
+                if (/^\s*\*(?:\s+\*)+\s*$/.test(text)) paragraph.classList.add('section-break');
+                typeset(span, text.slice(offset), ranges, model.startsItalic(line), offset);
+            } else {
+                renderText(span, text.slice(offset), ranges, true, offset);
+            }
+            if (heading || tab >= 0) paragraph = null;
         }
         // Roving tab stop: tab through the page once, use arrows within it.
         const word = body.querySelector('.result-word');
@@ -193,10 +244,7 @@ const ReaderView = (() => {
     }
 
     function quote(model, hit) {
-        const lines = model.lines.slice(hit.line - 1, hit.endLine);
-        lines[lines.length - 1] = lines.at(-1).slice(0, hit.end);
-        lines[0] = lines[0].slice(hit.start);
-        return model.plainText(lines.join(' ').replace(/\s+/g, ' '));
+        return model.quote(hit);
     }
 
     return {element, page, selection, quote, excerpt, renderText};

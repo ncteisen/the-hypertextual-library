@@ -12,9 +12,9 @@ See the [README](README.md) for current controls, import steps and tests.
 - The build validates catalog entries and chapter ranges, generates a word
   index and dictionary files, and checks for stale output with `--check`.
   The importer and cover tool support previews without changing book files.
-- Chapter navigation was checked across all 50 works. Thirty-three have explicit
+- Chapter navigation was checked across all 50 works. Thirty-four have explicit
   chapter lists to handle contents pages, missing headings and split titles.
-  Seventeen use the markers already in their source texts.
+  Sixteen use the markers already in their source texts.
 
 ## Editorial work
 

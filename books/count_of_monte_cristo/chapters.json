@@ -1,5 +1,5 @@
 [
-  {"line": 8, "title": "Contents"},
+  {"line": 8, "title": "Contents", "contents": true},
   {"line": 145, "title": "Volume One · Chapter 1. Marseilles—The Arrival", "skip": 5},
   {"line": 603, "title": "Chapter 2. Father and Son"},
   {"line": 980, "title": "Chapter 3. The Catalans"},
@@ -116,5 +116,6 @@
   {"line": 59505, "title": "Chapter 114. Peppino"},
   {"line": 59980, "title": "Chapter 115. Luigi Vampa’s Bill of Fare"},
   {"line": 60298, "title": "Chapter 116. The Pardon"},
-  {"line": 60563, "title": "Chapter 117. The Fifth of October"}
+  {"line": 60563, "title": "Chapter 117. The Fifth of October"},
+  {"line": 61221, "title": "Footnotes"}
 ]

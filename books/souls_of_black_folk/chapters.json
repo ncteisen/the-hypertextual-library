@@ -1,5 +1,5 @@
 [
-  {"line": 5, "title": "Herein is Written"},
+  {"line": 5, "title": "Herein is Written", "contents": true},
   {"line": 31, "title": "The Forethought"},
   {"line": 81, "title": "I. Of Our Spiritual Strivings", "skip": 2},
   {"line": 385, "title": "II. Of the Dawn of Freedom", "skip": 2},

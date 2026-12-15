@@ -1,5 +1,5 @@
 [
-  {"line": 12, "title": "Contents"},
+  {"line": 12, "title": "Contents", "contents": true},
   {"line": 131, "title": "Prelude"},
   {"line": 185, "title": "Book I. Miss Brooke · Chapter I", "skip": 7},
   {"line": 545, "title": "Chapter II"},

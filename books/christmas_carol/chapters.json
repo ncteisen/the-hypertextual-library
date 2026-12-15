@@ -1,6 +1,6 @@
 [
   {"line": 11, "title": "Preface"},
-  {"line": 25, "title": "Contents"},
+  {"line": 25, "title": "Contents", "contents": true},
   {"line": 36, "title": "Stave I: Marley's Ghost"},
   {"line": 982, "title": "Stave II: The First of the Three Spirits"},
   {"line": 1782, "title": "Stave III: The Second of the Three Spirits"},

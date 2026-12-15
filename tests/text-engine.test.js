@@ -114,6 +114,76 @@ test('front matter, part titles, multi-line headings and superseded markers keep
     assert.equal(book.search('prose tail').length, 0);
 });
 
+test('Dracula keeps separate contents entries and original journal coordinates', () => {
+    const book = open('dracula');
+    assert.equal(book.search('Journal Chapter').length, 0);
+    assert.equal(book.snippet(book.search('Jonathan Harker')[0]).text, 'CHAPTER I. Jonathan Harker’s Journal');
+    assert.equal(book.pageForLine(65), 2);
+    assert.equal(book.pageForLine(70), 3);
+    assert.equal(book.pageForLine(76), 3);
+    assert.equal(book.pageForLine(86), 4);
+    const hit = book.search('Bistritz left Munich')[0];
+    assert.deepEqual(hit, {line:93, start:8, endLine:93, end:31});
+    const {text, start, end} = book.snippet(hit);
+    assert.equal(text.slice(start, end), 'Bistritz.—Left Munich');
+    assert.ok(text.startsWith('3 May. Bistritz.—Left Munich'));
+    assert.ok(book.startsItalic(952)); // Quatre Face spans two lines.
+    const formula = book.search('3').find(h => h.line === 4096);
+    assert.match(book.snippet(formula).text, /C2HCl3O\. H2O/);
+    assert.ok(!book.startsItalic(4097));
+});
+
+test('contents rows follow the edition order and keep wrapped titles on the same page', () => {
+    const expected = {
+        huck_finn:43, tom_sawyer:35, dracula:27, middlemarch:88, dorian_gray:21,
+        time_machine:17, war_of_the_worlds:27, souls_of_black_folk:16, call_of_the_wild:7,
+        white_fang:25, secret_garden:27, anne_of_green_gables:38, count_of_monte_cristo:117,
+        brothers_karamazov:97, scarlet_letter:25, uncle_toms_cabin:45, the_jungle:31,
+        treasure_island:34, christmas_carol:5, iliad:24, odyssey:27
+    };
+    for (const [slug, count] of Object.entries(expected)) {
+        const book = open(slug);
+        const entries = new Set(book.contentsRows.values());
+        assert.equal(entries.size, count, slug);
+        let previous = 0;
+        for (const {line, destination} of entries) {
+            assert.ok(destination.line > previous && destination.line > line, slug + ' line ' + line);
+            previous = destination.line;
+        }
+        for (const [n, row] of book.contentsRows) {
+            assert.equal(book.pageForLine(n), book.pageForLine(row.line), slug + ' line ' + n);
+            assert.equal(book.joinsPrevious(n), n !== row.line, slug + ' line ' + n);
+        }
+    }
+    assert.match(open('white_fang').contentsRows.get(20).destination.title, /^Part II · Chapter I\./);
+    assert.deepEqual(open('tom_sawyer').search('Tom Practices Music')[0],
+        {line:3, start:59, endLine:4, end:5});
+});
+
+test('verse, cast lists and tables preserve their boundaries without breaking prose', () => {
+    const alice = open('alice');
+    assert.equal(alice.pageForLine(545), alice.pageForLine(588));
+    assert.ok(alice.indents.get(545) > alice.indents.get(550));
+    const play = open('being_earnest');
+    assert.equal(play.search('Algernon Moncrieff Rev').length, 0);
+    assert.equal(play.search('room is luxuriously')[0].line, 46);
+    const schedule = open('great_gatsby');
+    assert.equal(schedule.search('A.M. Dumbbell').length, 0);
+    assert.equal(schedule.search('6.00')[0].start, schedule.lines[6021].indexOf('6.00'));
+    const bible = open('bible');
+    assert.ok(bible.numberedVerses);
+    assert.equal(bible.search('years 1:15')[0].line, 46);
+    assert.equal(open('odyssey').plainText('{Greek: _text_}'), '{Greek: text}');
+});
+
+test('short chapter endings are balanced without shifting subsequent chapters or private files', () => {
+    const source = 'line\n'.repeat(36) + '-------- Two --------\ntext';
+    const book = create(source, {uniquename:'example'});
+    assert.deepEqual(book.pages.map(page => page.length), [17, 19, 2]);
+    assert.equal(book.chapterForLine(37).page, 3);
+    assert.equal(create(source, {uniquename:'local'}).pageForLine(35), 1);
+});
+
 test('Gutenberg formatting is opt-in and survives a page break', () => {
     const book = create('line\n'.repeat(34) + '_first\nsecond_\nthird', {gutenbergMarkup:true});
     assert.equal(book.pageForLine(36), 2);
@@ -122,6 +192,10 @@ test('Gutenberg formatting is opt-in and survives a page break', () => {
     const literal = '_3 May._--Left';
     const other = create(literal);
     assert.equal(other.snippet(other.search('left')[0]).text, literal);
+    const wrap = create('a gold-\nembroidered coat', {gutenbergMarkup:true});
+    const hit = wrap.search('gold-embroidered')[0];
+    assert.equal(wrap.quote(hit), 'gold-embroidered');
+    assert.equal(wrap.snippet(wrap.search('coat')[0]).text, 'a gold-embroidered coat');
 });
 
 test('legacy links survive blank pages, trailing blanks, and shifted chapter boundaries', () => {

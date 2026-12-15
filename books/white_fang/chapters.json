@@ -1,5 +1,5 @@
 [
-  {"line": 11, "title": "Contents"},
+  {"line": 11, "title": "Contents", "contents": true},
   {"line": 56, "title": "Part I · Chapter I. The Trail of the Meat", "skip": 7},
   {"line": 377, "title": "Chapter II. The She-Wolf", "skip": 2},
   {"line": 811, "title": "Chapter III. The Hunger Cry", "skip": 2},

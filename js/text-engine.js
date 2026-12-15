@@ -98,34 +98,119 @@
             lines[i] = title;
             if (title) found.push({line: i + 1, title, skip: 1});
         });
-        const chapters = overrides ? overrides.map(({line, title, skip = 1}) =>
-            ({line, title, skip})) : found;
+        const chapters = overrides ? overrides.map(chapter => ({skip: 1, ...chapter})) : found;
         if (!chapters.length || lines.slice(0, chapters[0].line - 1).some(s => s.trim())) {
             chapters.unshift({line: 1, title: chapters.length ? 'Front matter' : 'Opening', skip: 0});
         }
         return chapters;
     }
 
-    function create(text, {chapters: overrides, verse = false, gutenbergMarkup = false} = {}) {
+    // Match the last component of a reviewed heading. Consume destinations in
+    // reading order because a new part or volume can restart at Chapter I.
+    function contentsKey(title) {
+        const text = fold(title.split(' · ').at(-1)).trim().replace(/^chapter\s+/, '')
+            .replace(/\s+/g, ' ').split(/[.:—]/)[0].replaceAll('-', ' ');
+        return text.match(/^(?:[ivxlcdm]+|\d+)\b/)?.[0] || text;
+    }
+
+    function indexContents(lines, chapters, index, rows, breaks) {
+        const section = chapters[index];
+        const targets = chapters.slice(index + 1);
+        const keys = targets.map(chapter => contentsKey(chapter.title));
+        let next = 0;
+        for (let n = section.line + section.skip; n < targets[0]?.line; n++) {
+            const text = lines[n - 1].trim();
+            if (!text) continue;
+            const match = keys.indexOf(contentsKey(text), next);
+            if (match >= 0) {
+                rows.set(n, {line:n, destination:targets[match]});
+                next = match + 1;
+            } else if (rows.has(n - 1) && !/^(?:book|volume|part|epilogue)\b/i.test(text)
+                    && (/^\s*chapter\b/i.test(lines[rows.get(n - 1).line - 1]) || /^\s{8}/.test(lines[n - 1]))) {
+                // A wrapped title shares a destination and stays searchable
+                // across its source lines, unlike two adjacent entries.
+                rows.set(n, rows.get(n - 1));
+                continue;
+            }
+            breaks.add(n);
+        }
+    }
+
+    // A page boundary can fall halfway through a contents entry or right
+    // after the part it belongs to. Keep all lines of the entry together.
+    function groupContents(pages, first, rows, lines) {
+        for (let i = first + 1; i < pages.length; i++) {
+            const previous = pages[i - 1], current = pages[i];
+            while (current.length && rows.get(current[0])?.line < current[0]) {
+                previous.push(current.shift());
+            }
+            if (!current.length) {
+                pages.splice(i--, 1);
+                continue;
+            }
+            if (!previous.some(n => rows.has(n))) continue;
+            while (!rows.has(previous.at(-1))) {
+                const n = previous.pop();
+                if (lines[n - 1].trim()) current.unshift(n);
+            }
+        }
+    }
+
+    // Avoid a page turn for a single stray line. Split near the middle
+    // of the previous page, preferring a paragraph boundary. Later chapters
+    // retain their page numbers.
+    function balanceTail(pages, lines) {
+        const previous = pages.at(-2), last = pages.at(-1);
+        if (last.length > 2 || previous.length < 12) return;
+        const middle = Math.floor(previous.length / 2);
+        let cut = middle;
+        for (let distance = 0; distance <= middle / 2; distance++) {
+            const blank = [middle + distance, middle - distance].find(i => !lines[previous[i] - 1].trim());
+            if (blank !== undefined) { cut = blank; break; }
+        }
+        const from = previous[cut];
+        previous.splice(cut);
+        while (!lines[previous.at(-1) - 1].trim()) previous.pop();
+        for (let n = last[0] - 1; n >= from; n--) last.unshift(n);
+        while (!lines[last[0] - 1].trim()) last.shift();
+    }
+
+    function create(text, {uniquename, chapters: overrides, verse = false, gutenbergMarkup = false,
+            lineBreaks = [], numberedVerses = false} = {}) {
         const lines = text.split(/\r\n?|\n/);
         const oldStarts = legacyStarts(lines);
         const chapters = headings(lines, overrides);
         const pages = [];
         const hidden = new Set();
         const breaks = new Set();
+        const indents = new Map();
+        const contentsRows = new Map();
+        for (const [first, last] of lineBreaks) {
+            // Preserve relative indentation (e.g. the Mouse's tale) without
+            // carrying a printed page's left margin onto a narrow screen.
+            const widths = lines.slice(first - 1, last).map(line => line.search(/\S/));
+            const margin = widths.reduce((min, width) => width < 0 ? min : Math.min(min, width), Infinity);
+            widths.forEach((width, i) => {
+                breaks.add(first + i);
+                if (width > margin) indents.set(first + i, width - margin);
+            });
+            breaks.add(last + 1);
+        }
         let pending = [];
 
         // Keep original source positions, even for an edition whose heading
         // spans multiple lines. Only the first line displays the combined title.
-        chapters.forEach(({line, title, skip}, index) => {
+        chapters.forEach(({line, title, skip, contents}, index) => {
             const stop = chapters[index + 1]?.line || lines.length + 1;
             breaks.add(line);
+            if (contents) indexContents(lines, chapters, index, contentsRows, breaks);
             if (skip) {
                 lines[line - 1] = title;
                 pending.push(line);
                 for (let i = 1; i < skip; i++) hidden.add(line + i);
                 breaks.add(line + skip);
             }
+            const firstPage = pages.length;
             for (let start = line; start < stop; start += PAGE_SIZE) {
                 const end = Math.min(start + PAGE_SIZE, stop);
                 let first = Math.max(start, line + skip);
@@ -137,6 +222,10 @@
                 for (let i = first; i <= last; i++) pending.push(i);
                 pages.push(pending);
                 pending = [];
+            }
+            if (contents) groupContents(pages, firstPage, contentsRows, lines);
+            else if (uniquename && uniquename !== 'local' && pages.length >= firstPage + 2) {
+                balanceTail(pages, lines);
             }
         });
         if (pending.length) pages.push(pending);
@@ -150,6 +239,28 @@
                 else high = mid;
             }
             return low + 1;
+        }
+
+        // Carry short fragments of a stanza or list across a page break.
+        // Keep the same page count and leave some body text on both pages.
+        for (const [first, last] of lineBreaks) {
+            for (let i = pageForLine(first); i < pageForLine(last); i++) {
+                const left = pages[i - 1], right = pages[i];
+                if (left.at(-1) + 1 !== right[0] ||
+                        chapterForLine(left.at(-1)) !== chapterForLine(right[0])) continue;
+                let start = left.length, end = 0;
+                while (left[start - 1] >= first && lines[left[start - 1] - 1].trim()) start--;
+                while (right[end] <= last && lines[right[end] - 1].trim()) end++;
+                const tail = left.length - start;
+                if (!tail || !end || Math.min(tail, end) > 8) continue;
+                if (tail <= end && start > 4) {
+                    right.unshift(...left.splice(start));
+                    while (!lines[left.at(-1) - 1].trim()) left.pop();
+                } else if (end < tail && right.length - end > 4) {
+                    left.push(...right.splice(0, end));
+                    while (!lines[right[0] - 1].trim()) right.shift();
+                }
+            }
         }
 
         function legacyPage(page) {
@@ -169,8 +280,15 @@
 
         function joinsPrevious(line) {
             return !verse && line > 1 && !breaks.has(line) &&
+                !(numberedVerses && /^\d+:\d+/.test(lines[line - 1])) &&
+                !(gutenbergMarkup && (lines[line - 1].includes('\t') || lines[line - 2].includes('\t'))) &&
                 !hidden.has(line) && !hidden.has(line - 1) &&
-                lines[line - 1].trim() && lines[line - 2].trim();
+                !!lines[line - 1].trim() && !!lines[line - 2].trim();
+        }
+
+        // Keep the printed hyphen in a compound split across source lines.
+        function separator(line) {
+            return gutenbergMarkup && /\p{L}-$/u.test(lines[line - 2]) && /^\p{Ll}/u.test(lines[line - 1]) ? '' : ' ';
         }
 
         // Build on first search. One string and one offset per source line
@@ -243,30 +361,33 @@
         // Excerpt boundaries can fall inside a subscript or italic phrase.
         // Search results, notes and shared links still address the original text.
         function plainText(value) {
-            return gutenbergMarkup ? value.replace(/[_{}]/g, '').replaceAll('--', '—') : value;
+            return gutenbergMarkup ? value.replace(/_\{(?=\d|$)|(?<=^|\d)\}|_/g, '').replaceAll('--', '—') : value;
+        }
+
+        const collapse = s => s.replace(/\s+/g, ' ');
+        function quote({line, start, endLine, end}) {
+            const selected = lines.slice(line - 1, endLine);
+            selected[selected.length - 1] = selected.at(-1).slice(0, end);
+            selected[0] = selected[0].slice(start);
+            return plainText(collapse(selected.map((text, i) => i ? separator(line + i) + text : text).join('')));
         }
 
         function snippet(hit, radius = 85, throughLine = lines.length) {
             const {line, start, endLine, end} = hit;
-            const collapse = s => s.replace(/\s+/g, ' ');
             let before = collapse(lines[line - 1].slice(0, start));
             let after = collapse(lines[endLine - 1].slice(end));
             for (let n = line; before.length <= radius && joinsPrevious(n); n--) {
-                before = collapse(lines[n - 2] + ' ' + before);
+                before = collapse(lines[n - 2] + separator(n) + before);
             }
             for (let n = endLine; after.length <= radius && n < throughLine &&
                  n < lines.length && joinsPrevious(n + 1); n++) {
-                after = collapse(after + ' ' + lines[n]);
+                after = collapse(after + separator(n + 1) + lines[n]);
             }
-            const selected = lines.slice(line - 1, endLine);
-            selected[selected.length - 1] = selected[selected.length - 1].slice(0, end);
-            selected[0] = selected[0].slice(start);
-            return crop(plainText(before.trimStart()), plainText(collapse(selected.join(' '))),
-                plainText(after.trimEnd()), radius);
+            return crop(plainText(before.trimStart()), quote(hit), plainText(after.trimEnd()), radius);
         }
 
         return {lines, chapters, pages, pageForLine, legacyPage, chapterForLine, search, snippet,
-            plainText, gutenbergMarkup, startsItalic};
+            plainText, quote, gutenbergMarkup, startsItalic, contentsRows, numberedVerses, indents, joinsPrevious, separator};
     }
 
     const HyperText = {create, tokens};

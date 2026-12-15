@@ -1,5 +1,5 @@
 [
-  {"line": 12, "title": "Contents"},
+  {"line": 12, "title": "Contents", "contents": true},
   {"line": 45, "title": "Chapter I. There Is No One Left", "skip": 2},
   {"line": 238, "title": "Chapter II. Mistress Mary Quite Contrary", "skip": 2},
   {"line": 533, "title": "Chapter III. Across the Moor", "skip": 2},

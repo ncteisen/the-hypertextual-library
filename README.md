@@ -76,6 +76,10 @@ SITE_URL=http://127.0.0.1:8262/ node tests/browser.cjs
   (`uniquename`). Optional `sort_author` controls shelving. Set `verse` to
   `true` to preserve line breaks. Set `gutenbergMarkup` to `true` for editions
   that use `_italics_`, `--` for an em dash and `_{2}` for a subscript.
+  In these editions a tab separates two cells of a table row. Use
+  `"lineBreaks": [[3, 6], [15, 18]]` to preserve the lines and relative
+  indentation of poems or lists in prose. Ranges are one-based and inclusive.
+  Set `numberedVerses` for chapter and verse references like `1:15` in the Bible.
 - `books/<uniquename>/` holds `text.txt`, `cover.jpg` and, where available,
   `source.json` for edition and cover details and `chapters.json` for navigation.
   The reader uses `source.name` and `source.ebook_url` for its edition link.
@@ -157,6 +161,12 @@ a title split over two lines can be represented like this.
 Keep entries sorted by one-based source line. `skip` counts the source lines
 replaced by that title, including the first. It defaults to 1. Use 0 to add a
 heading while keeping all text. Recheck the list after any text changes.
+
+Set `"contents": true` on a contents section in `chapters.json`. The reader
+groups wrapped titles and links each page number to the next matching chapter
+in reading order, including when the numbering restarts. Check each destination
+after editing titles. Give subsequent material its own section. In *Dracula*,
+the prefatory note uses `"skip": 0` to keep its first line.
 
 For a reviewed import, run `python3 utils/ingest_gutenberg.py new_work --data-only`
 to append it to `data.json`. Regenerate, run the checks and inspect the reader.

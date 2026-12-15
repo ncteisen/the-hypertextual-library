@@ -113,6 +113,7 @@ def validate_chapters(chapters, text, slug):
             raise ValueError(f"{slug} has invalid chapter metadata")
         line, skip = chapter.get("line"), chapter.get("skip", 1)
         if (type(line) is not int or type(skip) is not int or skip < 0
+                or not isinstance(chapter.get("contents", False), bool)
                 or not next_line <= line <= count or line + skip - 1 > count
                 or not isinstance(chapter.get("title"), str) or not chapter["title"].strip()):
             raise ValueError(f"{slug} has an invalid heading near line {line}")
@@ -137,7 +138,7 @@ def catalogue(root):
         for key in ("sort_author", "translator"):
             if key in book and (not isinstance(book[key], str) or not book[key].strip()):
                 raise ValueError(f"{slug} needs a nonempty string for {key}")
-        for key in ("verse", "gutenbergMarkup"):
+        for key in ("verse", "gutenbergMarkup", "numberedVerses"):
             if key in book and not isinstance(book[key], bool):
                 raise ValueError(f"{slug} needs true or false for {key}")
         if "source" in book:
@@ -147,6 +148,14 @@ def catalogue(root):
             if not path.is_file() or not path.stat().st_size:
                 raise ValueError(f"Missing or empty {path}")
         text = read(directory / "text.txt")
+        if "lineBreaks" in book:
+            last = text.count("\n") + 1
+            spans = book["lineBreaks"]
+            if not isinstance(spans, list) or any(
+                not isinstance(pair, list) or len(pair) != 2 or any(type(n) is not int for n in pair)
+                or not 1 <= pair[0] <= pair[1] <= last for pair in spans
+            ):
+                raise ValueError(f"{slug} needs valid lineBreaks ranges")
         if (directory / "chapters.json").exists():
             book["chapters"] = read_json(directory / "chapters.json")
         if "chapters" in book:

@@ -1,5 +1,6 @@
 [
-  {"line": 36, "title": "Contents"},
+  {"line": 36, "title": "Contents", "contents": true},
+  {"line": 70, "title": "Prefatory note", "skip": 0},
   {"line": 86, "title": "Chapter I"},
   {"line": 592, "title": "Chapter II"},
   {"line": 1094, "title": "Chapter III"},

@@ -6,7 +6,7 @@ THE SCARLET LETTER.
 
                              Illustrated.
 
-                            [Illustration]
+
 
                                 BOSTON:
                      JAMES R. OSGOOD AND COMPANY,
@@ -19,12 +19,12 @@ THE SCARLET LETTER.
                         _All rights reserved._
                            October 22, 1874.
 
-                            [Illustration]
 
 
 
 
-                            [Illustration]
+
+
 
 
 
@@ -61,7 +61,7 @@ sketch without the change of a word.
 
     SALEM, March 30, 1850.
 
-[Illustration]
+
 
 
 
@@ -69,62 +69,62 @@ sketch without the change of a word.
                                CONTENTS.
 
 
-                                                PAGE
 
-THE CUSTOM HOUSE.—INTRODUCTORY                     1
+
+THE CUSTOM HOUSE.—INTRODUCTORY
 
 
                           THE SCARLET LETTER.
 
-I. THE PRISON-DOOR                                51
+I. THE PRISON-DOOR
 
-II. THE MARKET-PLACE                              54
+II. THE MARKET-PLACE
 
-III. THE RECOGNITION                              68
+III. THE RECOGNITION
 
-IV. THE INTERVIEW                                 80
+IV. THE INTERVIEW
 
-V. HESTER AT HER NEEDLE                           90
+V. HESTER AT HER NEEDLE
 
-VI. PEARL                                        104
+VI. PEARL
 
-VII. THE GOVERNOR’S HALL                         118
+VII. THE GOVERNOR’S HALL
 
-VIII. THE ELF-CHILD AND THE MINISTER             129
+VIII. THE ELF-CHILD AND THE MINISTER
 
-IX. THE LEECH                                    142
+IX. THE LEECH
 
-X. THE LEECH AND HIS PATIENT                     155
+X. THE LEECH AND HIS PATIENT
 
-XI. THE INTERIOR OF A HEART                      168
+XI. THE INTERIOR OF A HEART
 
-XII. THE MINISTER’S VIGIL                        177
+XII. THE MINISTER’S VIGIL
 
-XIII. ANOTHER VIEW OF HESTER                     193
+XIII. ANOTHER VIEW OF HESTER
 
-XIV. HESTER AND THE PHYSICIAN                    204
+XIV. HESTER AND THE PHYSICIAN
 
-XV. HESTER AND PEARL                             212
+XV. HESTER AND PEARL
 
-XVI. A FOREST WALK                               223
+XVI. A FOREST WALK
 
-XVII. THE PASTOR AND HIS PARISHIONER             231
+XVII. THE PASTOR AND HIS PARISHIONER
 
-XVIII. A FLOOD OF SUNSHINE                       245
+XVIII. A FLOOD OF SUNSHINE
 
-XIX. THE CHILD AT THE BROOK-SIDE                 253
+XIX. THE CHILD AT THE BROOK-SIDE
 
-XX. THE MINISTER IN A MAZE                       264
+XX. THE MINISTER IN A MAZE
 
-XXI. THE NEW ENGLAND HOLIDAY                     277
+XXI. THE NEW ENGLAND HOLIDAY
 
-XXII. THE PROCESSION                             288
+XXII. THE PROCESSION
 
-XXIII. THE REVELATION OF THE SCARLET LETTER      302
+XXIII. THE REVELATION OF THE SCARLET LETTER
 
-XXIV. CONCLUSION                                 315
+XXIV. CONCLUSION
 
-[Illustration]
+
 
 
 
@@ -135,65 +135,65 @@ _Drawn by_ MARY HALLOCK FOOTE _and Engraved by_ A. V. S. ANTHONY. _The
               ornamental head-pieces are by_ L. S. IPSEN.
 
 
-                                                      PAGE
+	                                                     PAGE
 
-THE CUSTOM-HOUSE                                         1
+THE CUSTOM-HOUSE	                                        1
 
-THE PRISON DOOR                                         49
+THE PRISON DOOR	                                        49
 
-VIGNETTE,—WILD ROSE                                     51
+VIGNETTE,—WILD ROSE	                                    51
 
-THE GOSSIPS                                             57
+THE GOSSIPS	                                            57
 
-“STANDING ON THE MISERABLE EMINENCE”                    65
+“STANDING ON THE MISERABLE EMINENCE”	                   65
 
-“SHE WAS LED BACK TO PRISON”                            78
+“SHE WAS LED BACK TO PRISON”	                           78
 
-“THE EYES OF THE WRINKLED SCHOLAR GLOWED”               87
+“THE EYES OF THE WRINKLED SCHOLAR GLOWED”	              87
 
-THE LONESOME DWELLING                                   93
+THE LONESOME DWELLING	                                  93
 
-LONELY FOOTSTEPS                                        99
+LONELY FOOTSTEPS	                                       99
 
-VIGNETTE                                               104
+VIGNETTE	                                              104
 
-A TOUCH OF PEARL’S BABY-HAND                           113
+A TOUCH OF PEARL’S BABY-HAND	                          113
 
-VIGNETTE                                               118
+VIGNETTE	                                              118
 
-THE GOVERNOR’S BREASTPLATE                             125
+THE GOVERNOR’S BREASTPLATE	                            125
 
-“LOOK THOU TO IT! I WILL NOT LOSE THE CHILD!”          135
+“LOOK THOU TO IT! I WILL NOT LOSE THE CHILD!”	         135
 
-THE MINISTER AND LEECH                                 148
+THE MINISTER AND LEECH	                                148
 
-THE LEECH AND HIS PATIENT                              165
+THE LEECH AND HIS PATIENT	                             165
 
-THE VIRGINS OF THE CHURCH                              172
+THE VIRGINS OF THE CHURCH	                             172
 
-“THEY STOOD IN THE NOON OF THAT STRANGE SPLENDOR”      185
+“THEY STOOD IN THE NOON OF THAT STRANGE SPLENDOR”	     185
 
-HESTER IN THE HOUSE OF MOURNING                        195
+HESTER IN THE HOUSE OF MOURNING	                       195
 
-MANDRAKE                                               211
+MANDRAKE	                                              211
 
-“HE GATHERED HERBS HERE AND THERE”                     213
+“HE GATHERED HERBS HERE AND THERE”	                    213
 
-PEARL ON THE SEA-SHORE                                 217
+PEARL ON THE SEA-SHORE	                                217
 
-“WILT THOU YET FORGIVE ME?”                            237
+“WILT THOU YET FORGIVE ME?”	                           237
 
-A GLEAM OF SUNSHINE                                    249
+A GLEAM OF SUNSHINE	                                   249
 
-THE CHILD AT THE BROOK-SIDE                            257
+THE CHILD AT THE BROOK-SIDE	                           257
 
-CHILLINGWORTH,—“SMILE WITH A SINISTER MEANING”         287
+CHILLINGWORTH,—“SMILE WITH A SINISTER MEANING”	        287
 
-NEW ENGLAND WORTHIES                                   289
+NEW ENGLAND WORTHIES	                                  289
 
-“SHALL WE NOT MEET AGAIN?”                             311
+“SHALL WE NOT MEET AGAIN?”	                            311
 
-HESTER’S RETURN                                        320
+HESTER’S RETURN	                                       320
 
 
 
@@ -1567,7 +1567,7 @@ the scribbler of bygone days, when the antiquary of days to come,
 among the sites memorable in the town’s history, shall point out the
 locality of THE TOWN PUMP!
 
-[Illustration]
+
 
 
 
@@ -1589,7 +1589,7 @@ locality of THE TOWN PUMP!
                            THE PRISON-DOOR.
 
 
-[Illustration]
+
 
 A throng of bearded men, in sad-colored garments, and gray,
 steeple-crowned hats, intermixed with women, some wearing hoods and
@@ -1638,12 +1638,12 @@ present it to the reader. It may serve, let us hope, to symbolize some
 sweet moral blossom, that may be found along the track, or relieve the
 darkening close of a tale of human frailty and sorrow.
 
-[Illustration]
 
 
 
 
-                            [Illustration]
+
+
 
                                   II.
 
@@ -1985,7 +1985,7 @@ realities,—all else had vanished!
 
 
 
-                            [Illustration]
+
 
                                  III.
 
@@ -2313,12 +2313,12 @@ its iron-clamped portal. It was whispered, by those who peered after
 her, that the scarlet letter threw a lurid gleam along the dark
 passage-way of the interior.
 
-[Illustration]
 
 
 
 
-                            [Illustration]
+
+
 
                                   IV.
 
@@ -2575,7 +2575,7 @@ prove the ruin of my soul?”
 
 
 
-                            [Illustration]
+
 
                                   V.
 
@@ -2898,19 +2898,19 @@ walked abroad in the night-time. And we must needs say, it seared
 Hester’s bosom so deeply, that perhaps there was more truth in the
 rumor than our modern incredulity may be inclined to admit.
 
-[Illustration]
 
 
 
 
-                            [Illustration]
+
+
 
                                   VI.
 
                                 PEARL.
 
 
-[Illustration]
+
 
 We have as yet hardly spoken of the infant; that little creature,
 whose innocent life had sprung, by the inscrutable decree of
@@ -3247,19 +3247,19 @@ enemies, was a brat of that hellish breed; nor was Pearl the only
 child to whom this inauspicious origin was assigned, among the New
 England Puritans.
 
-[Illustration]
 
 
 
 
-                            [Illustration]
+
+
 
                                  VII.
 
                          THE GOVERNOR’S HALL.
 
 
-[Illustration]
+
 
 Hester Prynne went, one day, to the mansion of Governor Bellingham,
 with a pair of gloves, which she had fringed and embroidered to his
@@ -3514,7 +3514,7 @@ of these new personages.
 
 
 
-                            [Illustration]
+
 
                                  VIII.
 
@@ -3849,12 +3849,12 @@ illustration of the young minister’s argument against sundering the
 relation of a fallen mother to the offspring of her frailty. Even thus
 early had the child saved her from Satan’s snare.
 
-[Illustration]
 
 
 
 
-                            [Illustration]
+
+
 
                                   IX.
 
@@ -4196,12 +4196,12 @@ Alas! to judge from the gloom and terror in the depths of the poor
 minister’s eyes, the battle was a sore one and the victory anything
 but secure.
 
-[Illustration]
 
 
 
 
-                            [Illustration]
+
+
 
                                   X.
 
@@ -4558,12 +4558,12 @@ is lost to heaven, and won into his kingdom.
 But what distinguished the physician’s ecstasy from Satan’s was the
 trait of wonder in it!
 
-[Illustration]
 
 
 
 
-                            [Illustration]
+
+
 
                                   XI.
 
@@ -4797,12 +4797,12 @@ Attiring himself with as much care as if it had been for public
 worship, and precisely in the same manner, he stole softly down the
 staircase, undid the door, and issued forth.
 
-[Illustration]
 
 
 
 
-                            [Illustration]
+
+
 
                                  XII.
 
@@ -5208,12 +5208,12 @@ should be some notice thereof!”
 
 “No,” answered the minister, “I had not heard of it.”
 
-[Illustration]
 
 
 
 
-                            [Illustration]
+
+
 
                                  XIII.
 
@@ -5489,12 +5489,12 @@ beheld the old physician, with a basket on one arm, and a staff in the
 other hand, stooping along the ground, in quest of roots and herbs to
 concoct his medicines withal.
 
-[Illustration]
 
 
 
 
-                            [Illustration]
+
+
 
                                  XIV.
 
@@ -5734,7 +5734,7 @@ gathering herbs.
 
 
 
-                            [Illustration]
+
 
                                   XV.
 
@@ -5980,12 +5980,12 @@ heart?”
 asperity that she had never permitted to herself before. “Do not tease
 me; else I shall shut thee into the dark closet!”
 
-[Illustration]
 
 
 
 
-                            [Illustration]
+
+
 
                                  XVI.
 
@@ -6224,12 +6224,12 @@ To Hester’s eye, the Reverend Mr. Dimmesdale exhibited no symptom of
 positive and vivacious suffering, except that, as little Pearl had
 remarked, he kept his hand over his heart.
 
-[Illustration]
 
 
 
 
-                            [Illustration]
+
+
 
                                  XVII.
 
@@ -6587,12 +6587,12 @@ He repeated the word.
 
 Then, all was spoken!
 
-[Illustration]
 
 
 
 
-                            [Illustration]
+
+
 
                                 XVIII.
 
@@ -6813,7 +6813,7 @@ Slowly; for she saw the clergyman.
 
 
 
-                            [Illustration]
+
 
                                  XIX.
 
@@ -7076,12 +7076,12 @@ other tale to the mystery with which its little heart was already
 overburdened, and whereof it still kept up a murmuring babble, with
 not a whit more cheerfulness of tone than for ages heretofore.
 
-[Illustration]
 
 
 
 
-                            [Illustration]
+
+
 
                                   XX.
 
@@ -7461,7 +7461,7 @@ written space behind him!
 
 
 
-                            [Illustration]
+
 
                                  XXI.
 
@@ -7778,7 +7778,7 @@ crowd—conveyed secret and fearful meaning.
 
 
 
-                            [Illustration]
+
 
                                  XXII.
 
@@ -8150,12 +8150,12 @@ sainted minister in the church! The woman of the scarlet letter in the
 market-place! What imagination would have been irreverent enough to
 surmise that the same scorching stigma was on them both!
 
-[Illustration]
 
 
 
 
-                            [Illustration]
+
+
 
                                 XXIII.
 
@@ -8474,12 +8474,12 @@ multitude, silent till then, broke out in a strange, deep voice of awe
 and wonder, which could not as yet find utterance, save in this murmur
 that rolled so heavily after the departed spirit.
 
-[Illustration]
 
 
 
 
-                            [Illustration]
+
+
 
                                  XXIV.
 
@@ -8690,7 +8690,7 @@ gloomier than the shadow:—
 
                “ON A FIELD, SABLE, THE LETTER A, GULES.”
 
-                            [Illustration]
+
 
 
      Cambridge: Electrotyped and Printed by Welch, Bigelow, & Co.

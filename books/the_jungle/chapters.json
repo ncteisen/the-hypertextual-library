@@ -1,5 +1,5 @@
 [
-  {"line": 15, "title": "Contents"},
+  {"line": 15, "title": "Contents", "contents": true},
   {"line": 53, "title": "Chapter I"},
   {"line": 786, "title": "Chapter II"},
   {"line": 1162, "title": "Chapter III"},

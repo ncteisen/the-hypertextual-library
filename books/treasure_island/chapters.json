@@ -1,6 +1,6 @@
 [
   {"line": 17, "title": "To the Hesitating Purchaser"},
-  {"line": 38, "title": "Contents"},
+  {"line": 38, "title": "Contents", "contents": true},
   {"line": 111, "title": "Part One. The Old Buccaneer · I. The Old Sea-dog at the Admiral Benbow", "skip": 7},
   {"line": 319, "title": "II. Black Dog Appears and Disappears", "skip": 2},
   {"line": 562, "title": "III. The Black Spot", "skip": 2},
