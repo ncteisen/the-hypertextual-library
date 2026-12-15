@@ -1,13 +1,15 @@
 # The Hypertext Library
 
 [The Hypertext Library](https://hypertextlibrary.com/) is a static reading site
-for 42 classic works. Click any word to see it in other passages, or follow a
+for 50 classic works. Click any word to see it in other passages, or follow a
 featured word trail from the library.
 
 ## Try it
 
 - Browse the covers or choose **List view** to see full titles and authors
   alongside smaller covers. The library remembers your choice in this browser.
+- Follow the **black veil** trail to read Catherine’s guess in *Northanger
+  Abbey* alongside the scene she’s reading in *The Mysteries of Udolpho*.
 - Choose **Full text** and search for `great fish to swallow up Jonah`. Pin
   *Moby-Dick*, then compare it with the Bible. Step through the passages in
   either book and copy a link to the pair.
@@ -72,9 +74,11 @@ SITE_URL=http://127.0.0.1:8262/ node tests/browser.cjs
 
 - `data.json` lists each work's `title`, `author` and unique directory name
   (`uniquename`). Optional `sort_author` controls shelving. Set `verse` to
-  `true` to preserve line breaks.
+  `true` to preserve line breaks. Set `gutenbergMarkup` to `true` for editions
+  that use `_italics_`, `--` for an em dash and `_{2}` for a subscript.
 - `books/<uniquename>/` holds `text.txt`, `cover.jpg` and, where available,
   `source.json` for edition and cover details and `chapters.json` for navigation.
+  The reader uses `source.name` and `source.ebook_url` for its edition link.
   Use a 7∶10 cover (currently 504 × 720 pixels) with the title and author
   legible at shelf size. The generator copies it to the reader directory.
 - `template/`, the shared scripts in `js/` and styles in `css/` control the

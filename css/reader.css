@@ -90,6 +90,7 @@ button svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke
 #page-text { font: 400 var(--reader-font-size)/var(--reader-line-height) var(--reader-font); color: var(--body-strong); }
 #page-text p { margin: 0 0 1.1em; text-wrap: pretty; }
 #page-text.verse p { white-space: pre-wrap; text-wrap: wrap; }
+#page-text .section-break { text-align: center; color: var(--muted); word-spacing: .65em; }
 .result-word { color: inherit; cursor: pointer; -webkit-user-select: text; user-select: text; }
 .result-word:hover { text-underline-offset: .15em; color: var(--action); }
 .reader-line, mark { scroll-margin-block: 100px; }

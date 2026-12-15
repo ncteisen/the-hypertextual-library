@@ -63,13 +63,27 @@ class ContentTests(unittest.TestCase):
 
         moby = [int(t.split(":")[0].split()[1]) for t in titles("moby_dick") if t.startswith("Chapter ")]
         self.assertEqual(moby, list(range(1, 136)))
-        for slug, count in (("dracula", 27), ("anne_of_green_gables", 38), ("the_jungle", 31)):
+        for slug, count in (("dracula", 27), ("anne_of_green_gables", 38), ("the_jungle", 31),
+                            ("tenant_of_wildfell_hall", 53)):
             numbered = [t for t in titles(slug) if t.startswith("Chapter ")]
             self.assertEqual(len(set(numbered)), count, slug)
             self.assertEqual(len(numbered), count, slug)
         self.assertEqual(len(titles("bible")), 66)
+        udolpho = titles("mysteries_of_udolpho")
+        self.assertEqual(len(set(udolpho)), 57)
+        self.assertEqual([sum(t.startswith(f"Volume {v} · ") for t in udolpho) for v in range(1, 5)],
+                         [13, 12, 13, 19])
         self.assertEqual(len(titles("leaves_of_grass")), 35)
         self.assertTrue(any("Ecclesiastes" in title for title in titles("bible")))
         self.assertEqual(titles("being_earnest")[-3:], ["First Act", "Second Act", "Third Act"])
         for slug, expected in (("scarlet_letter", 24), ("souls_of_black_folk", 14)):
             self.assertEqual(sum(bool(re.match(r"^[IVX]+\. ", t)) for t in titles(slug)), expected)
+
+    def test_cup_of_gold_keeps_the_passages_before_section_one(self):
+        lines = (ROOT / "books/cup_of_gold/text.txt").read_text(encoding="utf-8").splitlines()
+        headings = sections("cup_of_gold", lines)
+        self.assertEqual(sum("Section" in h["title"] for h in headings), 32)
+        openings = {h["title"]: lines[h["line"] + 1] for h in headings if "Section" not in h["title"]}
+        self.assertEqual(list(openings), ["Chapter II", "Chapter III", "Chapter IV"])
+        for text, opening in zip(openings.values(), ("For more than a century", "There were many", "Panama was")):
+            self.assertTrue(text.startswith(opening))

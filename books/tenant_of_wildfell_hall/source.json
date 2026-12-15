@@ -1,0 +1,29 @@
+{
+	"title": "The Tenant of Wildfell Hall",
+	"author": "Anne Brontë",
+	"uniquename": "tenant_of_wildfell_hall",
+	"source": {
+		"name": "Project Gutenberg",
+		"ebook_id": 969,
+		"ebook_url": "https://www.gutenberg.org/ebooks/969",
+		"plain_text_url": "https://www.gutenberg.org/ebooks/969.txt.utf-8",
+		"license_url": "https://www.gutenberg.org/policy/license",
+		"copyright_status": "Public domain in the USA",
+		"edition": "Anne Brontë’s novel, first published in 1848. Project Gutenberg plain text dated April 24, 2021.",
+		"sha256": "a3aab47ab84eac0ce05210be83907b6bce654abc3e1c882d4975bc516ec67f0b",
+		"downloaded_at": "2026-12-15T05:43:11+00:00"
+	},
+	"ingestion": {
+		"script": "utils/ingest_gutenberg.py",
+		"line_width": 73,
+		"review_status": "needs_human_review",
+		"warnings": [],
+		"start_regex": "^AUTHOR’S PREFACE",
+		"end_regex": "^Printed by SPOTTISWOODE",
+		"chapter_review": "Preserved the author’s preface, omitting the editorial note reference and illustration placeholders. The chapter menu uses the 1848 headings in the edition’s contents list. Chapter XLIX has no subtitle there."
+	},
+	"cover": {
+		"name": "The Hypertext Library",
+		"illustration": "OpenAI image generation"
+	}
+}

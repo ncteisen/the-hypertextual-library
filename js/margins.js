@@ -61,7 +61,7 @@ function createNotebook({book, model, local, currentPage, refresh, navigate, not
             const ch = model.chapterForLine(n);
             return (!ch.skip || n !== ch.line) && model.lines[n-1].trim();
         }) || model.pages[page-1][0];
-        let quote = hit ? ReaderView.quote(model, hit) : model.lines[start - 1].trim();
+        let quote = hit ? ReaderView.quote(model, hit) : model.plainText(model.lines[start - 1].trim());
         if (quote.length > 500) quote = quote.slice(0, 500) + '…';
         editItem({slug, kind, revision:book.revision, page:hit ? model.pageForLine(hit.line) : page,
             line:start, quote:kind === 'search' && !hit ? '' : quote, ...locationOf(hit), ...state});

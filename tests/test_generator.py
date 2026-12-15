@@ -153,7 +153,7 @@ class GeneratorTests(unittest.TestCase):
     def test_bad_optional_fields_are_rejected_before_rendering(self):
         for key, value in (
             ("sort_author", []), ("sort_author", "  "), ("verse", "false"),
-            ("verse", 1), ("translator", 4), ("source", "/local/path"),
+            ("verse", 1), ("gutenbergMarkup", "false"), ("translator", 4), ("source", "/local/path"),
             ("source", "https://"), ("source", "http://[missing"),
             ("source", "https://example.com:abc/"), ("source", {}),
         ):
@@ -162,10 +162,20 @@ class GeneratorTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, key):
                     generator.catalogue(self.root)
 
+    def test_edition_link_names_its_source(self):
+        write_json(self.first / "source.json", {
+            "source": {"ebook_url": "https://standardebooks.org/ebooks/example", "name": "Standard Ebooks"}
+        })
+        book = generator.catalogue(self.root)[0][0]
+        self.assertEqual(book["sourceName"], "Standard Ebooks")
+        self.assertEqual(book["source"], "https://standardebooks.org/ebooks/example")
+
     def test_malformed_edition_metadata_names_the_file(self):
         path = self.first / "source.json"
         for value in ([], 2, None, {"source": None}, {"source": []},
                       {"source": {"ebook_url": 17}}, {"source": {"ebook_url": "file:///tmp/book"}},
+                      {"source": {"ebook_url": "https://example.org", "name": " "}},
+                      {"source": {"ebook_url": "https://example.org", "name": []}},
                       {"translator": {}}, {"uniquename": "z"}):
             with self.subTest(value=value):
                 write_json(path, value)

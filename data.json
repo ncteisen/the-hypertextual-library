@@ -211,6 +211,52 @@
 			"title": "The Odyssey",
 			"author": "Homer",
 			"uniquename": "odyssey"
+		},
+		{
+			"title": "Sense and Sensibility",
+			"author": "Jane Austen",
+			"uniquename": "sense_and_sensibility"
+		},
+		{
+			"title": "Emma",
+			"author": "Jane Austen",
+			"uniquename": "emma"
+		},
+		{
+			"title": "Persuasion",
+			"author": "Jane Austen",
+			"uniquename": "persuasion"
+		},
+		{
+			"title": "Northanger Abbey",
+			"author": "Jane Austen",
+			"uniquename": "northanger_abbey",
+			"gutenbergMarkup": true
+		},
+		{
+			"title": "Mansfield Park",
+			"author": "Jane Austen",
+			"uniquename": "mansfield_park",
+			"gutenbergMarkup": true
+		},
+		{
+			"title": "The Tenant of Wildfell Hall",
+			"author": "Anne Brontë",
+			"uniquename": "tenant_of_wildfell_hall",
+			"sort_author": "Bronte",
+			"gutenbergMarkup": true
+		},
+		{
+			"title": "The Mysteries of Udolpho",
+			"author": "Ann Radcliffe",
+			"uniquename": "mysteries_of_udolpho",
+			"gutenbergMarkup": true
+		},
+		{
+			"title": "Cup of Gold",
+			"author": "John Steinbeck",
+			"uniquename": "cup_of_gold",
+			"gutenbergMarkup": true
 		}
 	]
 }

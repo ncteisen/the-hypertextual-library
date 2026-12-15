@@ -1,0 +1,27 @@
+{
+	"title": "Sense and Sensibility",
+	"author": "Jane Austen",
+	"uniquename": "sense_and_sensibility",
+	"source": {
+		"name": "Project Gutenberg",
+		"ebook_id": 161,
+		"ebook_url": "https://www.gutenberg.org/ebooks/161",
+		"plain_text_url": "https://www.gutenberg.org/ebooks/161.txt.utf-8",
+		"license_url": "https://www.gutenberg.org/policy/license",
+		"copyright_status": "Public domain in the USA",
+		"edition": "Jane Austen’s 1811 novel, Project Gutenberg text updated October 18, 2026.",
+		"sha256": "7bcd77c45cb32fb8d9f89402561270cc6a911c0a4e20667176d5be779fc3974a",
+		"downloaded_at": "2026-12-15T04:30:04+00:00"
+	},
+	"ingestion": {
+		"script": "utils/ingest_gutenberg.py",
+		"start_regex": "^CHAPTER I\\.$",
+		"line_width": 73,
+		"review_status": "needs_human_review",
+		"warnings": []
+	},
+	"cover": {
+		"name": "The Hypertext Library",
+		"illustration": "OpenAI image generation"
+	}
+}

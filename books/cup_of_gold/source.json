@@ -1,0 +1,26 @@
+{
+	"title": "Cup of Gold",
+	"author": "John Steinbeck",
+	"uniquename": "cup_of_gold",
+	"source": {
+		"name": "Standard Ebooks",
+		"ebook_url": "https://standardebooks.org/ebooks/john-steinbeck/cup-of-gold",
+		"html_url": "https://standardebooks.org/ebooks/john-steinbeck/cup-of-gold/text/single-page",
+		"license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+		"copyright_status": "Public domain in the USA",
+		"edition": "John Steinbeck’s 1929 novel, transcribed by Alex Cabal for Standard Ebooks from Internet Archive scans. First ebook release January 1, 2025.",
+		"sha256": "30f46cee614127edf22fc468045f523ac746340068cf9cdc69ab634b8418863f",
+		"downloaded_at": "2026-12-15T05:40:59+00:00"
+	},
+	"ingestion": {
+		"line_width": 73,
+		"review_status": "needs_human_review",
+		"warnings": [],
+		"extraction": "Chapter sections 1–5 of the single-page XHTML, retaining all 1,544 paragraphs with underscores for italics, marking scene breaks with asterisks, and omitting the title page and publisher material.",
+		"chapter_review": "The menu identifies all 32 numbered sections and the unnumbered opening passages of Chapters II, III and IV."
+	},
+	"cover": {
+		"name": "The Hypertext Library",
+		"illustration": "OpenAI image generation"
+	}
+}

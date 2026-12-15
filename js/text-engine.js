@@ -106,7 +106,7 @@
         return chapters;
     }
 
-    function create(text, {chapters: overrides, verse = false} = {}) {
+    function create(text, {chapters: overrides, verse = false, gutenbergMarkup = false} = {}) {
         const lines = text.split(/\r\n?|\n/);
         const oldStarts = legacyStarts(lines);
         const chapters = headings(lines, overrides);
@@ -228,6 +228,24 @@
             return hits;
         }
 
+        // Emphasis can cross a line or page. An underscore before a subscript
+        // is part of the formula, not an emphasis boundary.
+        const continuations = new Set();
+        if (gutenbergMarkup) {
+            let italic = false;
+            lines.forEach((line, i) => {
+                if (italic) continuations.add(i + 1);
+                if (line.match(/_(?!\{\d+\})/g)?.length % 2) italic = !italic;
+            });
+        }
+        const startsItalic = line => continuations.has(line);
+
+        // Excerpt boundaries can fall inside a subscript or italic phrase.
+        // Search results, notes and shared links still address the original text.
+        function plainText(value) {
+            return gutenbergMarkup ? value.replace(/[_{}]/g, '').replaceAll('--', '—') : value;
+        }
+
         function snippet(hit, radius = 85, throughLine = lines.length) {
             const {line, start, endLine, end} = hit;
             const collapse = s => s.replace(/\s+/g, ' ');
@@ -243,10 +261,12 @@
             const selected = lines.slice(line - 1, endLine);
             selected[selected.length - 1] = selected[selected.length - 1].slice(0, end);
             selected[0] = selected[0].slice(start);
-            return crop(before.trimStart(), collapse(selected.join(' ')), after.trimEnd(), radius);
+            return crop(plainText(before.trimStart()), plainText(collapse(selected.join(' '))),
+                plainText(after.trimEnd()), radius);
         }
 
-        return {lines, chapters, pages, pageForLine, legacyPage, chapterForLine, search, snippet};
+        return {lines, chapters, pages, pageForLine, legacyPage, chapterForLine, search, snippet,
+            plainText, gutenbergMarkup, startsItalic};
     }
 
     const HyperText = {create, tokens};

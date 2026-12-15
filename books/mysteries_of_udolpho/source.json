@@ -1,0 +1,30 @@
+{
+	"title": "The Mysteries of Udolpho",
+	"author": "Ann Radcliffe",
+	"uniquename": "mysteries_of_udolpho",
+	"source": {
+		"name": "Project Gutenberg",
+		"ebook_id": 3268,
+		"ebook_url": "https://www.gutenberg.org/ebooks/3268",
+		"plain_text_url": "https://www.gutenberg.org/ebooks/3268.txt.utf-8",
+		"license_url": "https://www.gutenberg.org/policy/license",
+		"copyright_status": "Public domain in the USA",
+		"edition": "Ann Radcliffe’s novel, first published in 1794. Project Gutenberg plain text dated December 1, 2022.",
+		"sha256": "5b5d82ce7c236781eadc1c9556c2caec499c70ba5ab222a5dc22473443a70a1c",
+		"downloaded_at": "2026-12-15T05:43:11+00:00"
+	},
+	"ingestion": {
+		"script": "utils/ingest_gutenberg.py",
+		"line_width": 73,
+		"review_status": "needs_human_review",
+		"warnings": [
+			"Repeated chapter titles. Check the contents page and part numbering."
+		],
+		"start_regex": "^Fate sits on these dark battlements",
+		"chapter_review": "Preserved the opening epigraph. Chapter numbering restarts in each of four volumes. chapters.json combines the volume and chapter in all 57 labels."
+	},
+	"cover": {
+		"name": "The Hypertext Library",
+		"illustration": "OpenAI image generation"
+	}
+}

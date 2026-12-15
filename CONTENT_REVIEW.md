@@ -1,6 +1,6 @@
 # Content Review
 
-Last reviewed: 2026-05-03
+Latest additions checked on 2026-12-14.
 
 This is a lightweight deployment-safety note, not legal advice. The project is
 configured for a US-hosted GitHub Pages deployment, so the working rule for
@@ -24,11 +24,31 @@ revival is: only ship texts that are safe to redistribute in the United States.
   text and edition still needs its own provenance check.
 - Keep source URLs, edition notes, and public-domain rationale with any future
   additions.
-- `ingestion_candidates.json` records Project Gutenberg candidates checked on
-  2026-05-04. Treat it as an import queue, not publication approval; each
-  imported `books/<uniquename>/source.json` should still be reviewed with the
-  generated reader page before deployment.
-- The 42 illustrated covers were created for The Hypertext Library using
+- `ingestion_candidates.json` records Project Gutenberg candidates and their
+  check dates. Review each imported `books/<uniquename>/source.json` with
+  the generated reader page before deployment.
+- On 2026-12-14, Project Gutenberg listed Jane Austen’s
+  [*Emma*](https://www.gutenberg.org/ebooks/158) (1815, 55 chapters),
+  [*Persuasion*](https://www.gutenberg.org/ebooks/105) (1817, 24 chapters)
+  and [*Sense and Sensibility*](https://www.gutenberg.org/ebooks/161)
+  (1811, 50 chapters) as public domain in the United States. The readers
+  omit title pages, contents lists and Gutenberg notices. *Emma* restarts
+  chapter numbering in each volume, so its menu names both volume and chapter.
+- On 2026-12-14, Project Gutenberg also listed Austen’s
+  [*Northanger Abbey*](https://www.gutenberg.org/ebooks/121) and
+  [*Mansfield Park*](https://www.gutenberg.org/ebooks/141), Anne Brontë’s
+  [*The Tenant of Wildfell Hall*](https://www.gutenberg.org/ebooks/969)
+  and Ann Radcliffe’s [*The Mysteries of Udolpho*](https://www.gutenberg.org/ebooks/3268)
+  as public domain in the United States. The readers retain Austen’s
+  advertisement, Brontë’s preface and Radcliffe’s opening epigraph.
+- John Steinbeck’s 1929 novel [*Cup of Gold*](https://standardebooks.org/ebooks/john-steinbeck/cup-of-gold)
+  entered the US public domain in 2025, as documented by
+  [Duke Law](https://cspd.law.duke.edu/publicdomainday/2025/).
+  The reader uses the five chapters of Alex Cabal’s Standard Ebooks
+  transcription, including all 32 numbered sections and the opening passages
+  of Chapters II, III and IV. The edition credits and license are in
+  [the source record](books/cup_of_gold/source.json).
+- The 50 illustrated covers were created for The Hypertext Library using
   OpenAI image generation and separate typesetting. The illustrations are
   independent of the source editions.
 - Imported covers should have provenance in `books/<uniquename>/source.json`.

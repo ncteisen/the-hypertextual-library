@@ -36,8 +36,14 @@
             slug: 'moby_dick', query: 'great fish to swallow up Jonah', compare: 'moby_dick,bible',
             words: ['“Now the Lord had prepared a ', 'great fish to swallow up Jonah', '.”'],
             action: 'Compare with Jonah 1:17'
+        },
+        {
+            slug: 'northanger_abbey', query: 'black veil', compare: 'northanger_abbey,mysteries_of_udolpho',
+            positions: '2,3',
+            words: ['“Oh! the dreadful ', 'black veil', '! my dear Isabella, I am sure there must be Laurentina’s skeleton behind it.”'],
+            action: 'Compare with Udolpho'
         }
-    ].filter(t => books.has(t.slug));
+    ].filter(t => books.has(t.slug) && (!t.compare || t.compare.split(',').every(slug => books.has(slug))));
     let featured = 0;
 
     function showTrail(index) {
@@ -50,7 +56,8 @@
         const book = books.get(trail.slug);
         const [before, phrase, after] = trail.words;
         byId('trail-link').href = trail.compare
-            ? '?' + new URLSearchParams({q: trail.query, compare: trail.compare})
+            ? '?' + new URLSearchParams({q: trail.query, compare: trail.compare,
+                ...(trail.positions ? {positions: trail.positions} : {})})
             : passageLink(trail.slug, trail);
         byId('trail-quote').replaceChildren(before, element('mark', phrase.length < 20 ? 'short-phrase' : '', phrase), after);
         byId('trail-cover').src = trail.slug + '/cover.jpg';

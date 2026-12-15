@@ -130,7 +130,7 @@
         }
         if (book.translator) $('edition').append(' · Translated by ' + book.translator);
         if (book.source) {
-            const source = element('a', '', 'Project Gutenberg ↗');
+            const source = element('a', '', (book.sourceName || 'Source') + ' ↗');
             source.href = book.source;
             source.target = '_blank';
             source.rel = 'noreferrer';

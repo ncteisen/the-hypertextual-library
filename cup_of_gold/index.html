@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <title>Cup of Gold · John Steinbeck — The Hypertext Library</title>
+    <meta name="description" content="Read Cup of Gold by John Steinbeck. Follow any word from one passage to the next.">
+    <meta property="og:site_name" content="The Hypertext Library">
+    <meta property="og:type" content="book">
+    <meta property="og:title" content="Cup of Gold · John Steinbeck">
+    <meta property="og:description" content="Read Cup of Gold by John Steinbeck. Follow any word from one passage to the next.">
+    <meta property="og:image" content="https://www.hypertextlibrary.com/graphics/previews/cup_of_gold.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="800">
+    <meta property="og:image:alt" content="A golden cup engraved with a sailing ship rises from the Caribbean surf at sunset.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="apple-touch-icon" sizes="180x180" href="../graphics/apple-touch-icon.png">
+    <link id="pagestyle" rel="stylesheet" href="../css/light.css">
+    <link rel="stylesheet" href="../css/reader.css">
+    <link rel="icon" href="../graphics/book.ico">
+    <script async data-auto-track="false" src="https://cloud.umami.is/script.js" data-website-id="e0850675-c2e7-4ae1-ba0f-6bcc5afe8959"></script>
+    <script type="application/json" id="book-meta">{"title":"Cup of Gold","author":"John Steinbeck","uniquename":"cup_of_gold","gutenbergMarkup":true,"source":"https://standardebooks.org/ebooks/john-steinbeck/cup-of-gold","sourceName":"Standard Ebooks","words":69039,"revision":"e879a599ffdd"}</script>
+    <script defer src="raw_text.js"></script>
+    <script defer src="../js/common.js"></script>
+    <script defer src="../js/text-engine.js"></script>
+    <script defer src="../js/reader-view.js"></script>
+    <script defer src="../js/word-trails.js"></script>
+    <script defer src="../js/margins.js"></script>
+    <script defer src="../js/book-page-search.js"></script>
+</head>
+<body data-page="reader" data-local="false">
+    <a class="reader-skip" href="#page-text">Skip to text</a>
+    <header class="site-header">
+        <a class="brand" href="../" aria-label="Back to all books"><span class="brand__mark" aria-hidden="true">*</span>The Hypertext Library</a>
+        <nav class="site-actions" aria-label="Reader settings">
+            <button id="copy-reader-link" class="public-only" type="button" aria-label="Copy link">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m10 13 4-4m-6 2-3 3a4 4 0 0 0 6 6l3-3m2-4 3-3a4 4 0 0 0-6-6l-3 3" stroke-linecap="round"/></svg>
+                <span>Copy link</span>
+            </button>
+            <button id="toggle-lights" type="button">Lights Off</button>
+            <button id="settings" type="button" aria-label="Reading settings">Aa</button>
+            <button id="focus" type="button" aria-pressed="false">Focus</button>
+        </nav>
+    </header>
+    <main>
+        <noscript>Enable JavaScript to read and search this book.</noscript>
+        <section class="import-panel" id="import-panel" hidden>
+            <p class="eyebrow">Private reading</p>
+            <h1>Bring your own text</h1>
+            <p>Drop a plain text file here or choose one from your device. Read, search, compare and make notes in this tab. Closing or reloading clears the text and all its notes.</p>
+            <label for="file-picker" class="button button--primary">Choose a text file</label>
+            <input type="file" id="file-picker" accept=".txt,text/plain,.md,text/markdown">
+            <label class="check"><input type="checkbox" id="file-verse"> Preserve line breaks for poetry</label>
+            <p id="file-error" role="alert"></p>
+        </section>
+
+        <div id="reader" hidden>
+            <div class="work-info">
+                <img src="cover.jpg" alt="" class="mini-cover">
+                <div>
+                    <h1 id="work-title">Cup of Gold</h1>
+                    <p><span id="work-author">John Steinbeck</span><span id="edition"></span></p>
+                </div>
+                <a class="new-file" href="./" hidden>Close text</a>
+            </div>
+
+            <div class="reader-layout">
+                <article id="page" class="reading">
+                    <div class="progress"><div id="reader-progress-bar"></div></div>
+                    <header class="page-tools" id="page-start" tabindex="-1">
+                        <nav class="reader-nav" aria-label="Page navigation">
+                            <button type="button" class="last icon-button" aria-label="Previous page">‹</button>
+                            <button type="button" class="page_number" aria-label="Go to a page"></button>
+                            <button type="button" class="next icon-button" aria-label="Next page">›</button>
+                        </nav>
+                        <div class="reader-nav">
+                            <button type="button" id="bookmark" aria-pressed="false" aria-label="Bookmark this page">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+                            </button>
+                            <button type="button" id="margins" aria-label="Open notes and highlights">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v14l-4 4H5zM9 8h6m-6 4h6m-6 4h3m3 5v-4h4"/></svg>
+                            </button>
+                        </div>
+                    </header>
+                    <details class="chapter-menu">
+                        <summary id="chapter-title" aria-label="Choose a chapter"></summary>
+                        <div class="chapter-pop">
+                            <input id="find-chapter" type="search" placeholder="Find a chapter" aria-label="Find a chapter">
+                            <ul class="chapter-list"></ul>
+                        </div>
+                    </details>
+                    <div id="page-text" tabindex="-1"></div>
+                    <footer class="reader-nav page-bottom">
+                        <button type="button" class="last">← Previous</button>
+                        <button type="button" class="page_number" aria-label="Go to a page"></button>
+                        <button type="button" class="next">Next →</button>
+                    </footer>
+                </article>
+                <div id="side-slot">
+                    <aside id="search-results" aria-label="Search and notes">
+                        <div class="pane-tabs">
+                            <button type="button" id="explore-tab" aria-controls="explore" aria-pressed="true">Search</button>
+                            <button type="button" id="notes-tab" aria-controls="notebook" aria-pressed="false">Notes<span id="note-count"></span></button>
+                            <button type="button" id="toggle-options" aria-controls="search-options" aria-expanded="false">
+                                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></svg>
+                                <span>Options</span>
+                            </button>
+                            <button type="button" id="close-sheet" aria-label="Close panel">×</button>
+                        </div>
+                        <section id="explore">
+                            <form id="search-form" role="search">
+                                <div class="search-row">
+                                    <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+                                    <input type="search" id="search-box" maxlength="200" aria-label="Search this book" placeholder="Find a word or phrase" autocomplete="off" enterkeyhint="search" required>
+                                    <button type="button" class="legend-primary" id="only-first" hidden></button>
+                                    <button type="button" id="clear-search" aria-label="Clear search" title="Clear search" hidden>×</button>
+                                    <button type="submit" id="search-btn" hidden>Search</button>
+                                    <kbd class="shortcuts">/</kbd>
+                                </div>
+                                <div class="search-row" id="second-query" hidden>
+                                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg>
+                                    <input type="text" id="also" maxlength="200" aria-label="Compare with another phrase" placeholder="Compare with…" autocomplete="off" enterkeyhint="search">
+                                    <button type="button" class="legend-alt" id="only-second" hidden></button>
+                                    <button type="button" id="remove-term" aria-label="Remove comparison" title="Remove comparison">×</button>
+                                </div>
+                                <div class="inline-actions" id="search-options" hidden>
+                                    <button type="button" id="compare-term">+ Compare</button>
+                                    <label class="check"><input type="checkbox" id="spoilers"> <span id="spoiler-label">Through this page</span></label>
+                                </div>
+                            </form>
+                            <div id="search-intro">
+                                <p>Pick a word on the page to see where else it appears.</p>
+                                <div id="suggestions"></div>
+                            </div>
+                            <section id="trail" hidden>
+                                <button id="show-both" type="button" hidden>Show both</button>
+                                <div id="pin-panel" hidden>
+                                    <div class="passage-meta"><span id="pin-label"></span><button type="button" id="unpin">Unpin</button></div>
+                                    <p id="pin-text"></p>
+                                </div>
+                                <div id="passage">
+                                    <div class="trail-step">
+                                        <div id="trail-counts" aria-live="polite"><span id="position" class="eyebrow"></span></div>
+                                        <button id="prev-hit" type="button" aria-label="Previous match">‹</button>
+                                        <button id="next-hit" type="button" aria-label="Next match">›</button>
+                                    </div>
+                                    <div id="current-panel">
+                                        <p id="current-text"></p>
+                                        <p id="current-label"></p>
+                                    </div>
+                                    <p id="no-matches" hidden>Check the spelling or try a shorter phrase.</p>
+                                    <div class="trail-actions">
+                                        <button id="view-hit" type="button">View passage <span aria-hidden="true">→</span></button>
+                                        <button id="define" type="button">Define</button>
+                                        <button id="pin" type="button" title="Keep this passage visible while you explore others">Pin</button>
+                                        <button id="more-actions" type="button" aria-controls="trail-tools" aria-expanded="false">More</button>
+                                    </div>
+                                    <div id="trail-tools" hidden>
+                                        <button id="note-hit" type="button">Add note</button>
+                                        <button id="share-hit" class="public-only" type="button">Copy link</button>
+                                        <button id="save-search" type="button">Save trail</button>
+                                        <a id="all-works" class="public-only" href="../">Search all books ↗</a>
+                                    </div>
+                                </div>
+                                <details id="chapter-results">
+                                    <summary>
+                                        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6c-3-2-7-2-10-1v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1v14"/></svg>
+                                        <span id="map-header"></span><span id="map-count"></span>
+                                    </summary>
+                                    <div id="chapter-map" aria-label="Jump to matches by chapter"></div>
+                                    <select id="chapter-hits" aria-label="Jump to a chapter with matches" hidden></select>
+                                </details>
+                                <details id="result-table" hidden>
+                                    <summary>
+                                        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.5M3 12h.5M3 18h.5"/></svg>
+                                        All passages
+                                    </summary>
+                                    <div class="inline-actions">
+                                        <span id="list-count"></span>
+                                        <button type="button" id="sort-line-results">Line ↑</button>
+                                    </div>
+                                    <div id="table-body"></div>
+                                    <button type="button" id="more-results">Show more</button>
+                                </details>
+                            </section>
+                            <div id="connections" hidden></div>
+                        </section>
+                        <section id="notebook" hidden>
+                            <div class="inline-actions">
+                                <button type="button" id="add-note">+ Add page note</button>
+                                <a class="public-only" href="../?collection=1">My collection ↗</a>
+                            </div>
+                            <p id="notebook-help">Select text to highlight it or add a note. Saved items stay in this browser.</p>
+                            <div id="saved-items"></div>
+                        </section>
+                    </aside>
+                </div>
+            </div>
+            <div id="mobile-dock">
+                <nav id="return-bar" aria-label="Search detour" hidden>
+                    <button type="button" id="return"></button>
+                    <button type="button" id="stay">Read from here</button>
+                </nav>
+                <nav id="mobile-tools" aria-label="Reading controls">
+                    <button type="button" class="last" aria-label="Previous page">‹</button>
+                    <button type="button" id="mobile-reader-search-toggle">Search</button>
+                    <button type="button" class="page_number" aria-label="Go to a page"></button>
+                    <button type="button" id="reader-text-size-toggle" aria-label="Reading settings">Aa</button>
+                    <button type="button" class="next" aria-label="Next page">›</button>
+                </nav>
+            </div>
+            <div id="selection-tools" hidden role="toolbar" aria-label="Selection actions">
+                <button type="button" id="highlight">Highlight</button>
+                <button type="button" id="selection-note">Note</button>
+                <button type="button" id="selection-search">Search</button>
+                <button type="button" id="selection-share" class="public-only">Copy link</button>
+            </div>
+        </div>
+    </main>
+    <dialog id="mobile-sheet" aria-label="Search and notes"></dialog>
+    <dialog id="reader-settings" aria-labelledby="settings-heading">
+        <form method="dialog">
+            <div class="passage-meta"><h2 id="settings-heading">Reading settings</h2><button aria-label="Close settings">×</button></div>
+            <label>Text size<select id="text-size"><option value="small">Small</option><option value="default">Standard</option><option value="large">Large</option><option value="xl">Extra large</option></select></label>
+            <label>Line spacing<select id="spacing"><option value="compact">Compact</option><option value="normal">Standard</option><option value="loose">Open</option></select></label>
+            <label class="check"><input type="checkbox" id="focus-check"> Distraction-free reading</label>
+            <p class="shortcuts">Use ← and → to turn pages, / to search, [ and ] to move between passages, and Esc to leave focus mode.</p>
+            <button class="button button--primary">Done</button>
+        </form>
+    </dialog>
+    <dialog id="jump-dialog" aria-label="Go to a page">
+        <form id="jump-form">
+            <div class="passage-meta"><h2>Go to a page</h2><button type="button" data-close aria-label="Close page selector">×</button></div>
+            <label id="jump-total" for="jump-number"></label>
+            <input id="jump-number" type="number" min="1" required>
+            <button class="button button--primary">Go</button>
+        </form>
+    </dialog>
+    <dialog id="note-dialog" aria-labelledby="note-title">
+        <form id="note-form">
+            <div class="passage-meta"><h2 id="note-title"></h2><button type="button" data-close aria-label="Cancel">×</button></div>
+            <blockquote id="note-quote"></blockquote>
+            <label>Note<textarea id="note-content" rows="4" maxlength="10000" placeholder="What caught your attention?"></textarea></label>
+            <label>Collection<input id="collection-name" list="collection-list" maxlength="80" placeholder="Optional"></label>
+            <datalist id="collection-list"></datalist>
+            <p id="note-error" role="alert"></p>
+            <div class="inline-actions"><button type="button" id="delete-note">Delete</button><button class="button button--primary">Save</button></div>
+        </form>
+    </dialog>
+    <dialog id="definition" aria-labelledby="dictionary-word">
+        <div class="passage-meta"><h2 id="dictionary-word"></h2><button type="button" data-close aria-label="Close definition">×</button></div>
+        <p class="eyebrow">Library dictionary</p>
+        <div id="senses" aria-live="polite"></div>
+    </dialog>
+    <div id="notice" role="status"></div>
+</body>
+</html>

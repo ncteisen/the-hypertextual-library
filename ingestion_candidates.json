@@ -1,7 +1,7 @@
 {
 	"source": "Project Gutenberg",
 	"source_notes": [
-		"Candidates were checked against Project Gutenberg pages on 2026-05-04.",
+		"Candidates were checked against Project Gutenberg pages on 2026-05-04 unless the entry lists a later check date.",
 		"Each entry has a Project Gutenberg text record, a Plain Text UTF-8 URL, and a Project Gutenberg page reporting Public domain in the USA.",
 		"Public-domain status is territorial. Recheck edition and jurisdiction before public deployment outside the United States."
 	],
@@ -239,6 +239,83 @@
 			"plain_text_url": "https://www.gutenberg.org/ebooks/1727.txt.utf-8",
 			"copyright_status": "Public domain in the USA",
 			"priority": "low"
+		},
+		{
+			"title": "Sense and Sensibility",
+			"author": "Jane Austen",
+			"uniquename": "sense_and_sensibility",
+			"gutenberg_ebook_id": 161,
+			"ebook_url": "https://www.gutenberg.org/ebooks/161",
+			"plain_text_url": "https://www.gutenberg.org/ebooks/161.txt.utf-8",
+			"checked_on": "2026-12-14",
+			"copyright_status": "Public domain in the USA",
+			"priority": "high"
+		},
+		{
+			"title": "Emma",
+			"author": "Jane Austen",
+			"uniquename": "emma",
+			"gutenberg_ebook_id": 158,
+			"ebook_url": "https://www.gutenberg.org/ebooks/158",
+			"plain_text_url": "https://www.gutenberg.org/ebooks/158.txt.utf-8",
+			"checked_on": "2026-12-14",
+			"copyright_status": "Public domain in the USA",
+			"priority": "high"
+		},
+		{
+			"title": "Persuasion",
+			"author": "Jane Austen",
+			"uniquename": "persuasion",
+			"gutenberg_ebook_id": 105,
+			"ebook_url": "https://www.gutenberg.org/ebooks/105",
+			"plain_text_url": "https://www.gutenberg.org/ebooks/105.txt.utf-8",
+			"checked_on": "2026-12-14",
+			"copyright_status": "Public domain in the USA",
+			"priority": "high"
+		},
+		{
+			"title": "Northanger Abbey",
+			"author": "Jane Austen",
+			"uniquename": "northanger_abbey",
+			"gutenberg_ebook_id": 121,
+			"ebook_url": "https://www.gutenberg.org/ebooks/121",
+			"plain_text_url": "https://www.gutenberg.org/ebooks/121.txt.utf-8",
+			"checked_on": "2026-12-14",
+			"copyright_status": "Public domain in the USA",
+			"priority": "high"
+		},
+		{
+			"title": "Mansfield Park",
+			"author": "Jane Austen",
+			"uniquename": "mansfield_park",
+			"gutenberg_ebook_id": 141,
+			"ebook_url": "https://www.gutenberg.org/ebooks/141",
+			"plain_text_url": "https://www.gutenberg.org/ebooks/141.txt.utf-8",
+			"checked_on": "2026-12-14",
+			"copyright_status": "Public domain in the USA",
+			"priority": "high"
+		},
+		{
+			"title": "The Tenant of Wildfell Hall",
+			"author": "Anne Brontë",
+			"uniquename": "tenant_of_wildfell_hall",
+			"gutenberg_ebook_id": 969,
+			"ebook_url": "https://www.gutenberg.org/ebooks/969",
+			"plain_text_url": "https://www.gutenberg.org/ebooks/969.txt.utf-8",
+			"checked_on": "2026-12-14",
+			"copyright_status": "Public domain in the USA",
+			"priority": "high"
+		},
+		{
+			"title": "The Mysteries of Udolpho",
+			"author": "Ann Radcliffe",
+			"uniquename": "mysteries_of_udolpho",
+			"gutenberg_ebook_id": 3268,
+			"ebook_url": "https://www.gutenberg.org/ebooks/3268",
+			"plain_text_url": "https://www.gutenberg.org/ebooks/3268.txt.utf-8",
+			"checked_on": "2026-12-14",
+			"copyright_status": "Public domain in the USA",
+			"priority": "high"
 		}
 	]
 }

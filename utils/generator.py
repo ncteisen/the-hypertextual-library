@@ -86,10 +86,15 @@ def add_edition(book, path):
         if not isinstance(record["translator"], str) or not record["translator"].strip():
             raise ValueError(f"{path} needs a nonempty translator name")
         book["translator"] = record["translator"]
-    # Local imports with no Gutenberg ID may explicitly set ebook_url to null.
-    url = record.get("source", {}).get("ebook_url")
+    # A local edition may explicitly set ebook_url to null.
+    source = record.get("source", {})
+    url = source.get("ebook_url")
     if url is not None:
         book["source"] = check_url(url, path)
+        if "name" in source:
+            if not isinstance(source["name"], str) or not source["name"].strip():
+                raise ValueError(f"{path} needs a nonempty source name")
+            book["sourceName"] = source["name"].strip()
 
 
 def book_sort_string(book):
@@ -132,8 +137,9 @@ def catalogue(root):
         for key in ("sort_author", "translator"):
             if key in book and (not isinstance(book[key], str) or not book[key].strip()):
                 raise ValueError(f"{slug} needs a nonempty string for {key}")
-        if "verse" in book and not isinstance(book["verse"], bool):
-            raise ValueError(f"{slug} needs true or false for verse")
+        for key in ("verse", "gutenbergMarkup"):
+            if key in book and not isinstance(book[key], bool):
+                raise ValueError(f"{slug} needs true or false for {key}")
         if "source" in book:
             check_url(book["source"], slug)
         directory = root / "books" / slug

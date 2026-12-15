@@ -1,0 +1,30 @@
+{
+	"title": "Emma",
+	"author": "Jane Austen",
+	"uniquename": "emma",
+	"source": {
+		"name": "Project Gutenberg",
+		"ebook_id": 158,
+		"ebook_url": "https://www.gutenberg.org/ebooks/158",
+		"plain_text_url": "https://www.gutenberg.org/ebooks/158.txt.utf-8",
+		"license_url": "https://www.gutenberg.org/policy/license",
+		"copyright_status": "Public domain in the USA",
+		"edition": "Jane Austen’s novel, first published in 1815. Project Gutenberg plain text dated June 21, 2026.",
+		"sha256": "532b122b4e6a76cc556d6fdcd729b5892f5c4ce4a1b7060b9f832adfad8680dc",
+		"downloaded_at": "2026-12-15T05:33:41+00:00"
+	},
+	"ingestion": {
+		"script": "utils/ingest_gutenberg.py",
+		"start_regex": "^VOLUME I$",
+		"line_width": 73,
+		"review_status": "needs_human_review",
+		"warnings": [
+			"Repeated chapter titles. Check the contents page and part numbering."
+		],
+		"chapter_review": "Chapter numbering restarts in each of the three volumes. chapters.json combines the volume and chapter in each of the 55 labels."
+	},
+	"cover": {
+		"name": "The Hypertext Library",
+		"illustration": "OpenAI image generation"
+	}
+}

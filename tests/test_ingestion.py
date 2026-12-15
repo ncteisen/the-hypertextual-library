@@ -162,6 +162,11 @@ class ImportTests(unittest.TestCase):
 
 
 class HeadingTests(unittest.TestCase):
+    def test_wrapped_dialogue_ending_in_letter_is_not_a_heading(self):
+        prose = "I know I shall never have courage to open the\nletter. I know it will be the death of me.”"
+        formatted = ingest.normalize_chapter_headings(prose + "\n\nLetter I\n\nDear sister,")
+        self.assertEqual(formatted, prose + "\n\n-------- Letter I --------\n\nDear sister,")
+
     def test_reimport_repairs_first_and_last_entries_already_marked_as_chapters(self):
         source = ("-------- Contents --------\n\n-------- Chapter I --------\n"
                   "Chapter II\n\n-------- Chapter III --------\n\n-------- Chapter I --------\n\nText.")

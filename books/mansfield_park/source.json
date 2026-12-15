@@ -1,0 +1,27 @@
+{
+	"title": "Mansfield Park",
+	"author": "Jane Austen",
+	"uniquename": "mansfield_park",
+	"source": {
+		"name": "Project Gutenberg",
+		"ebook_id": 141,
+		"ebook_url": "https://www.gutenberg.org/ebooks/141",
+		"plain_text_url": "https://www.gutenberg.org/ebooks/141.txt.utf-8",
+		"license_url": "https://www.gutenberg.org/policy/license",
+		"copyright_status": "Public domain in the USA",
+		"edition": "Jane Austen’s novel, first published in 1814. Project Gutenberg plain text dated January 30, 2026.",
+		"sha256": "b34723544dbe8185e786d0fdd47e42e7e1ac4265b84141e31ca260c1e36b68d8",
+		"downloaded_at": "2026-12-15T05:43:10+00:00"
+	},
+	"ingestion": {
+		"script": "utils/ingest_gutenberg.py",
+		"line_width": 73,
+		"review_status": "needs_human_review",
+		"warnings": [],
+		"start_regex": "^CHAPTER I$"
+	},
+	"cover": {
+		"name": "The Hypertext Library",
+		"illustration": "OpenAI image generation"
+	}
+}

@@ -12,13 +12,14 @@ See the [README](README.md) for current controls, import steps and tests.
 - The build validates catalog entries and chapter ranges, generates a word
   index and dictionary files, and checks for stale output with `--check`.
   The importer and cover tool support previews without changing book files.
-- Chapter navigation was checked across all 42 works. Thirty have explicit
+- Chapter navigation was checked across all 50 works. Thirty-three have explicit
   chapter lists to handle contents pages, missing headings and split titles.
-  Twelve use the markers already in their source texts.
+  Seventeen use the markers already in their source texts.
 
 ## Editorial work
 
-- All 23 entries in `ingestion_candidates.json` have been imported. Their
+- All 30 Project Gutenberg entries in `ingestion_candidates.json` and the
+  Standard Ebooks edition of *Cup of Gold* have been imported. Their
   `source.json` records still say `needs_human_review`. Review each edition,
   translator credit, cover match and redistribution status before changing
   that flag. Follow [the content review](CONTENT_REVIEW.md).

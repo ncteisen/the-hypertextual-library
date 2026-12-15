@@ -11,8 +11,8 @@ function open(slug) {
     const dir = join(__dirname, '..', 'books', slug);
     const chapters = join(dir, 'chapters.json');
     return create(readFileSync(join(dir, 'text.txt'), 'utf8'), {
-        chapters: existsSync(chapters) ? JSON.parse(readFileSync(chapters, 'utf8')) : undefined,
-        verse: slug === 'leaves_of_grass'
+        ...books.find(book => book.uniquename === slug),
+        chapters: existsSync(chapters) ? JSON.parse(readFileSync(chapters, 'utf8')) : undefined
     });
 }
 
@@ -112,6 +112,16 @@ test('front matter, part titles, multi-line headings and superseded markers keep
     assert.deepEqual(book.chapters.map(c => c.page), [1, 2, 2, 3]);
     assert.equal(chapters[0].page, undefined);
     assert.equal(book.search('prose tail').length, 0);
+});
+
+test('Gutenberg formatting is opt-in and survives a page break', () => {
+    const book = create('line\n'.repeat(34) + '_first\nsecond_\nthird', {gutenbergMarkup:true});
+    assert.equal(book.pageForLine(36), 2);
+    assert.equal(book.startsItalic(36), true);
+    assert.equal(book.startsItalic(37), false);
+    const literal = '_3 May._--Left';
+    const other = create(literal);
+    assert.equal(other.snippet(other.search('left')[0]).text, literal);
 });
 
 test('legacy links survive blank pages, trailing blanks, and shifted chapter boundaries', () => {

@@ -178,7 +178,9 @@ def looks_like_heading(line, previous_line, next_line):
 		return next_blank or stripped.endswith(".") or len(stripped) > 1
 	match = HEADING_RE.match(stripped)
 	if match and HEADING_NUMBER_RE.match(match.group(2).strip()):
-		return True
+		# A wrapped paragraph can end with “letter. I know ...” (Northanger
+		# Abbey). The pronoun is not a Roman numeral in that context.
+		return previous_blank or stripped[0].isupper()
 	return False
 
 

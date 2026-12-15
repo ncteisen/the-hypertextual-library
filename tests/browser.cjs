@@ -275,6 +275,13 @@ async function test(browser) {
     assert.match(await at('#position').textContent(), /43 of /);
     assert(await at('#passage').evaluate(passage => passage.getBoundingClientRect().top >=
         document.querySelector('.pane-tabs').getBoundingClientRect().bottom));
+    await open('./');
+    await click('#trail-prev');
+    assert.equal(await text('#trail-book'), 'Northanger Abbey');
+    await click('#trail-link');
+    await at('#comparison[open] .compare-book[data-position="3"]').waitFor({timeout:20000});
+    assert.match(await text('#comparison-body'), /dreadful black veil/i);
+    assert.match(await text('#comparison-body'), /terrible picture with the black veil/i);
     await open('?q=great+fish+to+swallow+up+Jonah&compare=moby_dick%2Cbible&positions=1%2C0');
     await at('#comparison[open] .compare-book[data-position="1"]').waitFor({timeout:20000});
     assert.equal(await at('.compare-book').count(), 2);

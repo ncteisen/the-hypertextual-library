@@ -10,12 +10,16 @@ const ReaderView = (() => {
 
     // Use one backing span per source line, even where the text flows as a
     // paragraph. Browser selections, bookmarks and search all use its offsets.
-    function renderText(container, text, ranges, clickable = true) {
+    function renderText(container, text, ranges, clickable = true, offset = 0) {
         const cuts = new Set([0, text.length]);
         const tokens = clickable ? HyperText.tokens(text) : [];
-        for (const {start, end} of [...tokens, ...ranges]) {
+        for (const {start, end} of tokens) {
             cuts.add(start);
             cuts.add(end);
+        }
+        for (const {start, end} of ranges) {
+            if (start > offset && start < offset + text.length) cuts.add(start - offset);
+            if (end > offset && end < offset + text.length) cuts.add(end - offset);
         }
         const edges = [...cuts].sort((a, b) => a - b);
         let tokenIndex = 0;
@@ -25,7 +29,7 @@ const ReaderView = (() => {
             while (tokens[tokenIndex]?.end <= start) tokenIndex++;
             const token = tokens[tokenIndex];
             const word = token && token.start <= start && token.end >= end;
-            const active = ranges.filter(range => range.start <= start && range.end >= end);
+            const active = ranges.filter(range => range.start <= offset + start && range.end >= offset + end);
             let part = document.createTextNode(text.slice(start, end));
             if (word) {
                 const link = element('a', 'result-word');
@@ -33,7 +37,7 @@ const ReaderView = (() => {
                 link.draggable = false;
                 link.tabIndex = -1;
                 link.dataset.word = token.text;
-                link.dataset.start = token.start;
+                link.dataset.start = offset + token.start;
                 link.append(part);
                 part = link;
             }
@@ -46,6 +50,44 @@ const ReaderView = (() => {
             }
             container.append(part);
         }
+    }
+
+    // Hidden punctuation still counts in Range.toString(), keeping selections
+    // aligned with the source even after an italic phrase or a two-character dash.
+    function typeset(span, text, ranges, italic) {
+        let parent = span;
+        function hide(value) {
+            const token = element('span', '', value);
+            token.hidden = true;
+            parent.append(token);
+        }
+        function setItalic(on) {
+            parent = on ? element('em') : span;
+            if (on) span.append(parent);
+        }
+        setItalic(italic);
+        let offset = 0;
+        for (const match of text.matchAll(/_\{(\d+)\}|_|--/g)) {
+            const start = match.index;
+            renderText(parent, text.slice(offset, start), ranges, true, offset);
+            if (match[1]) {
+                hide('_{');
+                const sub = element('sub');
+                renderText(sub, match[1], ranges, true, start + 2);
+                parent.append(sub);
+                hide('}');
+            } else if (match[0] === '--') {
+                renderText(parent, '—', ranges, true, start);
+                hide('-');
+            } else {
+                italic = !italic;
+                if (!italic) setItalic(false);
+                hide('_');
+                if (italic) setItalic(true);
+            }
+            offset = start + match[0].length;
+        }
+        renderText(parent, text.slice(offset), ranges, true, offset);
     }
 
     function page(model, pageNumber, matches, notes, target, verse) {
@@ -97,8 +139,14 @@ const ReaderView = (() => {
             span.dataset.line = line;
             span.id = 'L' + line;
             if (target && target.line === line) span.classList.add('reader-line--target');
-            renderText(span, text, byLine.get(line) || []);
             paragraph.append(span);
+            const ranges = byLine.get(line) || [];
+            if (model.gutenbergMarkup) {
+                if (/^\s*\*(?:\s+\*)+\s*$/.test(text)) paragraph.classList.add('section-break');
+                typeset(span, text, ranges, model.startsItalic(line));
+            } else {
+                renderText(span, text, ranges);
+            }
             if (heading) paragraph = null;
         }
         // Roving tab stop: tab through the page once, use arrows within it.
@@ -148,7 +196,7 @@ const ReaderView = (() => {
         const lines = model.lines.slice(hit.line - 1, hit.endLine);
         lines[lines.length - 1] = lines.at(-1).slice(0, hit.end);
         lines[0] = lines[0].slice(hit.start);
-        return lines.join(' ').replace(/\s+/g, ' ');
+        return model.plainText(lines.join(' ').replace(/\s+/g, ' '));
     }
 
     return {element, page, selection, quote, excerpt, renderText};

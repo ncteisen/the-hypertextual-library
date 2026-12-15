@@ -1,0 +1,27 @@
+{
+	"title": "Persuasion",
+	"author": "Jane Austen",
+	"uniquename": "persuasion",
+	"source": {
+		"name": "Project Gutenberg",
+		"ebook_id": 105,
+		"ebook_url": "https://www.gutenberg.org/ebooks/105",
+		"plain_text_url": "https://www.gutenberg.org/ebooks/105.txt.utf-8",
+		"license_url": "https://www.gutenberg.org/policy/license",
+		"copyright_status": "Public domain in the USA",
+		"edition": "Jane Austen’s novel, first published in 1817 with an 1818 title page. Project Gutenberg plain text dated October 26, 2026.",
+		"sha256": "7365e47089a3d63c64b011342bd00e2375cc51ee642dcf9af5aaba75cfd771bc",
+		"downloaded_at": "2026-12-15T05:33:41+00:00"
+	},
+	"ingestion": {
+		"script": "utils/ingest_gutenberg.py",
+		"start_regex": "^CHAPTER I\\.$",
+		"line_width": 73,
+		"review_status": "needs_human_review",
+		"warnings": []
+	},
+	"cover": {
+		"name": "The Hypertext Library",
+		"illustration": "OpenAI image generation"
+	}
+}

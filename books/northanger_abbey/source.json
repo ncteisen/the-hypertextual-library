@@ -1,0 +1,29 @@
+{
+	"title": "Northanger Abbey",
+	"author": "Jane Austen",
+	"uniquename": "northanger_abbey",
+	"source": {
+		"name": "Project Gutenberg",
+		"ebook_id": 121,
+		"ebook_url": "https://www.gutenberg.org/ebooks/121",
+		"plain_text_url": "https://www.gutenberg.org/ebooks/121.txt.utf-8",
+		"license_url": "https://www.gutenberg.org/policy/license",
+		"copyright_status": "Public domain in the USA",
+		"edition": "Jane Austen’s novel, first published in 1817. Project Gutenberg plain text dated October 26, 2026.",
+		"sha256": "273d7d35f8cc0286812bdb26ccc17f362b4f2d0d69a2ec96ca403fac8505b709",
+		"downloaded_at": "2026-12-15T05:43:10+00:00"
+	},
+	"ingestion": {
+		"script": "utils/ingest_gutenberg.py",
+		"line_width": 73,
+		"review_status": "needs_human_review",
+		"warnings": [],
+		"start_regex": "^ADVERTISEMENT BY THE AUTHORESS",
+		"end_regex": "^ A NOTE ON THE TEXT",
+		"chapter_review": "Preserved the author’s advertisement. Restored a line beginning “letter.” in Chapter 15 to the dialogue after the importer marked it as a heading."
+	},
+	"cover": {
+		"name": "The Hypertext Library",
+		"illustration": "OpenAI image generation"
+	}
+}
