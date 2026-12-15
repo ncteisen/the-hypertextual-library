@@ -19,8 +19,7 @@
 	},
 	"translator": "Samuel Butler",
 	"cover": {
-		"name": "Open Library Covers API",
-		"source_url": "https://covers.openlibrary.org/b/id/12474938-L.jpg?default=false",
-		"work_url": "https://openlibrary.org/works/OL26446888W"
+		"name": "The Hypertext Library",
+		"illustration": "OpenAI image generation"
 	}
 }

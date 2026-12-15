@@ -6,6 +6,8 @@ featured word trail from the library.
 
 ## Try it
 
+- Browse the covers or choose **List view** to see full titles and authors
+  alongside smaller covers. The library remembers your choice in this browser.
 - Choose **Full text** and search for `great fish to swallow up Jonah`. Pin
   *Moby-Dick*, then compare it with the Bible. Step through the passages in
   either book and copy a link to the pair.
@@ -73,6 +75,8 @@ SITE_URL=http://127.0.0.1:8262/ node tests/browser.cjs
   `true` to preserve line breaks.
 - `books/<uniquename>/` holds `text.txt`, `cover.jpg` and, where available,
   `source.json` for edition and cover details and `chapters.json` for navigation.
+  Use a 7∶10 cover (currently 504 × 720 pixels) with the title and author
+  legible at shelf size. The generator copies it to the reader directory.
 - `template/`, the shared scripts in `js/` and styles in `css/` control the
   library and readers. `js/text-engine.js` provides the same matching rules
   to readers and the library search worker. Phrase searches ignore case and

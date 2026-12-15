@@ -181,7 +181,25 @@
 
     const field = byId('search-box');
     const heading = byId('book-count');
-    const cards = Array.from(byId('book-list').children);
+    const shelf = byId('book-list');
+    const cards = Array.from(shelf.children);
+    const viewButton = byId('shelf-view');
+    function setShelfView(list) {
+        shelf.dataset.view = list ? 'list' : 'covers';
+        viewButton.firstElementChild.hidden = list;
+        viewButton.lastElementChild.hidden = !list;
+    }
+    setShelfView(LibraryState.read('hypertext-shelf-view') === 'list');
+    viewButton.onclick = () => {
+        setShelfView(shelf.dataset.view !== 'list');
+        LibraryState.write('hypertext-shelf-view', shelf.dataset.view);
+    };
+    for (const card of cards) {
+        const image = card.querySelector('img');
+        const fallback = () => card.classList.add('missing-cover');
+        image.onerror = fallback;
+        if (image.complete && !image.naturalWidth) fallback();
+    }
     const textResults = byId('text-results');
     const comparison = byId('comparison');
     const normalize = str => str.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
@@ -202,6 +220,7 @@
             : count ? count + ' of ' + cards.length + ' books'
                 : 'No titles or authors found. Try Full text to search inside the books.';
         byId('clear-shelf').hidden = !field.value;
+        viewButton.hidden = !count;
     }
 
     let fullText = false;
@@ -422,7 +441,7 @@
         fullText = text;
         byId('scope-book').setAttribute('aria-pressed', String(!text));
         byId('scope-text').setAttribute('aria-pressed', String(text));
-        byId('book-list').hidden = text;
+        shelf.hidden = viewButton.hidden = text;
         byId('shelf-submit').hidden = !text;
         field.placeholder = text ? 'Search for a word or phrase' : 'Search by title or author';
         byId('search-label').textContent = field.placeholder;

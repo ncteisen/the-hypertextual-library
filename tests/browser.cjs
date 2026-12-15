@@ -51,14 +51,28 @@ async function test(browser) {
         await at('#note-dialog').waitFor({state:'hidden'});
     };
 
+    await page.route(new URL('pride_and_prejudice/cover.jpg', base).href, r => r.abort(), {times:1});
     await open('./');
     assert.equal(await at('#book-list .book:visible').count(), books.length);
+    assert.equal(await at('#book-list').getAttribute('data-view'), 'covers');
+    assert.equal(await at('#book-list').getByRole('link', {name:/Alice.*Lewis Carroll/}).count(), 1);
+    const fallback = at('[data-uniquename="pride_and_prejudice"].missing-cover .book-card__meta');
+    await fallback.waitFor();
+    assert.match(await fallback.innerText(), /Pride and Prejudice\s+Jane Austen/);
+    assert((await fallback.boundingBox()).height > 1);
+    await click('#shelf-view');
+    await page.reload();
+    assert.equal(await at('#book-list').getAttribute('data-view'), 'list');
     await at('#search-box').fill('Carroll');
     assert.equal(await at('#book-list .book:visible').count(), 1);
     await click('#scope-text');
+    assert(await at('#shelf-view').isHidden());
     assert.equal(await at('#search-box').inputValue(), 'Carroll');
     assert.equal(new URL(page.url()).searchParams.has('q'), false);
     await click('#scope-book');
+    await click('#shelf-view');
+    assert.equal(await at('#book-list').getAttribute('data-view'), 'covers');
+    assert.equal(await at('#book-list .book:visible').count(), 1);
     await click('#clear-shelf');
     await click('#trail-link');
     await at('#current-panel').waitFor();
@@ -279,6 +293,11 @@ async function test(browser) {
 
     await page.setViewportSize({width:390,height:844});
     await open('./');
+    const shelfColumns = () => at('#book-list').evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').length);
+    assert.equal(await shelfColumns(), 2);
+    await click('#shelf-view');
+    assert.equal(await shelfColumns(), 1);
+    await click('#shelf-view');
     assert.equal(await at('.recent-book:visible').count(), 1);
     await click('#more-recent');
     assert.equal(await at('.recent-book:visible').count(), 3);

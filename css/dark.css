@@ -62,7 +62,6 @@ body[data-page="reader"] {
     color: #181715;
 }
 
-.book-card__link,
 .dialog {
     background: var(--surface-card);
 }

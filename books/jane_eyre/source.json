@@ -18,8 +18,7 @@
 		"warnings": []
 	},
 	"cover": {
-		"name": "Open Library Covers API",
-		"source_url": "https://covers.openlibrary.org/b/id/1737356-L.jpg?default=false",
-		"work_url": "https://openlibrary.org/works/OL9167525W"
+		"name": "The Hypertext Library",
+		"illustration": "OpenAI image generation"
 	}
 }
