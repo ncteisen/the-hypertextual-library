@@ -9,10 +9,13 @@ featured word trail from the library.
 - Choose **Full text** and search for `great fish to swallow up Jonah`. Pin
   *Moby-Dick*, then compare it with the Bible. Step through the passages in
   either book and copy a link to the pair.
-- In a book, search for a word or phrase. **+ Compare** adds a second term.
-  Use the chapter map or list to jump between matches. **Through this page**
-  limits results to your reading position. After a detour, return to your
-  place or choose **Read from here**.
+- In a book, click a word or type a phrase in **Search**. Use the arrows to
+  step through passages, or open **Chapters with matches** or **All passages**
+  to jump ahead. **View passage** takes you to the text. After a detour,
+  return to your place or choose **Read from here**.
+- Open **Options** to compare two terms or limit results to the pages
+  you've read. When comparing, click either count to see just that term.
+  **More** lets you save a trail, add a note, copy a link or search all books.
 - Select text to highlight, annotate, search, or copy a passage link.
   Alt/Option-click a word or choose **Define** for the built-in dictionary.
   **Aa** adjusts text size and spacing. **Focus** hides distractions.

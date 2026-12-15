@@ -9,6 +9,7 @@
     const narrow = matchMedia('(max-width: 900px)');
     const sheet = $('mobile-sheet');
     const panel = $('search-results');
+    const sidebar = $('side-slot');
     const settingsKey = 'hypertext-reader-settings';
     const settings = LibraryState.read(settingsKey, {});
     let toastTimer;
@@ -52,12 +53,21 @@
 
     function arrangePanel() {
         sheet.close();
-        (narrow.matches ? sheet : $('side-slot')).append(panel);
+        (narrow.matches ? sheet : sidebar).append(panel);
         if (narrow.matches) $('mobile-dock').prepend($('return-bar'));
         else document.querySelector('.brand').after($('return-bar'));
     }
     narrow.addEventListener('change', arrangePanel);
     arrangePanel();
+
+    // The panel starts below the book title, then sticks just below the site header.
+    function fitSidebar() {
+        if (narrow.matches) return;
+        sidebar.style.setProperty('--panel-top', sidebar.getBoundingClientRect().top + 'px');
+    }
+    new ResizeObserver(fitSidebar).observe(document.querySelector('.work-info'));
+    window.addEventListener('scroll', fitSidebar, {passive:true});
+    window.addEventListener('resize', fitSidebar);
 
     function openPane(notes = false, focus = false) {
         if (!narrow.matches) focusMode(false);
@@ -65,18 +75,14 @@
         $('notebook').hidden = !notes;
         $('explore-tab').setAttribute('aria-pressed', String(!notes));
         $('notes-tab').setAttribute('aria-pressed', String(notes));
+        $('toggle-options').hidden = notes;
         if (narrow.matches && !sheet.open) sheet.showModal();
         panel.scrollTop = 0;
         if (focus) $('search-box').focus();
     }
     $('close-sheet').onclick = () => sheet.close();
-    function updateSearchShortcut() {
-        $('edit-search').hidden = $('explore').hidden || panel.scrollTop < 65;
-    }
-    panel.onscroll = updateSearchShortcut;
-    $('edit-search').onclick = () => openPane(false, true);
     $('margins').onclick = $('notes-tab').onclick = () => openPane(true);
-    $('explore-tab').onclick = () => openPane();
+    $('explore-tab').onclick = () => openPane(false, !$('explore').hidden || !$('search-box').value);
 
     const dictionaries = new Map();
     async function define(text) {
@@ -150,6 +156,10 @@
             locationOf, navigate:entry => {
                 sheet.close();
                 openBookState(entry);
+                if (entry.kind === 'search') {
+                    openPane();
+                    trail.reveal();
+                }
                 writeUrl();
             }});
         trail = createTrail({model, slug, local, preview, save:notebook.add, share, define, openPane, locationOf,
@@ -209,8 +219,8 @@
             $('reader-progress-bar').style.width = (page / total * 100) + '%';
             $('return-bar').hidden = !origin;
             $('return').textContent = '← Return to page ' + home;
-            $('mobile-reader-search-toggle').textContent = trail.query ? 'Trail' : 'Search';
-            $('mobile-reader-search-toggle').setAttribute('aria-label', trail.query ? 'View word trail' : 'Search this book');
+            $('mobile-reader-search-toggle').textContent = trail.query ? 'Results' : 'Search';
+            $('mobile-reader-search-toggle').setAttribute('aria-label', trail.query ? 'View search results' : 'Search this book');
             notebook.render();
         }
 

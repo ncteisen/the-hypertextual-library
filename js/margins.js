@@ -21,7 +21,8 @@ function createNotebook({book, model, local, currentPage, refresh, navigate, not
         $('bookmark').title = entries.some(onPage) ? 'Edit bookmark' : 'Bookmark this page';
         const list = $('saved-items');
         list.replaceChildren();
-        if (!entries.length) list.append(element('p', 'empty-note', 'No saved items in this book yet.'));
+        $('note-count').textContent = entries.length ? ' ' + entries.length : '';
+        $('notebook-help').hidden = !local && !!entries.length;
         for (const entry of entries) {
             const row = element('article', 'note-row');
             const label = [kinds[entry.kind], entry.collection, 'Page ' + model.pageForLine(entry.line)].filter(Boolean).join(' · ');

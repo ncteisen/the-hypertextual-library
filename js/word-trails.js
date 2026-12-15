@@ -9,6 +9,24 @@ function createTrail({model, slug, local, preview, save, share, define, openPane
     const label = hit => model.chapterForLine(hit.line).title + ' · Line ' + hit.line;
     const other = $('second-query');
 
+    function setExpanded(button, expanded) {
+        button.setAttribute('aria-expanded', String(expanded));
+        $(button.getAttribute('aria-controls')).hidden = !expanded;
+    }
+
+    function updateForm() {
+        const term = $('search-box').value.trim();
+        const edited = term !== query || $('also').value.trim() !== also;
+        const canSubmit = !!term && edited;
+        $('search-btn').hidden = !canSubmit;
+        $('clear-search').hidden = !query || canSubmit;
+        $('only-first').hidden = $('only-second').hidden = !also || edited;
+        $('compare-term').hidden = !other.hidden;
+        // A closed options row must never conceal a limit on the results.
+        $('toggle-options').querySelector('span').textContent = limit && $('search-options').hidden
+            ? $('spoiler-label').textContent : 'Options';
+    }
+
     const starts = {
         great_gatsby: [['green light'], ['old sport']],
         alice: [['on the bank'], ['White Rabbit'], ['curious']],
@@ -22,9 +40,9 @@ function createTrail({model, slug, local, preview, save, share, define, openPane
         frankenstein: [['monster', 'creature']]
     };
     if (starts[slug]) {
-        $('suggestions').append(element('h3', '', 'Try a trail'));
+        $('suggestions').append(element('span', '', 'Try'));
         for (const [word, companion] of starts[slug]) {
-            const button = element('button', '', [word, companion].filter(Boolean).join(' + ') + ' →');
+            const button = element('button', '', [word, companion].filter(Boolean).join(' + '));
             button.onclick = () => run(word, companion);
             $('suggestions').append(button);
         }
@@ -73,10 +91,11 @@ function createTrail({model, slug, local, preview, save, share, define, openPane
         while (groups.length > 1 && !groups[0].count &&
                /^(Epigraph|Front matter|Opening|Contents|Preface)$/i.test(groups[0].chapter.title)) groups.shift();
         const active = groups.filter(g => g.count);
-        const unit = slug === 'ulysses' ? 'episodes' :
-            groups.every(g => /^Chapter\b/i.test(g.chapter.title)) ? 'chapters' : 'sections';
-        $('map-header').textContent = groups.length <= 1 ? '' :
-            'Matches in ' + active.length + ' of ' + groups.length + ' ' + unit;
+        const unit = slug === 'ulysses' ? 'Episodes' :
+            groups.every(g => /^Chapter\b/i.test(g.chapter.title)) ? 'Chapters' : 'Sections';
+        $('chapter-results').hidden = groups.length <= 1 || hits.length < 2;
+        $('map-header').textContent = unit + ' with matches';
+        $('map-count').textContent = active.length + ' of ' + groups.length;
         const rail = $('chapter-map');
         rail.replaceChildren();
         const select = $('chapter-hits');
@@ -107,7 +126,12 @@ function createTrail({model, slug, local, preview, save, share, define, openPane
     function drawPosition() {
         const hit = hits[current];
         $('current-panel').hidden = !hit;
+        $('no-matches').hidden = !!hit;
         $('pin-panel').hidden = !pin || pin === hit;
+        $('view-hit').hidden = $('note-hit').hidden = $('share-hit').hidden = !hit;
+        $('pin').hidden = $('prev-hit').hidden = $('next-hit').hidden = hits.length < 2;
+        $('position').textContent = hit ? 'Passage ' + (current + 1).toLocaleString() + ' of ' +
+            hits.length.toLocaleString() : 'No matches';
         if (!hit) return;
         const group = groups.find(g => g.chapter === model.chapterForLine(hit.line));
         $('chapter-hits').value = group.first;
@@ -117,10 +141,11 @@ function createTrail({model, slug, local, preview, save, share, define, openPane
             $('pin-label').textContent = 'Pinned · ' + label(pin);
             $('pin-text').replaceChildren(excerpt(model, pin, 90, limit, true));
         }
-        $('pin').textContent = hit === pin ? 'Unpin' : pin ? 'Pin instead' : 'Pin';
+        $('pin').textContent = hit === pin ? 'Unpin' : 'Pin';
+        $('pin').title = hit === pin ? 'Unpin this passage' : pin ? 'Pin this passage instead' :
+            'Keep this passage visible while you explore others';
         $('current-label').textContent = label(hit);
         $('current-text').replaceChildren(excerpt(model, hit, 105, limit, true));
-        $('position').textContent = 'Passage ' + (current + 1).toLocaleString() + ' of ' + hits.length.toLocaleString();
         $('prev-hit').disabled = current === 0;
         $('next-hit').disabled = current === hits.length - 1;
         $('table-body').querySelector('[aria-current]')?.removeAttribute('aria-current');
@@ -141,7 +166,8 @@ function createTrail({model, slug, local, preview, save, share, define, openPane
             row.append(element('span', 'result-loc', label(hit)), excerpt(model, hit, 54, limit));
             table.append(row);
         }
-        $('result-table').hidden = hits.length === 0;
+        $('result-table').hidden = hits.length < 2;
+        $('list-count').textContent = 'Showing ' + shown.toLocaleString() + ' of ' + hits.length.toLocaleString();
         $('more-results').hidden = shown >= hits.length;
     }
 
@@ -153,12 +179,14 @@ function createTrail({model, slug, local, preview, save, share, define, openPane
         $('search-box').value = query;
         $('also').value = also;
         other.hidden = !also;
-        $('compare-term').hidden = !!also;
         $('search-intro').hidden = !!query;
         $('trail').hidden = !query;
-        $('connections').hidden = $('spoilers').checked || !$('connections').children.length;
+        $('connections').hidden = !!query || $('spoilers').checked || !$('connections').children.length;
         limit = $('spoilers').checked ? options.through || limit || pageEnd() : undefined;
         $('spoiler-label').textContent = limit ? 'Through page ' + model.pageForLine(limit) : 'Through this page';
+        updateForm();
+        $('chapter-results').open = $('result-table').open = false;
+        setExpanded($('more-actions'), false);
         const list = query ? model.search(query, limit) : [];
         const extra = also ? model.search(also, limit) : [];
         extra.forEach(h => h.alt = true);
@@ -175,25 +203,20 @@ function createTrail({model, slug, local, preview, save, share, define, openPane
         if (current < 0 && hits.length) current = 0;
         pin = hits[indexOf(options.pin, options.pinOffset)] || null;
         if (pin && options.pinCheck && locationOf(pin).check !== options.pinCheck) pin = null;
-        const counts = $('trail-counts');
-        counts.replaceChildren();
+        $('clear-search').title = also ? 'Remove first term' : 'Clear search';
+        $('clear-search').setAttribute('aria-label', $('clear-search').title);
+        $('show-both').hidden = !options.pair;
         if (also) {
             const pair = [query, also];
-            for (const [word, count, alt] of [[query, list.length, false], [also, extra.length, true]]) {
-                const filter = element('button', alt ? 'legend-alt' : 'legend-primary', word + ' · ' + count.toLocaleString());
+            for (const [filter, word, count] of [[$('only-first'), query, list.length], [$('only-second'), also, extra.length]]) {
+                filter.textContent = count.toLocaleString();
                 filter.title = 'Show only “' + word + '”';
+                filter.setAttribute('aria-label', filter.title + ' · ' + filter.textContent);
                 filter.onclick = () => run(word, '', {pair});
-                counts.append(filter);
             }
-        } else {
-            counts.append(primary(query + ' · ' + list.length.toLocaleString()));
-            if (options.pair) {
-                const both = element('button', '', 'Show both');
-                both.onclick = () => run(...options.pair);
-                counts.append(both);
-            }
+        } else if (options.pair) {
+            $('show-both').onclick = () => run(...options.pair);
         }
-        if (!matches.length) counts.append(element('p', '', 'No matches. Try a shorter phrase.'));
         if (!local) $('all-works').href = '../?q=' + encodeURIComponent(query);
         $('define').hidden = HyperText.tokens(query).length !== 1;
         groupByChapter();
@@ -203,16 +226,7 @@ function createTrail({model, slug, local, preview, save, share, define, openPane
         if (!options.restore) {
             openPane();
             preview(hits[requested], false, options.keepPlace);
-            // On short screens keep the match visible without hiding the count.
-            if (hits.length && $('mobile-sheet').open) {
-                const pane = $('search-results');
-                const rect = $('current-panel').getBoundingClientRect();
-                const bottom = pane.getBoundingClientRect().bottom;
-                if (rect.top > bottom - 130) {
-                    const tabs = pane.querySelector('.pane-tabs').getBoundingClientRect();
-                    pane.scrollTop += $('trail-counts').getBoundingClientRect().top - tabs.bottom - 12;
-                }
-            }
+            if (hits.length && $('mobile-sheet').open) reveal();
         }
     }
 
@@ -222,24 +236,24 @@ function createTrail({model, slug, local, preview, save, share, define, openPane
         drawPosition();
         ReadingStats?.visit(hits[current]);
         preview(hits[index], close);
-        if (!close) reveal();
+        reveal();
     }
 
-    function reveal() {
+    function reveal(section = $('passage')) {
         const pane = $('search-results');
-        const rect = $('current-panel').getBoundingClientRect();
+        if (!pane.clientHeight) return;
+        const rect = section.getBoundingClientRect();
         const top = pane.querySelector('.pane-tabs').getBoundingClientRect().bottom + 10;
         const bottom = Math.min(innerHeight, pane.getBoundingClientRect().bottom) - 8;
-        if (rect.bottom > bottom) {
-            // Keep complete headings below the sticky tabs when opening a pair.
-            const distance = rect.bottom - bottom;
-            const section = ['trail-counts', 'map-header', 'pin-panel', 'current-panel']
-                .map(id => $(id).getBoundingClientRect())
-                .find(r => r.height && r.top - top >= distance);
-            pane.scrollTop += pin && section ? section.top - top : distance;
-        } else if (rect.top < top) {
-            pane.scrollTop -= Math.min(top - rect.top, bottom - rect.bottom);
+        if (rect.top >= top && rect.bottom <= bottom) return;
+        if (section !== $('passage')) {
+            pane.scrollTop += Math.min(rect.top - top, rect.bottom - bottom);
+            return;
         }
+        // Scroll to a complete section, keeping both passages together when they fit.
+        const pinned = $('pin-panel').getBoundingClientRect();
+        const start = pinned.height && rect.bottom - pinned.top <= bottom - top ? pinned.top : rect.top;
+        pane.scrollTop += start - top;
     }
 
     function state() {
@@ -251,6 +265,9 @@ function createTrail({model, slug, local, preview, save, share, define, openPane
         if (row) go(Number(row.dataset.index), true);
     };
     $('chapter-hits').onchange = e => go(Number(e.target.value));
+    for (const section of [$('chapter-results'), $('result-table')]) {
+        section.ontoggle = () => { if (section.open) reveal(section); };
+    }
     $('more-results').onclick = () => drawRows();
     $('sort-line-results').onclick = () => {
         descending = !descending;
@@ -259,16 +276,35 @@ function createTrail({model, slug, local, preview, save, share, define, openPane
     };
     $('search-form').onsubmit = e => {
         e.preventDefault();
+        if (!other.hidden && !$('also').value.trim()) {
+            $('also').focus();
+            return;
+        }
         if ($('mobile-sheet').open && document.activeElement.matches('input')) document.activeElement.blur();
         run($('search-box').value, $('also').value);
     };
+    $('search-form').oninput = updateForm;
+    $('toggle-options').onclick = () => {
+        setExpanded($('toggle-options'), $('search-options').hidden);
+        updateForm();
+        $('search-results').scrollTop = 0;
+    };
+    $('more-actions').onclick = () => {
+        setExpanded($('more-actions'), $('trail-tools').hidden);
+        if (!$('trail-tools').hidden) reveal($('trail-tools'));
+    };
     $('compare-term').onclick = () => {
         other.hidden = false;
-        $('compare-term').hidden = true;
-        $('also').focus();
+        setExpanded($('toggle-options'), false);
+        updateForm();
+        $('show-both').hidden = true;
+        ($('search-box').value.trim() ? $('also') : $('search-box')).focus();
     };
     $('remove-term').onclick = () => run($('search-box').value);
-    $('clear-search').onclick = () => run('');
+    $('clear-search').onclick = () => {
+        run($('also').value);
+        $('search-box').focus();
+    };
     $('spoilers').onchange = () => run($('search-box').value, $('also').value);
     for (const id of ['current-text', 'pin-text']) {
         $(id).onclick = e => {
@@ -286,7 +322,7 @@ function createTrail({model, slug, local, preview, save, share, define, openPane
         else go(current);
     };
     $('unpin').onclick = () => { pin = null; go(current); };
-    $('view-hit').onclick = $('current-label').onclick = () => go(current, true);
+    $('view-hit').onclick = () => go(current, true);
     $('prev-hit').onclick = () => go(current - 1);
     $('next-hit').onclick = () => go(current + 1);
     $('share-hit').onclick = () => share(hits[current]);

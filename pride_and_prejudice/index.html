@@ -89,82 +89,98 @@
                 <div id="side-slot">
                     <aside id="search-results" aria-label="Search and notes">
                         <div class="pane-tabs">
-                            <button type="button" id="explore-tab" aria-pressed="true">Word trails</button>
-                            <button type="button" id="notes-tab" aria-pressed="false">My notes</button>
-                            <button type="button" id="edit-search" aria-label="Edit search" title="Edit search" hidden>
-                                <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+                            <button type="button" id="explore-tab" aria-controls="explore" aria-pressed="true">Search</button>
+                            <button type="button" id="notes-tab" aria-controls="notebook" aria-pressed="false">Notes<span id="note-count"></span></button>
+                            <button type="button" id="toggle-options" aria-controls="search-options" aria-expanded="false">
+                                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></svg>
+                                <span>Options</span>
                             </button>
                             <button type="button" id="close-sheet" aria-label="Close panel">×</button>
                         </div>
                         <section id="explore">
                             <form id="search-form" role="search">
                                 <div class="search-row">
-                                    <input type="search" id="search-box" maxlength="200" aria-label="Search this book" placeholder="Find a word or phrase" autocomplete="off" required>
-                                    <button class="button button--primary" id="search-btn">Search</button>
+                                    <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+                                    <input type="search" id="search-box" maxlength="200" aria-label="Search this book" placeholder="Find a word or phrase" autocomplete="off" enterkeyhint="search" required>
+                                    <button type="button" class="legend-primary" id="only-first" hidden></button>
+                                    <button type="button" id="clear-search" aria-label="Clear search" title="Clear search" hidden>×</button>
+                                    <button type="submit" id="search-btn" hidden>Search</button>
+                                    <kbd class="shortcuts">/</kbd>
                                 </div>
                                 <div class="search-row" id="second-query" hidden>
-                                    <input type="text" id="also" maxlength="200" aria-label="Compare with another phrase" placeholder="Compare with another phrase" autocomplete="off" enterkeyhint="search">
-                                    <button type="button" id="remove-term" aria-label="Remove comparison">×</button>
+                                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg>
+                                    <input type="text" id="also" maxlength="200" aria-label="Compare with another phrase" placeholder="Compare with…" autocomplete="off" enterkeyhint="search">
+                                    <button type="button" class="legend-alt" id="only-second" hidden></button>
+                                    <button type="button" id="remove-term" aria-label="Remove comparison" title="Remove comparison">×</button>
                                 </div>
-                                <div class="inline-actions">
+                                <div class="inline-actions" id="search-options" hidden>
                                     <button type="button" id="compare-term">+ Compare</button>
                                     <label class="check"><input type="checkbox" id="spoilers"> <span id="spoiler-label">Through this page</span></label>
                                 </div>
                             </form>
                             <div id="search-intro">
-                                <h2>Follow a word</h2>
-                                <p>Choose any word on the page to see where it returns. Select a passage to highlight it, share it or add a note.</p>
+                                <p>Pick a word on the page to see where else it appears.</p>
                                 <div id="suggestions"></div>
                             </div>
                             <section id="trail" hidden>
-                                <div class="trail-heading">
-                                    <div id="trail-counts" aria-live="polite"></div>
-                                    <button id="clear-search" type="button">Clear</button>
-                                </div>
-                                <div class="trail-actions">
-                                    <button id="save-search" type="button">Save trail</button>
-                                    <button id="define" type="button">Define</button>
-                                    <a id="all-works" class="public-only" href="../">All books ↗</a>
-                                </div>
-                                <div id="map-header"></div>
-                                <div id="chapter-map" aria-label="Jump to matches by chapter"></div>
-                                <select id="chapter-hits" aria-label="Jump to a chapter with matches" hidden></select>
+                                <button id="show-both" type="button" hidden>Show both</button>
                                 <div id="pin-panel" hidden>
                                     <div class="passage-meta"><span id="pin-label"></span><button type="button" id="unpin">Unpin</button></div>
                                     <p id="pin-text"></p>
                                 </div>
-                                <div id="current-panel">
-                                    <div class="passage-meta">
-                                        <button id="current-label" type="button"></button><button type="button" id="pin">Pin</button>
-                                    </div>
-                                    <p id="current-text"></p>
+                                <div id="passage">
                                     <div class="trail-step">
-                                        <button id="prev-hit" type="button" aria-label="Previous match">←</button>
-                                        <span id="position" aria-live="polite"></span>
-                                        <button id="next-hit" type="button" aria-label="Next match">→</button>
+                                        <div id="trail-counts" aria-live="polite"><span id="position" class="eyebrow"></span></div>
+                                        <button id="prev-hit" type="button" aria-label="Previous match">‹</button>
+                                        <button id="next-hit" type="button" aria-label="Next match">›</button>
                                     </div>
-                                    <div class="inline-actions">
-                                        <button id="view-hit" type="button">View passage</button>
+                                    <div id="current-panel">
+                                        <p id="current-text"></p>
+                                        <p id="current-label"></p>
+                                    </div>
+                                    <p id="no-matches" hidden>Check the spelling or try a shorter phrase.</p>
+                                    <div class="trail-actions">
+                                        <button id="view-hit" type="button">View passage <span aria-hidden="true">→</span></button>
+                                        <button id="define" type="button">Define</button>
+                                        <button id="pin" type="button" title="Keep this passage visible while you explore others">Pin</button>
+                                        <button id="more-actions" type="button" aria-controls="trail-tools" aria-expanded="false">More</button>
+                                    </div>
+                                    <div id="trail-tools" hidden>
                                         <button id="note-hit" type="button">Add note</button>
                                         <button id="share-hit" class="public-only" type="button">Copy link</button>
+                                        <button id="save-search" type="button">Save trail</button>
+                                        <a id="all-works" class="public-only" href="../">Search all books ↗</a>
                                     </div>
                                 </div>
-                                <div id="result-table" hidden>
+                                <details id="chapter-results">
+                                    <summary>
+                                        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6c-3-2-7-2-10-1v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1v14"/></svg>
+                                        <span id="map-header"></span><span id="map-count"></span>
+                                    </summary>
+                                    <div id="chapter-map" aria-label="Jump to matches by chapter"></div>
+                                    <select id="chapter-hits" aria-label="Jump to a chapter with matches" hidden></select>
+                                </details>
+                                <details id="result-table" hidden>
+                                    <summary>
+                                        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.5M3 12h.5M3 18h.5"/></svg>
+                                        All passages
+                                    </summary>
                                     <div class="inline-actions">
-                                        <h3>All passages</h3><button type="button" id="sort-line-results">Line ↑</button>
+                                        <span id="list-count"></span>
+                                        <button type="button" id="sort-line-results">Line ↑</button>
                                     </div>
                                     <div id="table-body"></div>
                                     <button type="button" id="more-results">Show more</button>
-                                </div>
+                                </details>
                             </section>
                             <div id="connections" hidden></div>
                         </section>
                         <section id="notebook" hidden>
                             <div class="inline-actions">
-                                <button type="button" id="add-note">+ Page note</button>
+                                <button type="button" id="add-note">+ Add page note</button>
                                 <a class="public-only" href="../?collection=1">My collection ↗</a>
                             </div>
-                            <p id="notebook-help">Select text on the page to highlight it or write a note. Your collection stays in this browser.</p>
+                            <p id="notebook-help">Select text to highlight it or add a note. Saved items stay in this browser.</p>
                             <div id="saved-items"></div>
                         </section>
                     </aside>
