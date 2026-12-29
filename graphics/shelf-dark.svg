@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="#361911">
+    <title>The Hypertext Library</title>
+    <rect fill="#eeaf91" width="128" height="128" rx="26"/>
+    <path d="M16 33 Q16 30 19 30 H33 Q36 30 36 33 V95 H16Z"/>
+    <path d="M43 21 Q43 18 46 18 H61 Q64 18 64 21 V95 H43Z"/>
+    <path fill="#eeaf91" d="M15 41 H37 V47 H15Z M15 79 H37 V85 H15Z
+         M42 28 H65 V34 H42Z M42 77 H65 V81 H42Z M42 85 H65 V89 H42Z"/>
+    <g transform="translate(70 33) rotate(-20)">
+        <rect width="19" height="66" rx="1.8"/>
+        <path fill="#eeaf91" d="M-1 9 H20 V14 H-1Z M-1 52 H20 V57 H-1Z"/>
+    </g>
+    <path d="M12 102 H116 V111 H12Z"/>
+</svg>

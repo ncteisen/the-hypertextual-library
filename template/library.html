@@ -7,7 +7,10 @@
         <title>The Hypertext Library</title>{preview}
         <link id="pagestyle" rel="stylesheet" href="{asset_prefix}css/light.css">
         <link rel="stylesheet" href="{asset_prefix}css/library.css">
-        <link rel="shortcut icon" type="image/x-icon" href="{asset_prefix}graphics/book.ico">
+        <link rel="icon" href="{asset_prefix}favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="icon" href="{asset_prefix}graphics/shelf.svg" type="image/svg+xml" sizes="any">
+        <link rel="icon" href="{asset_prefix}graphics/shelf-dark.svg" type="image/svg+xml" sizes="any" media="(prefers-color-scheme: dark)">
+        <link rel="apple-touch-icon" sizes="180x180" href="{asset_prefix}graphics/apple-touch-icon.png">
         {analytics}
         <script src="{asset_prefix}js/books.js" defer></script>
         <script src="{asset_prefix}js/common.js" defer></script>
@@ -18,7 +21,7 @@
         <a href="#shelves" class="shelf-skip">Skip to books</a>
         <header class="site-header">
             <a class="brand" href="./" aria-label="The Hypertext Library home">
-                <span class="brand__mark" aria-hidden="true">*</span>
+                <span class="brand__mark" aria-hidden="true"></span>
                 <span>The Hypertext Library</span>
             </a>
             <nav class="site-actions" aria-label="Library actions">

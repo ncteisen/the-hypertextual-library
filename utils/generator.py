@@ -211,7 +211,7 @@ def build(root):
         tags = preview.format(
             origin=escape(origin), kind="book" if book else "website",
             title=escape(title), description=escape(description), image=image,
-            alt=escape(alt), prefix="../" if book else "",
+            alt=escape(alt),
         )
         return "\n" + indent(tags, "    " if book else "        ")
 

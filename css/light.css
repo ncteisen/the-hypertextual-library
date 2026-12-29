@@ -129,16 +129,10 @@ main {
 }
 
 .brand__mark {
-    display: grid;
-    width: 26px;
-    height: 26px;
-    place-items: center;
-    border-radius: 50%;
-    background: var(--surface-dark);
-    color: var(--on-dark);
-    font-family: var(--display-font);
-    font-size: 22px;
-    line-height: 1;
+    width: 28px;
+    height: 28px;
+    flex: none;
+    background: url("../graphics/shelf.svg") center / contain no-repeat;
 }
 
 .site-actions {

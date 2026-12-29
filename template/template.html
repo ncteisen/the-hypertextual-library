@@ -7,7 +7,10 @@
     <title>{title} · {author} — The Hypertext Library</title>{preview}
     <link id="pagestyle" rel="stylesheet" href="../css/light.css">
     <link rel="stylesheet" href="../css/reader.css">
-    <link rel="icon" href="../graphics/book.ico">
+    <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+    <link rel="icon" href="../graphics/shelf.svg" type="image/svg+xml" sizes="any">
+    <link rel="icon" href="../graphics/shelf-dark.svg" type="image/svg+xml" sizes="any" media="(prefers-color-scheme: dark)">
+    <link rel="apple-touch-icon" sizes="180x180" href="../graphics/apple-touch-icon.png">
     {analytics}
     <script type="application/json" id="book-meta">{metadata}</script>
     {raw_script}
@@ -21,7 +24,10 @@
 <body data-page="reader" data-local="{local}">
     <a class="reader-skip" href="#page-text">Skip to text</a>
     <header class="site-header">
-        <a class="brand" href="../" aria-label="Back to all books"><span class="brand__mark" aria-hidden="true">*</span>The Hypertext Library</a>
+        <a class="brand" href="../" aria-label="Back to all books">
+            <span class="brand__mark" aria-hidden="true"></span>
+            The Hypertext Library
+        </a>
         <nav class="site-actions" aria-label="Reader settings">
             <button id="copy-reader-link" class="public-only" type="button" aria-label="Copy link">
                 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m10 13 4-4m-6 2-3 3a4 4 0 0 0 6 6l3-3m2-4 3-3a4 4 0 0 0-6-6l-3 3" stroke-linecap="round"/></svg>

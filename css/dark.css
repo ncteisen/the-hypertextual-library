@@ -47,8 +47,7 @@ body[data-page="reader"] {
 }
 
 .brand__mark {
-    background: var(--surface-card);
-    border: 1px solid var(--hairline);
+    background-image: url("../graphics/shelf-dark.svg");
 }
 
 .button--secondary,
