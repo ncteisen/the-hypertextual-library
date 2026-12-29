@@ -188,6 +188,7 @@
         }
         function writeUrl(replace = false) {
             if (local) return;
+            $('echo-nav')?.remove();
             const url = urlFor();
             const action = replace || url.href === location.href ? 'replaceState' : 'pushState';
             history[action]({home, page}, '', url);
@@ -303,6 +304,24 @@
             return state;
         }
 
+        async function showEcho(state) {
+            $('echo-nav')?.remove();
+            if (local || !target) return;
+            const href = location.href;
+            const id = new URL(href).searchParams.get('echo');
+            if (!id) return;
+            try {
+                const {readerNav, trails} = await import('./echoes.js');
+                const nav = readerNav(await trails, id, slug, state);
+                if (nav && location.href === href && !$('echo-nav')) {
+                    $('page').prepend(nav);
+                }
+            } catch {
+                // The passage itself remains usable offline.
+                if (location.href === href) notice('Could not load the rest of this trail.');
+            }
+        }
+
         function openBookState(state) {
             const {line, query, revision, through} = state;
             const validLine = line > 0 && line <= model.lines.length;
@@ -333,6 +352,7 @@
             render();
             if (target) scrollToReading(target);
             else if (state.page) scrollToReading();
+            showEcho(state);
             if (trail.state().pin && !narrow.matches) trail.reveal();
         }
 

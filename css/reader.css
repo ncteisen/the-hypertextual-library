@@ -391,3 +391,17 @@ dialog label:not(.check) { display: grid; gap: 5px; }
     .reader-nav .page_number { font-size: 12px; }
     .page-tools button:not(.page_number) { height: 36px; width: 36px; }
 }
+
+/* Present only while previewing a passage from a literary trail. */
+#echo-nav {
+    position: sticky; top: 68px; z-index: 3;
+    display: flex; align-items: center; gap: 12px; padding: 0 12px;
+    background: var(--surface-soft); border-radius: 8px;
+    font-size: 14px; color: var(--muted); white-space: nowrap;
+}
+#echo-nav a { color: var(--action); line-height: 44px; }
+#echo-nav a:first-child { margin-right: auto; overflow: hidden; text-overflow: ellipsis; }
+.focus-mode #echo-nav { display: none; }
+@media (max-width: 900px) {
+    #echo-nav { top: 0; font-size: 13px; gap: 8px; padding: 0 8px; }
+}

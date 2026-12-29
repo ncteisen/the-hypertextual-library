@@ -12,8 +12,10 @@ from textwrap import indent
 from urllib.parse import urlparse
 
 if __package__:
+    from .echoes import compile_trails
     from .validation import valid_slug
 else:
+    from echoes import compile_trails
     from validation import valid_slug
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -240,6 +242,9 @@ def build(root):
                                     "title": "Open a text file"}, local=True))
     put("index.html", library.format(book_list="\n".join(cards), type="books", asset_prefix="",
                                      preview=link_preview(), analytics=ANALYTICS))
+    if (root / "echoes.json").exists():
+        trails = compile_trails(read_json(root / "echoes.json"), works)
+        put("echoes/trails.json", to_json(trails))
     put("books/index.html", REDIRECT.format(home="../"))
     put("placeholder.html", REDIRECT.format(home="./"))
     put("js/books.js", "var book_list = " + to_json([w[0] for w in works]) + ";\n")

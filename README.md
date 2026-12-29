@@ -6,6 +6,9 @@ featured word trail from the library.
 
 ## Try it
 
+- **Explore 100 literary trails** opens `/echoes/`. Pick a trail by book,
+  author, phrase or type. Select an excerpt to read it in context, then use
+  **Next passage** to follow the trail without changing your place.
 - Browse the covers or choose **List view** to see full titles and authors
   alongside smaller covers. The library remembers your choice in this browser.
 - Follow the **black veil** trail to read Catherine’s guess in *Northanger
@@ -68,6 +71,7 @@ and a locally installed Chrome.
 
 ```bash
 SITE_URL=http://127.0.0.1:8262/ node tests/browser.cjs
+SITE_URL=http://127.0.0.1:8262/ node tests/echoes.cjs
 ```
 
 ## What to edit
@@ -96,6 +100,26 @@ The generator writes `index.html`, redirects at `books/index.html` and
 `placeholder.html`, the private reader in `local/`, each work's
 `index.html`, `raw_text.js` and `cover.jpg`,
 `js/books.js`, `js/word-index.json` and `dictionary/letters/*.json`.
+
+### Literary trails
+
+Edit `echoes.json` in reading order. Each passage contains a book slug, a
+one-based starting line and the exact source excerpt with whitespace collapsed.
+Keep original punctuation and markup. The generator resolves each excerpt to
+UTF-16 coordinates in `echoes/trails.json`. Node tests check the full range
+against the rendered edition and its page breaks. The optional browser test
+opens every link and checks the highlighted text and reading history.
+
+Use **Allusion** for references supported by a quotation or explicit reference
+in the texts, with a short `basis` explaining the evidence. **Echo** describes
+shared wording or a common reference without assuming borrowing. **Motif** is
+an interpretation. An optional `phrase` highlights shared words in the excerpts.
+
+To scout verbal parallels, run `python3 utils/mine_echoes.py 1000`. It ranks
+shared sequences by length and word rarity and prints the first source line
+per book. It can match front matter and cross paragraph boundaries. Read the
+surrounding scenes before selecting examples. Conceptual pairings such as the
+two microscopes also come from reading scenes with different wording.
 
 ### Link previews
 

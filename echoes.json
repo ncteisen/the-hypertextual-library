@@ -1,0 +1,997 @@
+[
+  {
+    "title": "The last man",
+    "kind": "Echo",
+    "why": "Elizabeth rules out a husband. Emma vouches for Knightley’s honesty. Then Melville imagines a whale lighting a pipe. A survivor on Putney Hill fears the phrase has come literally true.",
+    "phrase": "the last man",
+    "passages": [
+      ["pride_and_prejudice", 6416, "you were the last man in the world whom I could ever be prevailed on to marry."],
+      ["emma", 13939, "Mr. Knightley is the last man in the world, who would intentionally give any woman the idea of his feeling for her more than he really does."],
+      ["moby_dick", 17172, "the last whale, like the last man, smoke his last pipe, and then himself evaporate in the final puff."],
+      ["war_of_the_worlds", 5164, "For a time I believed that mankind had been swept out of existence, and that I stood there alone, the last man left alive."]
+    ]
+  },
+  {
+    "title": "Never Muscatel",
+    "kind": "Allusion",
+    "why": "Watch the Count turn down a grape. Then watch young Stephen borrow the gesture, right down to the variety, so he can rehearse being too proud to forgive.",
+    "phrase": "muscatel grapes",
+    "basis": "Stephen has been reading a “ragged translation” of The Count of Monte Cristo.",
+    "passages": [
+      ["count_of_monte_cristo", 38229, "but I never eat Muscatel grapes."],
+      ["portrait", 2364, "he pored over a ragged translation of THE COUNT OF MONTE CRISTO."],
+      ["portrait", 2384, "Madam, I never eat muscatel grapes."]
+    ]
+  },
+  {
+    "title": "Look again, little animal",
+    "kind": "Motif",
+    "why": "Eliot asks us to distrust a first impression of life in a water drop. Wells rotates the microscope until we’re the ones swarming under the lens.",
+    "phrase": "microscope",
+    "passages": [
+      ["middlemarch", 2367, "Even with a microscope directed on a water-drop we find ourselves making interpretations which turn out to be rather coarse"],
+      ["war_of_the_worlds", 72, "a man with a microscope might scrutinise the transient creatures that swarm and multiply in a drop of water."]
+    ]
+  },
+  {
+    "title": "Go back to your loom",
+    "kind": "Echo",
+    "why": "Hector sends his wife indoors. Telemachus sends his mother. Listen for the single noun that changes when a son claims the authority of a warrior.",
+    "phrase": "man’s matter",
+    "passages": [
+      ["iliad", 3570, "your loom, your distaff, and the ordering of your servants; for war is man’s matter"],
+      ["odyssey", 634, "your loom, your distaff, and the ordering of your servants; for speech is man’s matter"]
+    ]
+  },
+  {
+    "title": "Fighting weight",
+    "kind": "Echo",
+    "why": "Jack London weighs two dogs and praises their lack of fat. In Avonlea the same phrase warns us what life with Mrs Blewett might cost Anne.",
+    "phrase": "without an ounce of superfluous flesh",
+    "passages": [
+      ["call_of_the_wild", 2399, "He was in perfect condition, without an ounce of superfluous flesh, and the one hundred and fifty pounds that he weighed were so many pounds of grit and virility."],
+      ["white_fang", 4809, "without any fat and without an ounce of superfluous flesh, over ninety pounds."],
+      ["anne_of_green_gables", 1602, "a small, shrewish-faced woman without an ounce of superfluous flesh on her bones."]
+    ]
+  },
+  {
+    "title": "The fish changes hands",
+    "kind": "Allusion",
+    "why": "Read Jonah’s verse, then Melville’s extract, then Father Mapple telling sailors to clinch the line. The preacher has already changed the first few words and the name of the one who prepared the fish.",
+    "phrase": "great fish to swallow up Jonah",
+    "basis": "Melville credits Jonah by name. Mapple even specifies the verse, Jonah 1:17.",
+    "passages": [
+      ["bible", 74320, "Now the LORD had prepared a great fish to swallow up Jonah."],
+      ["moby_dick", 81, "Now the Lord had prepared a great fish to swallow up Jonah."],
+      ["moby_dick", 1914, "And God had prepared a great fish to swallow up Jonah."]
+    ]
+  },
+  {
+    "title": "Counting the steps",
+    "kind": "Motif",
+    "why": "Holmes counts seventeen steps to demonstrate the discipline of observation. Raskolnikov has counted 730 on the way to the pawnbroker’s without quite admitting what he’s rehearsing.",
+    "phrase": "steps",
+    "passages": [
+      ["sherlock_holmes", 133, "I know that there are seventeen steps, because I have both seen and observed."],
+      ["crime_and_punishment", 203, "he knew indeed how many steps it was from the gate of his lodging house: exactly seven hundred and thirty."]
+    ]
+  },
+  {
+    "title": "A picnic and a death",
+    "kind": "Echo",
+    "why": "Anne has lost a picnic. Gretta has just told Gabriel about the boy who died. The same seven words put both of them face down on a bed. How much can a gesture tell us?",
+    "phrase": "flung herself face downward on the bed",
+    "passages": [
+      ["anne_of_green_gables", 3598, "flung herself face downward on the bed, crying and writhing in an utter abandonment of disappointment and despair."],
+      ["dubliners", 7801, "flung herself face downward on the bed, sobbing in the quilt."]
+    ]
+  },
+  {
+    "title": "Nobody answers",
+    "kind": "Echo",
+    "why": "A false name keeps the Cyclops from getting help. Near the end of Ulysses, Joyce slips the same improbable name into a catechism. Now it has an opposite.",
+    "phrase": "Noman",
+    "basis": "The name matches the wording of this English Odyssey. That alone cannot identify Joyce’s source edition.",
+    "passages": [
+      ["odyssey", 4078, "my name is Noman; this is what my father and mother and my friends have always called me."],
+      ["odyssey", 4116, "Noman is killing me by fraud; no man is killing me by force."],
+      ["ulysses", 30235, "Assumed by any or known to none. Everyman or Noman."]
+    ]
+  },
+  {
+    "title": "The smell of yellow",
+    "kind": "Motif",
+    "why": "A poisonous book gives off incense. A room acquires an odor its occupant can describe only by naming a color. Read slowly enough to catch the moment paper starts to act on a body.",
+    "passages": [
+      ["dorian_gray", 4791, "It was a poisonous book. The heavy odour of incense seemed to cling about its pages and to trouble the brain."],
+      ["yellow_wallpaper", 608, "The only thing I can think of that it is like is the COLOR of the paper! A yellow smell."]
+    ]
+  },
+  {
+    "title": "Behind the black veil",
+    "kind": "Allusion",
+    "why": "Radcliffe lets Emily see what’s behind the veil and keeps us in the dark. Austen catches a reader of Udolpho filling the gap with a very particular skeleton.",
+    "basis": "Catherine names Udolpho and tells Isabella how far she’s read.",
+    "passages": [
+      ["mysteries_of_udolpho", 10932, "with a timid hand, lifted the veil; but instantly let it fall—perceiving that what it had concealed was no picture"],
+      ["northanger_abbey", 962, "while I have Udolpho to read, I feel as if nobody could make me miserable. Oh! the dreadful black veil! my dear Isabella, I am sure there must be Laurentina’s skeleton behind it."]
+    ]
+  },
+  {
+    "title": "What a song can hide",
+    "kind": "Motif",
+    "why": "Whitman hears a country in its workers’ voices. Douglass warns against taking singing for happiness. Du Bois puts a bar of the Sorrow Songs before each chapter, asking us to listen before we read.",
+    "passages": [
+      ["leaves_of_grass", 424, "I hear America singing, the varied carols I hear, Those of mechanics, each one singing his as it should be blithe and strong"],
+      ["frederick_douglass", 775, "Slaves sing most when they are most unhappy."],
+      ["souls_of_black_folk", 67, "Before each chapter, as now printed, stands a bar of the Sorrow Songs"]
+    ]
+  },
+  {
+    "title": "An island to scale",
+    "kind": "Echo",
+    "why": "Tom’s pirates take the measure of their new kingdom. Huck gives Jim’s refuge exactly the same dimensions. On a second visit, “about” has shrunk to “only.”",
+    "phrase": "three miles long and a quarter of a mile wide",
+    "passages": [
+      ["tom_sawyer", 3643, "the island was about three miles long and a quarter of a mile wide"],
+      ["huck_finn", 1857, "the island was only three miles long and a quarter of a mile wide."]
+    ]
+  },
+  {
+    "title": "Off the floor",
+    "kind": "Motif",
+    "why": "Gregor discovers he can breathe more freely upside down. A woman finds a route around her room that even a fallen husband can’t block. Try reading each crawl as a small victory.",
+    "passages": [
+      ["metamorphosis", 1006, "He was especially fond of hanging from the ceiling; it was quite different from lying on the floor; he could breathe more freely"],
+      ["yellow_wallpaper", 836, "But he did, and right across my path by the wall, so that I had to creep over him every time!"]
+    ]
+  },
+  {
+    "title": "A breath for Lazarus",
+    "kind": "Allusion",
+    "why": "John binds the risen man in graveclothes before the sentence ends. Sonia stops just after he steps out. In the space of that full stop we get to see the reader trembling.",
+    "phrase": "he that was dead came forth",
+    "basis": "The narrator identifies Sonia’s reading as the eleventh chapter of John.",
+    "passages": [
+      ["bible", 86215, "And he that was dead came forth, bound hand and foot with graveclothes"],
+      ["crime_and_punishment", 13499, "And he that was dead came forth.” (She read loudly, cold and trembling with ecstasy, as though she were seeing it before her eyes.)"]
+    ]
+  },
+  {
+    "title": "Troy on the Isthmus",
+    "kind": "Allusion",
+    "why": "Morgan compares the Red Saint to Helen. By the time he announces that he must take Panama, his friend has worked out which city will play Troy.",
+    "basis": "Morgan names Helen and Coeur de Gris names Troy. The comparison draws on the Trojan story, without specifying an edition.",
+    "passages": [
+      ["iliad", 1131, "he longed to avenge the toil and sorrow that he had suffered for the sake of Helen."],
+      ["cup_of_gold", 3568, "I have no doubt she is as jealously guarded as was Helen. You have heard of the Red Saint, have you not?"],
+      ["cup_of_gold", 3787, "I must take Panama. I must capture the Cup of Gold."],
+      ["cup_of_gold", 3793, "Panama was like to go the way of Troy town."]
+    ]
+  },
+  {
+    "title": "Every bullet has its billet",
+    "kind": "Echo",
+    "why": "Denisov stays mounted under fire because each bullet has an address. Bloom finds the same fatal precision in a ball rolling toward a girl.",
+    "phrase": "every bullet has its billet",
+    "passages": [
+      ["war_and_peace", 7550, "every bullet has its billet"],
+      ["ulysses", 17819, "But the ball rolled down to her as if it understood. Every bullet has its billet."]
+    ]
+  },
+  {
+    "title": "The last word is yes",
+    "kind": "Motif",
+    "why": "Darcy says a single word can silence him. Molly has already dismissed one man in terms Elizabeth Bennet would recognize. Count how many times she says yes when she remembers another proposal.",
+    "passages": [
+      ["pride_and_prejudice", 12067, "My affections and wishes are unchanged, but one word from you will silence me on this subject for ever."],
+      ["ulysses", 31860, "I wouldnt marry him not if he was the last man in the world"],
+      ["ulysses", 32326, "his heart was going like mad and yes I said yes I will Yes."]
+    ]
+  },
+  {
+    "title": "Two hot baths",
+    "kind": "Echo",
+    "why": "Watch the flame play around the belly of each tripod. The water boils for a guest who’s about to go home and for Patroclus, who never will.",
+    "phrase": "belly of the tripod",
+    "passages": [
+      ["odyssey", 3626, "the water became hot as the flame played about the belly of the tripod."],
+      ["iliad", 10766, "the water became hot as the flame played about the belly of the tripod."]
+    ]
+  },
+  {
+    "title": "Room for multitudes",
+    "kind": "Echo",
+    "why": "Whitman answers his own question and gives us a whole philosophy of the self. In Joyce the same lines turn up between a wish for green boots and a flying handkerchief.",
+    "phrase": "Do I contradict myself",
+    "basis": "The question and answer match Whitman almost word for word. The speaker gives no attribution.",
+    "passages": [
+      ["leaves_of_grass", 3095, "Do I contradict myself? Very well then I contradict myself, (I am large, I contain multitudes.)"],
+      ["ulysses", 772, "I want puce gloves and green boots. Contradiction. Do I contradict myself? Very well then, I contradict myself."]
+    ]
+  },
+  {
+    "title": "Tomorrow’s reader",
+    "kind": "Motif",
+    "why": "Cecily writes secrets down so she won’t forget them. Helen writes to find out if she’ll still believe herself tomorrow. A third diarist has to put the page away the instant John appears.",
+    "passages": [
+      ["being_earnest", 1144, "I keep a diary in order to enter the wonderful secrets of my life."],
+      ["tenant_of_wildfell_hall", 6018, "I must have recourse to my diary again; I will commit it to paper to-night, and see what I shall think of it to-morrow."],
+      ["yellow_wallpaper", 132, "There comes John, and I must put this away, -- he hates to have me write a word."]
+    ]
+  },
+  {
+    "title": "Jane chooses her dinner",
+    "kind": "Allusion",
+    "why": "A proverb offers a choice between two meals. Jane reckons up two whole households and decides that, with a friend, she’d take the herbs.",
+    "phrase": "a dinner of herbs",
+    "basis": "Jane credits Solomon and quotes Proverbs 15:17.",
+    "passages": [
+      ["bible", 54495, "Better is a dinner of herbs where love is, than a stalled ox and hatred therewith."],
+      ["jane_eyre", 3317, "Better is a dinner of herbs where love is, than a stalled ox and hatred therewith."]
+    ]
+  },
+  {
+    "title": "Three initials",
+    "kind": "Echo",
+    "why": "Holmes lowers his voice for a name Watson has never heard. Du Bois puts that name in a list of terrors people had to live through after emancipation.",
+    "passages": [
+      ["sherlock_holmes", 4824, "have you never heard of the Ku Klux Klan?"],
+      ["souls_of_black_folk", 241, "The holocaust of war, the terrors of the Ku-Klux Klan, the lies of carpet-baggers"]
+    ]
+  },
+  {
+    "title": "The starling at the gate",
+    "kind": "Motif",
+    "why": "Maria borrows a captive bird’s complaint when a gate bars her way. Rochester offers Jane much the same comparison and she refuses the whole cage, bird and all.",
+    "passages": [
+      ["mansfield_park", 3304, "I cannot get out,’ as the starling said."],
+      ["jane_eyre", 11661, "I am no bird; and no net ensnares me; I am a free human being with an independent will"]
+    ]
+  },
+  {
+    "title": "Call me back",
+    "kind": "Motif",
+    "why": "Heathcliff begs Catherine to haunt him. Jane hears her name three times, then learns much later what it felt like to be the person sending that cry.",
+    "passages": [
+      ["wuthering_heights", 6094, "you said I killed you—haunt me, then!"],
+      ["jane_eyre", 19372, "I saw nothing, but I heard a voice somewhere cry— “Jane! Jane! Jane!”—nothing more."],
+      ["jane_eyre", 20758, "the alpha and omega of my heart’s wishes broke involuntarily from my lips in the words—‘Jane! Jane! Jane!"]
+    ]
+  },
+  {
+    "title": "Arithmetic of the beast",
+    "kind": "Allusion",
+    "why": "Revelation sets a numerical riddle. In Pierre’s circle it becomes a spelling problem. Give each French letter a value and see whose name they can make come out to 666.",
+    "phrase": "the number of the beast",
+    "basis": "Tolstoy gives the book, chapter and verse of Revelation 13:18.",
+    "passages": [
+      ["bible", 98896, "Let him that hath understanding count the number of the beast: for it is the number of a man; and his number is Six hundred threescore and six."],
+      ["war_and_peace", 34179, "Let him that hath understanding count the number of the beast: for it is the number of a man; and his number is Six hundred threescore and six."],
+      ["war_and_peace", 34199, "Napoleon was therefore the beast foretold in the Apocalypse."]
+    ]
+  },
+  {
+    "title": "Paper in the hand",
+    "kind": "Motif",
+    "why": "A stranger reads out a bill of sale that claims a woman and her child. Huck has written a letter that could send Jim back into slavery. Everything turns on what the hand holding the paper does next.",
+    "passages": [
+      ["uncle_toms_cabin", 5887, "making over to you the girl Lucy and her child."],
+      ["huck_finn", 8283, "All right, then, I'll _go_ to hell\" -- and tore it up."]
+    ]
+  },
+  {
+    "title": "The pen changes hands",
+    "kind": "Motif",
+    "why": "Anne Elliot disputes the evidence of books written by men. Jane takes charge of the sentence that closes her courtship. Cecily goes one better and dates her engagement before her fiancé knows about it.",
+    "passages": [
+      ["persuasion", 7708, "the pen has been in their hands. I will not allow books to prove anything."],
+      ["jane_eyre", 20827, "Reader, I married him."],
+      ["being_earnest", 1763, "we have been engaged for the last three months."]
+    ]
+  },
+  {
+    "title": "A hot punch for the dead",
+    "kind": "Echo",
+    "why": "Mr Browne offers a drink and serves lemonade instead. In the cemetery Bloom imagines what might cheer the dead. Dublin seems to have just one recipe.",
+    "phrase": "hot, strong and sweet",
+    "passages": [
+      ["dubliners", 6272, "some ladies' punch, hot, strong and sweet."],
+      ["ulysses", 5045, "A juicy pear or ladies' punch, hot, strong and sweet. Keep out the damp."]
+    ]
+  },
+  {
+    "title": "A dance in metal",
+    "kind": "Echo",
+    "why": "A pair of tumblers perform to the same accompaniment twice in Butler’s Homer. Once they’re at a wedding feast. Once the whole performance fits on Achilles’ shield.",
+    "phrase": "two tumblers",
+    "passages": [
+      ["odyssey", 1532, "There was a bard also to sing to them and play his lyre, while two tumblers went about performing in the midst of them when the man struck up with his tune."],
+      ["iliad", 11001, "There was a bard also to sing to them and play his lyre, while two tumblers went about performing in the midst of them when the man struck up with his tune."]
+    ]
+  },
+  {
+    "title": "The wrong creation story",
+    "kind": "Allusion",
+    "why": "Genesis gives the maker the active verbs. Frankenstein’s creature claims a speaking part and tells his maker which character he ought to have been.",
+    "basis": "The creature names Adam. He also reads Paradise Lost, another route to the story.",
+    "passages": [
+      ["bible", 123, "the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul."],
+      ["frankenstein", 2893, "I ought to be thy Adam, but I am rather the fallen angel, whom thou drivest from joy for no misdeed."]
+    ]
+  },
+  {
+    "title": "Kiss the book",
+    "kind": "Echo",
+    "why": "A lawyer catches Wopsle trying a case in a pub. In Joyce the same oath swells into mock ceremony. Even the pronouns change as one imaginary juror becomes twelve.",
+    "passages": [
+      ["great_expectations", 5467, "a true verdict give according to the evidence, so help him God!"],
+      ["ulysses", 15676, "true verdict give according to the evidence so help them God and kiss the book."]
+    ]
+  },
+  {
+    "title": "The flower nobody sees",
+    "kind": "Echo",
+    "why": "Catherine learns Gray by heart. Mrs Elton puts his flower to work promoting Jane Fairfax. In a Dublin pub the flower barely gets a line before Lenehan breaks in with French.",
+    "phrase": "a flower is born to blush unseen",
+    "passages": [
+      ["northanger_abbey", 109, "From Gray, that “Many a flower is born to blush unseen, “And waste its fragrance on the desert air."],
+      ["emma", 9499, "Full many a flower is born to blush unseen, ‘And waste its fragrance on the desert air.’ We must not allow them to be verified in sweet Jane Fairfax."],
+      ["ulysses", 15778, "Full many a flower is born to blush unseen."]
+    ]
+  },
+  {
+    "title": "Three tricks of glass",
+    "kind": "Motif",
+    "why": "Anne invents a friend in her reflection. Frankenstein’s creature refuses to recognize his. Jonathan is shaving when he discovers that the one man missing from the glass is standing right behind him.",
+    "passages": [
+      ["anne_of_green_gables", 2117, "my reflection in it was another little girl who lived in it."],
+      ["frankenstein", 3363, "it was indeed I who was reflected in the mirror"],
+      ["dracula", 1048, "But there was no reflection of him in the mirror!"]
+    ]
+  },
+  {
+    "title": "The missing brothers",
+    "kind": "Echo",
+    "why": "Helen scans the ranks for a horseman and a boxer. In the underworld Ulysses gives us the same two occupations and an extraordinary answer to the question of where the brothers are.",
+    "phrase": "Pollux the mighty boxer",
+    "passages": [
+      ["iliad", 1632, "Castor, breaker of horses, and Pollux the mighty boxer"],
+      ["odyssey", 5002, "Castor breaker of horses, and Pollux the mighty boxer."]
+    ]
+  },
+  {
+    "title": "Caesar in the classroom",
+    "kind": "Echo",
+    "why": "Mr Wopsle gets out of examining his pupils by performing. Mr Phillips gets to look at Prissy Andrews after every sentence. Both teachers owe Antony a debt.",
+    "phrase": "Mark Antony",
+    "passages": [
+      ["great_expectations", 1645, "turn up his cuffs, stick up his hair, and give us Mark Antony's oration over the body of Caesar."],
+      ["anne_of_green_gables", 5496, "Mr. Phillips gave Mark Antony’s oration over the dead body of Cæsar in the most heart-stirring tones--looking at Prissy Andrews at the end of every sentence"]
+    ]
+  },
+  {
+    "title": "Juliet for hire",
+    "kind": "Echo",
+    "why": "The duke can sell the balcony scene as half a double bill on the river. In Dublin it’s already framed over the piano, next to two murdered princes.",
+    "phrase": "the balcony scene in Romeo and Juliet",
+    "passages": [
+      ["huck_finn", 4996, "the sword fight in Richard III. and the balcony scene in Romeo and Juliet."],
+      ["dubliners", 6406, "A picture of the balcony scene in Romeo and Juliet hung there"]
+    ]
+  },
+  {
+    "title": "The trouble with treasure",
+    "kind": "Motif",
+    "why": "Morgan promises more gold than a man could count. Jim finds out how much work it takes to pack a fortune. In Buck’s valley the sacks are rotting and the grass is quietly taking possession.",
+    "passages": [
+      ["cup_of_gold", 4939, "Gold and jewels past hope of counting are in the city."],
+      ["treasure_island", 7314, "I was kept busy all day in the cave packing the minted money into bread-bags."],
+      ["call_of_the_wild", 3057, "Here a yellow stream flows from rotted moose-hide sacks and sinks into the ground"]
+    ]
+  },
+  {
+    "title": "In default of sons",
+    "kind": "Echo",
+    "why": "Four dry words explain the Bennet sisters’ predicament. Put the same clause in Edgar Linton’s head and you can hear him imagining Heathcliff in possession.",
+    "phrase": "in default of heirs male",
+    "passages": [
+      ["pride_and_prejudice", 878, "was entailed, in default of heirs male, on a distant relation"],
+      ["wuthering_heights", 3643, "his property, in default of heirs male, might pass into such a one’s power"]
+    ]
+  },
+  {
+    "title": "A name on loan",
+    "kind": "Motif",
+    "why": "Ishmael asks us to do the naming. Pip says he did it himself. Watson introduces the one woman whose name Holmes almost never uses. Three opening moves, three ways of getting close to a stranger.",
+    "passages": [
+      ["moby_dick", 490, "Call me Ishmael."],
+      ["great_expectations", 5, "So, I called myself Pip, and came to be called Pip."],
+      ["sherlock_holmes", 3, "To Sherlock Holmes she is always THE woman. I have seldom heard him mention her under any other name."]
+    ]
+  },
+  {
+    "title": "A dangerous bookshelf",
+    "kind": "Echo",
+    "why": "Stowe places Milton behind glass in a respectable bookcase. Imagine opening the doors to a reader like Frankenstein’s creature, who takes Paradise Lost for a history of the world.",
+    "phrase": "Paradise Lost",
+    "passages": [
+      ["uncle_toms_cabin", 7284, "Milton’s Paradise Lost, Bunyan’s Pilgrim’s Progress, and Scott’s Family Bible,[2] stand side by side in decorous order"],
+      ["frankenstein", 3881, "But Paradise Lost excited different and far deeper emotions. I read it, as I had read the other volumes which had fallen into my hands, as a true history."]
+    ]
+  },
+  {
+    "title": "Always out in front",
+    "kind": "Echo",
+    "why": "What Andromache fears most about Hector is exactly what Ulysses thinks a dead father will want to hear about his son Neoptolemus.",
+    "phrase": "foremost of them all in valour",
+    "passages": [
+      ["iliad", 12894, "would never remain with the body of his men, but would dash on far in front, foremost of them all in valour."],
+      ["odyssey", 5174, "would never remain with the body of his men, but would dash on far in front, foremost of them all in valour."]
+    ]
+  },
+  {
+    "title": "What the body keeps",
+    "kind": "Motif",
+    "why": "An apple stays lodged in Gregor after his father’s attack. Hester stands with a letter still burning on her breast. See how long a single act of punishment can be made to last.",
+    "passages": [
+      ["metamorphosis", 1285, "No-one dared to remove the apple lodged in Gregor's flesh, so it remained there as a visible reminder of his injury."],
+      ["scarlet_letter", 8219, "Hester Prynne was standing beside the scaffold of the pillory, with the scarlet letter still burning on her breast!"]
+    ]
+  },
+  {
+    "title": "The dog who came back",
+    "kind": "Motif",
+    "why": "An old dog greets the master who has finally come home. Buck comes back each summer to the place where his master died. One wags his tail. The other gives a single howl.",
+    "passages": [
+      ["odyssey", 7670, "As soon as he saw Ulysses standing there, he dropped his ears and wagged his tail, but he could not get close up to his master."],
+      ["call_of_the_wild", 3061, "howling once, long and mournfully, ere he departs."]
+    ]
+  },
+  {
+    "title": "Swallowing the camel",
+    "kind": "Allusion",
+    "why": "Douglass quotes Matthew at length and then changes “ye” to “they.” Follow the pronoun as an accusation against the Pharisees lands on American churches.",
+    "phrase": "swallow a camel",
+    "basis": "The appendix quotes Matthew 23:24 before Douglass applies it to his own time.",
+    "passages": [
+      ["bible", 78711, "Ye blind guides, which strain at a gnat, and swallow a camel."],
+      ["frederick_douglass", 3439, "They strain at a gnat, and swallow a camel."]
+    ]
+  },
+  {
+    "title": "Twelve of everything",
+    "kind": "Echo",
+    "why": "Priam opens his chests to ransom Hector’s body. Ulysses, spinning a story for his father, can furnish an imaginary guest with precisely the same inventory.",
+    "phrase": "twelve cloaks of single fold",
+    "passages": [
+      ["iliad", 14020, "twelve cloaks of single fold, twelve rugs, twelve fair mantles, and an equal number of shirts."],
+      ["odyssey", 10564, "twelve cloaks of single fold, twelve rugs, twelve fair mantles, and an equal number of shirts."]
+    ]
+  },
+  {
+    "title": "Heedless in the dust",
+    "kind": "Echo",
+    "why": "A dead charioteer no longer cares about driving. When Agamemnon remembers Achilles’ corpse the same extravagant adverb survives. Compare the two skills that death has made useless.",
+    "phrase": "huge and hugely",
+    "passages": [
+      ["iliad", 9667, "in the whirling clouds of dust, all huge and hugely, heedless of his driving now."],
+      ["odyssey", 10381, "in the whirling clouds of dust, all huge and hugely, heedless now of your chivalry."]
+    ]
+  },
+  {
+    "title": "Three crosses and a light",
+    "kind": "Motif",
+    "why": "Jim’s chart is helpfully annotated in red ink. Nick has to guess what the green point means. Try plotting a course to treasure on the strength of a color.",
+    "passages": [
+      ["treasure_island", 1373, "three crosses of red ink--two on the north part of the island, one in the southwest"],
+      ["great_gatsby", 709, "a single green light, minute and far away, that might have been the end of a dock."]
+    ]
+  },
+  {
+    "title": "The ghost’s office hours",
+    "kind": "Echo",
+    "why": "Dickens needs Hamlet’s father dead before he can begin his own ghost story. Jonathan Harker needs the same ghost to explain why he can never finish a diary entry.",
+    "phrase": "Hamlet",
+    "passages": [
+      ["christmas_carol", 71, "Hamlet's Father died before the play began"],
+      ["dracula", 1210, "everything has to break off at cockcrow--or like the ghost of Hamlet’s father.)"]
+    ]
+  },
+  {
+    "title": "Mercury gets dressed",
+    "kind": "Echo",
+    "why": "A father needs safe passage to his son’s killer. A stranded sailor needs a way home. Both missions begin with the messenger putting on exactly the same shoes.",
+    "phrase": "glittering golden sandals",
+    "passages": [
+      ["iliad", 14128, "Forthwith he bound on his glittering golden sandals with which he could fly like the wind over land and sea"],
+      ["odyssey", 2284, "Forthwith he bound on his glittering golden sandals with which he could fly like the wind over land and sea."]
+    ]
+  },
+  {
+    "title": "Whips and scorns",
+    "kind": "Echo",
+    "why": "A scrambled stage speech in Huck gives way to a question of sacrifice in Du Bois. Sinclair’s speaker picks up the next grievance and makes it part of a labor speech.",
+    "phrase": "the whips and scorns of time",
+    "passages": [
+      ["huck_finn", 5269, "Wake Duncan with thy knocking! I would thou couldst; For who would bear the whips and scorns of time,"],
+      ["souls_of_black_folk", 5657, "bear the whips and scorns of time, The oppressor’s wrong, the proud man’s contumely, The pangs of despised love, the law’s delay, The insolence of office, and the spurns"],
+      ["the_jungle", 12326, "the raging lash of poverty, the sting of contempt and mastership, ‘the insolence of office and the spurns."]
+    ]
+  },
+  {
+    "title": "Wild oats on credit",
+    "kind": "Echo",
+    "why": "Mr Doran looks back on a youthful allowance he thinks he’s used up. In Helen’s diary a would-be suitor counts on taking the whole allowance before marrying her.",
+    "phrase": "sown his wild oats",
+    "passages": [
+      ["dubliners", 1883, "As a young man he had sown his wild oats, of course"],
+      ["tenant_of_wildfell_hall", 6743, "meant to have married you himself, as soon as he had sown his wild oats."]
+    ]
+  },
+  {
+    "title": "Only three at once",
+    "kind": "Motif",
+    "why": "Darcy thinks he can assess Elizabeth within earshot. Emma thinks she can ration Miss Bates’s dull remarks. Watch how each joke depends on underestimating its listener.",
+    "passages": [
+      ["pride_and_prejudice", 326, "She is tolerable, but not handsome enough to tempt me"],
+      ["emma", 12537, "Pardon me—but you will be limited as to number—only three at once."]
+    ]
+  },
+  {
+    "title": "What use is a book?",
+    "kind": "Motif",
+    "why": "Alice wants pictures and conversation. Austen’s young lady apologizes for reading a novel at all. Wilde’s preface sweeps the examiners aside and proposes a test of its own.",
+    "passages": [
+      ["alice", 6, "what is the use of a book,' thought Alice 'without pictures or conversations?"],
+      ["northanger_abbey", 843, "Oh! it is only a novel!"],
+      ["dorian_gray", 50, "There is no such thing as a moral or an immoral book. Books are well written, or badly written. That is all."]
+    ]
+  },
+  {
+    "title": "A sound that won’t stop",
+    "kind": "Motif",
+    "why": "Two notes carry down the empty streets of London. A parrot’s demand for money follows Jim into his dreams. Read the repetitions aloud to hear when a noise becomes a haunting.",
+    "passages": [
+      ["war_of_the_worlds", 5815, "It was a sobbing alternation of two notes, “Ulla, ulla, ulla, ulla,” keeping on perpetually."],
+      ["treasure_island", 7480, "the sharp voice of Captain Flint still ringing in my ears: “Pieces of eight! Pieces of eight!"]
+    ]
+  },
+  {
+    "title": "The sow takes the stage",
+    "kind": "Echo",
+    "why": "Stephen gives Davin a vicious definition of Ireland. When Old Gummy Granny materializes in Ulysses, the metaphor has acquired a body and Stephen recognizes her.",
+    "phrase": "the old sow that eats her farrow",
+    "passages": [
+      ["portrait", 7669, "Ireland is the old sow that eats her farrow."],
+      ["ulysses", 24939, "Aha! I know you, gammer! Hamlet, revenge! The old sow that eats her farrow!"]
+    ]
+  },
+  {
+    "title": "The watcher overhead",
+    "kind": "Motif",
+    "why": "A minister sees his guilt written in the sky. Wilson sees an all-seeing God over the ash heaps. Each scene supplies a second voice willing to question the evidence.",
+    "passages": [
+      ["scarlet_letter", 5103, "the appearance of an immense letter,—the letter A,—marked out in lines of dull red light."],
+      ["great_gatsby", 5561, "God sees everything,\" repeated Wilson. \"That's an advertisement,\" Michaelis assured him."]
+    ]
+  },
+  {
+    "title": "Two schools of criticism",
+    "kind": "Echo",
+    "why": "A dresser diagnoses a flaw in Wopsle’s Hamlet by looking at his legs. Buck Mulligan’s account of Stephen’s theory requires algebra. Which critic would you rather sit beside?",
+    "phrase": "Hamlet",
+    "passages": [
+      ["great_expectations", 10454, "You're out in your reading of Hamlet when you get your legs in profile."],
+      ["ulysses", 836, "He proves by algebra that Hamlet's grandson is Shakespeare's grandfather and that he himself is the ghost of his own father."]
+    ]
+  },
+  {
+    "title": "A bee goes missing",
+    "kind": "Echo",
+    "why": "Gilbert recalls having to recite a hymn for the vicar. Alice can still name the bee she was meant to recite about. Go back to hear the animal that actually came out.",
+    "passages": [
+      ["tenant_of_wildfell_hall", 432, "say our catechism, or repeat, “How doth the little busy bee,"],
+      ["alice", 976, "I've tried to say \"HOW DOTH THE LITTLE BUSY BEE,\" but it all came different!"],
+      ["alice", 283, "How doth the little crocodile Improve his shining tail,"]
+    ]
+  },
+  {
+    "title": "Who makes the law?",
+    "kind": "Motif",
+    "why": "Buck sees the law in the hand holding a club. The wolf cub finds it in the food chain. Notice how London gives each animal a political education before he gives it a vocabulary.",
+    "passages": [
+      ["call_of_the_wild", 320, "a man with a club was a lawgiver, a master to be obeyed, though not necessarily conciliated."],
+      ["white_fang", 2528, "Life lived on life. There were the eaters and the eaten. The law was: EAT OR BE EATEN."]
+    ]
+  },
+  {
+    "title": "Love in the service lists",
+    "kind": "Motif",
+    "why": "Anne quietly reconstructs a former lover’s fortune from naval records. Jack raids the army lists for his own name. Who knew a military directory could settle so much private business?",
+    "passages": [
+      ["persuasion", 872, "She had only navy lists and newspapers for her authority, but she could not doubt his being rich"],
+      ["being_earnest", 3017, "The Army Lists of the last forty years are here."]
+    ]
+  },
+  {
+    "title": "Whose vineyard?",
+    "kind": "Allusion",
+    "why": "The singer has been made to tend other people’s vines at the expense of her own. Du Bois puts her complaint just before the train windows open on the red soil of Georgia.",
+    "phrase": "mine own vineyard",
+    "basis": "Du Bois signs the epigraph to “Of the Black Belt” with the title The Song of Solomon.",
+    "passages": [
+      ["bible", 56589, "they made me the keeper of the vineyards; but mine own vineyard have I not kept."],
+      ["souls_of_black_folk", 2810, "They made me the keeper of the vineyards; But mine own vineyard have I not kept."]
+    ]
+  },
+  {
+    "title": "White things watching",
+    "kind": "Motif",
+    "why": "Ishmael can barely explain his terror of the whale’s color. A traveller in the future walks past a white stone smile. In both scenes the observer seems to be under observation.",
+    "passages": [
+      ["moby_dick", 7171, "It was the whiteness of the whale that above all things appalled me."],
+      ["time_machine", 871, "the sphinx of white marble, which had seemed to watch me all the while with a smile at my astonishment"]
+    ]
+  },
+  {
+    "title": "First lesson in fire",
+    "kind": "Motif",
+    "why": "The creature reaches into the embers out of sheer pleasure. White Fang tries with his nose and tongue. The second experiment has an audience, and laughter hurts in a way fire can’t.",
+    "passages": [
+      ["frankenstein", 3032, "In my joy I thrust my hand into the live embers, but quickly drew it out again with a cry of pain."],
+      ["white_fang", 2905, "Both nose and tongue had been scorched by the live thing, sun-coloured, that had grown up under Grey Beaver’s hands."]
+    ]
+  },
+  {
+    "title": "How a portrait disappears",
+    "kind": "Motif",
+    "why": "Gregor uses his own body to keep a magazine picture on the wall. Dorian brings out a cloth fit for a funeral. Both save a picture by making it impossible to see.",
+    "passages": [
+      ["metamorphosis", 1140, "This picture at least, now totally covered by Gregor, would certainly be taken away by no-one."],
+      ["dorian_gray", 4545, "It had perhaps served often as a pall for the dead. Now it was to hide something that had a corruption of its own"]
+    ]
+  },
+  {
+    "title": "A cracked lullaby",
+    "kind": "Echo",
+    "why": "An old prince breaks into song to interrupt a military briefing. Katerina wants the children to sing the same French song to prove their good breeding in the street.",
+    "passages": [
+      ["war_and_peace", 4962, "Malbrook s'en va-t-en guerre. Dieu sait quand reviendra."],
+      ["crime_and_punishment", 17464, "You might sing ‘Marlborough s’en va-t-en guerre,’ for that’s quite a child’s song and is sung as a lullaby in all the aristocratic houses."]
+    ]
+  },
+  {
+    "title": "The clock almost falls",
+    "kind": "Motif",
+    "why": "Two clocks at Satis House agree that time has stopped. Gatsby’s reunion with Daisy nearly sends a third dead clock to the floor. Watch how carefully he sets it back.",
+    "passages": [
+      ["great_expectations", 2252, "her watch had stopped at twenty minutes to nine, and that a clock in the room had stopped at twenty minutes to nine."],
+      ["great_gatsby", 2885, "the face of a defunct mantelpiece clock"],
+      ["great_gatsby", 2893, "he turned and caught it with trembling fingers and set it back in place."]
+    ]
+  },
+  {
+    "title": "Proof in a pocket",
+    "kind": "Motif",
+    "why": "Mary recovers a piece of the past from the earth. The traveller brings a piece of the future out of his jacket. Neither can say with certainty what the object proves.",
+    "passages": [
+      ["secret_garden", 2057, "an old key which looked as if it had been buried a long time."],
+      ["time_machine", 2054, "silently placed two withered flowers, not unlike very large white mallows, upon the little table."]
+    ]
+  },
+  {
+    "title": "The stare without a face",
+    "kind": "Motif",
+    "why": "A wallpaper pattern looks back with its eyes upside down. An oculist’s sign has retinas a yard high. What happens when a decoration becomes the most alert presence in the room?",
+    "passages": [
+      ["yellow_wallpaper", 221, "the pattern lolls like a broken neck and two bulbous eyes stare at you upside down."],
+      ["great_gatsby", 730, "The eyes of Doctor T. J. Eckleburg are blue and gigantic -- their retinas are one yard high."]
+    ]
+  },
+  {
+    "title": "Who gets a birthday?",
+    "kind": "Motif",
+    "why": "Sir Walter can always turn to the exact date of his birth in print. Douglass begins with the record denied him and the agricultural seasons that have to stand in for a calendar.",
+    "passages": [
+      ["persuasion", 18, "Walter Elliot, born March 1, 1760"],
+      ["frederick_douglass", 432, "I have no accurate knowledge of my age, never having seen any authentic record containing it."],
+      ["frederick_douglass", 437, "They seldom come nearer to it than planting-time, harvest-time, cherry-time, spring-time, or fall-time."]
+    ]
+  },
+  {
+    "title": "Bread for the hungry",
+    "kind": "Allusion",
+    "why": "Jesus refuses to turn stones to bread for himself. Brocklehurst borrows that refusal to explain why the hungry girls at Lowood should go without a replacement meal.",
+    "phrase": "live by bread alone",
+    "basis": "Brocklehurst presents the words of Matthew 4:4 as a warning from Jesus.",
+    "passages": [
+      ["bible", 76610, "Man shall not live by bread alone, but by every word that proceedeth out of the mouth of God."],
+      ["jane_eyre", 2782, "man shall not live by bread alone, but by every word that proceedeth out of the mouth of God"]
+    ]
+  },
+  {
+    "title": "Eighteen years underground",
+    "kind": "Motif",
+    "why": "Dickens insists Marley is dead before letting him walk. In the Dover coach a passenger imagines interviewing a man who has spent eighteen years buried alive. Which return is harder to believe?",
+    "passages": [
+      ["christmas_carol", 43, "Old Marley was as dead as a door-nail."],
+      ["tale_of_two_cities", 499, "Buried how long?\" \"Almost eighteen years.\" \"I hope you care to live?\" \"I can't say."]
+    ]
+  },
+  {
+    "title": "A fire already lit",
+    "kind": "Echo",
+    "why": "A cottage window brings Emily relief. The very same fire greets Catherine at the abbey, where the heroine’s first thought is how convenient it is to have the room heated.",
+    "phrase": "the cheerful blaze of a wood fire",
+    "passages": [
+      ["mysteries_of_udolpho", 27478, "Through the casement appeared the cheerful blaze of a wood fire,"],
+      ["northanger_abbey", 5201, "her spirits were immediately assisted by the cheerful blaze of a wood fire."]
+    ]
+  },
+  {
+    "title": "Lessons in the shipyard",
+    "kind": "Motif",
+    "why": "A carpenter measures a plank in Whitman’s chorus. Watch the marks left on another piece of timber become a clandestine writing lesson for Douglass.",
+    "passages": [
+      ["leaves_of_grass", 427, "The carpenter singing his as he measures his plank or beam"],
+      ["frederick_douglass", 1467, "write on the timber the name of that part of the ship for which it was intended."],
+      ["frederick_douglass", 1475, "I immediately commenced copying them, and in a short time was able to make the four letters named."]
+    ]
+  },
+  {
+    "title": "Vipers on the factory floor",
+    "kind": "Allusion",
+    "why": "Matthew’s question sounds almost unanswerable. A speaker in Sinclair piles it beside other questions to make the case that Jesus would have taken sides against the bosses.",
+    "phrase": "generation of vipers",
+    "basis": "Lucas quotes Matthew 23:33 in a series of sayings he attributes to Jesus.",
+    "passages": [
+      ["bible", 78738, "Ye serpents, ye generation of vipers, how can ye escape the damnation of hell?"],
+      ["the_jungle", 13541, "Ye serpents, ye generation of vipers, how can ye escape the damnation of hell?"]
+    ]
+  },
+  {
+    "title": "Blood kin",
+    "kind": "Echo",
+    "why": "Adam recognizes another body as his kin. Dracula starts with Adam’s flesh and substitutes blood for bone. By the end of the list Mina has become a winepress.",
+    "phrase": "flesh of my flesh",
+    "passages": [
+      ["bible", 172, "bone of my bones, and flesh of my flesh"],
+      ["dracula", 11726, "flesh of my flesh; blood of my blood; kin of my kin; my bountiful wine-press for a while"]
+    ]
+  },
+  {
+    "title": "A welcome at the threshold",
+    "kind": "Motif",
+    "why": "The voice outside Lockwood’s window begs for entry. At the castle door Dracula is the one doing the welcoming. Listen to how much both encounters depend on a word of permission.",
+    "passages": [
+      ["wuthering_heights", 858, "a most melancholy voice sobbed, “Let me in—let me in!"],
+      ["dracula", 648, "Welcome to my house! Enter freely and of your own will!"]
+    ]
+  },
+  {
+    "title": "Glorious resurrection",
+    "kind": "Echo",
+    "why": "Aunt Sally’s account of a gruesome death suddenly sounds engraved in stone. Lucy, leaning over a grave at Whitby, reads the same assurance on a tombstone.",
+    "phrase": "in the hope of a glorious resurrection",
+    "passages": [
+      ["huck_finn", 8554, "He turned blue all over, and died in the hope of a glorious resurrection."],
+      ["dracula", 2690, "Sacred to the memory of George Canon, who died, in the hope of a glorious resurrection,"]
+    ]
+  },
+  {
+    "title": "A burial at sea",
+    "kind": "Motif",
+    "why": "Dantès smuggles himself out of prison as a corpse and gets an iron weight for his trouble. A coffin built for somebody else rises out of the water to save Ishmael.",
+    "passages": [
+      ["count_of_monte_cristo", 9456, "was dragged into its depths by a thirty-six-pound shot tied to his feet."],
+      ["moby_dick", 21299, "the coffin life-buoy shot lengthwise from the sea, fell over, and floated by my side."]
+    ]
+  },
+  {
+    "title": "The line that walks",
+    "kind": "Allusion",
+    "why": "In John the promise is spoken to Martha. Carton remembers it from a burial. Follow him through the streets and hear how a sentence becomes a walking rhythm.",
+    "phrase": "yet shall he live",
+    "basis": "The words of John 11:25 reach Carton through his father’s burial service.",
+    "passages": [
+      ["bible", 86162, "I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live"],
+      ["tale_of_two_cities", 12890, "I am the resurrection and the life, saith the Lord: he that believeth in me, though he were dead, yet shall he live"]
+    ]
+  },
+  {
+    "title": "What silence costs",
+    "kind": "Motif",
+    "why": "Fanny wishes someone had followed up her question about the slave trade. Douglass tells of a man sold for answering his enslaver’s questions honestly. Who in each scene can afford to speak?",
+    "passages": [
+      ["mansfield_park", 6518, "Did not you hear me ask him about the slave-trade last night?"],
+      ["mansfield_park", 6524, "I longed to do it—but there was such a dead silence!"],
+      ["frederick_douglass", 871, "This is the penalty of telling the truth, of telling the simple truth, in answer to a series of plain questions."]
+    ]
+  },
+  {
+    "title": "A place at the wedding",
+    "kind": "Allusion",
+    "why": "At Cana the steward wonders why the best wine came last. Stay with Alyosha after the same line. The room stretches until he can see the wedding guests.",
+    "phrase": "the good wine until now",
+    "basis": "Father Païssy reads the wedding at Cana from John 2 as Alyosha dozes.",
+    "passages": [
+      ["bible", 84942, "but thou hast kept the good wine until now."],
+      ["brothers_karamazov", 16817, "but thou hast kept the good wine until now."]
+    ]
+  },
+  {
+    "title": "The needle and the law",
+    "kind": "Motif",
+    "why": "Hester dresses a punishment in gold thread. Dorian finds gold embroidery to cover his secret. The same luxury makes one offense public and the other private.",
+    "passages": [
+      ["scarlet_letter", 1778, "in fine red cloth, surrounded with an elaborate embroidery and fantastic flourishes of gold-thread, appeared the letter A."],
+      ["dorian_gray", 4542, "a large, purple satin coverlet heavily embroidered with gold"]
+    ]
+  },
+  {
+    "title": "Where to put eight days",
+    "kind": "Motif",
+    "why": "Scrooge is delighted the spirits have fitted everything into a single night. The exhausted traveller has the opposite accounting problem when he comes home to dinner.",
+    "passages": [
+      ["christmas_carol", 3602, "The Spirits have done it all in one night."],
+      ["time_machine", 584, "I’ve lived eight days … such days as no human being ever lived before!"]
+    ]
+  },
+  {
+    "title": "A very short step",
+    "kind": "Echo",
+    "why": "Tolstoy pauses over a French aphorism to puncture the cult of Napoleon. In Joyce the distance from sublimity to ridicule can be measured in nightwear.",
+    "phrase": "from the sublime to the ridiculous is but a step",
+    "passages": [
+      ["war_and_peace", 54979, "From the sublime to the ridiculous is but a step."],
+      ["ulysses", 22524, "From the sublime to the ridiculous is but a step. Pyjamas, let us say?"]
+    ]
+  },
+  {
+    "title": "Danger in miniature",
+    "kind": "Motif",
+    "why": "Five seeds patter onto a plate. A scrap of paper lies on the floor. Each object looks harmless until you see what happens to the man who knows how to read it.",
+    "passages": [
+      ["sherlock_holmes", 4359, "out there jumped five little dried orange pips, which pattered down upon his plate."],
+      ["treasure_island", 868, "a little round of paper, blackened on the one side."]
+    ]
+  },
+  {
+    "title": "Sing it from the chair",
+    "kind": "Echo",
+    "why": "Douglass opens a parody by inviting saints and sinners to hear what priests do. In Stowe the same invitation is a child’s cue for an impression of a singer falling off a chair.",
+    "passages": [
+      ["frederick_douglass", 3477, "Come, saints and sinners, hear me tell How pious priests whip Jack and Nell,"],
+      ["uncle_toms_cabin", 1270, "Come saints and sinners, hear me tell,’ and den down he’d go"]
+    ]
+  },
+  {
+    "title": "A library by the yard",
+    "kind": "Motif",
+    "why": "Darcy thinks keeping up a family library is a duty. Gatsby’s guest inspects the books to see if they’re made of cardboard. The punch line is in the edges of the pages.",
+    "passages": [
+      ["pride_and_prejudice", 1237, "I cannot comprehend the neglect of a family library in such days as these."],
+      ["great_gatsby", 1489, "Absolutely real -- have pages and everything."],
+      ["great_gatsby", 1498, "Knew when to stop too -- didn't cut the pages."]
+    ]
+  },
+  {
+    "title": "The helmet test",
+    "kind": "Echo",
+    "why": "Eliot hands us Sancho’s evidence first and Don Quixote’s extravagant interpretation second. Tom Sawyer has a trickier defense of the book. It explains why Huck can’t see anything at all.",
+    "phrase": "Don Quixote",
+    "passages": [
+      ["middlemarch", 558, "Just so,’ answered Don Quixote: ‘and that resplendent object is the helmet of Mambrino."],
+      ["huck_finn", 575, "had read a book called Don Quixote, I would know without asking. He said it was all done by enchantment."]
+    ]
+  },
+  {
+    "title": "Hamlet on hold",
+    "kind": "Echo",
+    "why": "One Austen family can’t finish Hamlet because the man they’re waiting for has gone away. Another can’t even start because everybody wants a good part.",
+    "phrase": "Hamlet",
+    "passages": [
+      ["sense_and_sensibility", 2771, "We have never finished Hamlet, Marianne; our dear Willoughby went away before we could get through it."],
+      ["mansfield_park", 4393, "Neither Hamlet, nor Macbeth, nor Othello, nor Douglas, nor The Gamester, presented anything that could satisfy even the tragedians"]
+    ]
+  },
+  {
+    "title": "Do you read Scott?",
+    "kind": "Echo",
+    "why": "For Gilbert the answer suggests a present for Helen. For a stranger in Dublin it’s a way to draw a boy into conversation. Lydgate spots a social test and declines to take it.",
+    "phrase": "Sir Walter Scott",
+    "passages": [
+      ["tenant_of_wildfell_hall", 2454, "in casually discussing the poetry of Sir Walter Scott, she had expressed a wish to see “Marmion,"],
+      ["dubliners", 553, "He said he had all Sir Walter Scott's works and all Lord Lytton's works at home and never tired of reading them."],
+      ["middlemarch", 10864, "But Sir Walter Scott—I suppose Mr. Lydgate knows him,” said young Plymdale, a little cheered by this advantage. “Oh, I read no literature now,"]
+    ]
+  },
+  {
+    "title": "The respectable condemned",
+    "kind": "Allusion",
+    "why": "Listen to what the condemned failed to do. St. Clare reads the passage twice and recognizes the danger in the perfectly respectable life he’s been leading.",
+    "phrase": "I was a stranger",
+    "basis": "St. Clare reads aloud from Matthew 25 in a passage Tom has marked.",
+    "passages": [
+      ["bible", 79015, "I was a stranger, and ye took me not in"],
+      ["uncle_toms_cabin", 14789, "I was a stranger, and ye took me not in"],
+      ["uncle_toms_cabin", 14802, "living good, easy, respectable lives"]
+    ]
+  },
+  {
+    "title": "Under your boots",
+    "kind": "Motif",
+    "why": "Eliot ends a long history by crediting the people history overlooks. Whitman gives directions for finding a lost poet. Both ask us to pay attention to unmarked ground.",
+    "passages": [
+      ["middlemarch", 33287, "the number who lived faithfully a hidden life, and rest in unvisited tombs."],
+      ["leaves_of_grass", 3122, "I bequeath myself to the dirt to grow from the grass I love, If you want me again look for me under your boot-soles."]
+    ]
+  },
+  {
+    "title": "What to call a child",
+    "kind": "Motif",
+    "why": "The spirit names two children for the social conditions that made them. Sinclair gives a boy a name and shows how little of his future is left once he learns where to set a can.",
+    "passages": [
+      ["christmas_carol", 2761, "This boy is Ignorance. This girl is Want."],
+      ["the_jungle", 2804, "how to place a lard can every time the empty arm of the remorseless machine came to him"]
+    ]
+  },
+  {
+    "title": "Put your hearts in it",
+    "kind": "Echo",
+    "why": "A minister has to shout to start the hymn at the boys’ spectacular return. In the garden a single boy begins the same tune as matter-of-factly as breathing.",
+    "phrase": "whom all blessings flow",
+    "passages": [
+      ["tom_sawyer", 4379, "whom all blessings flow -- sing! -- and put your hearts in it!"],
+      ["secret_garden", 8701, "nice strong boy voice: “Praise God from whom all blessings flow,"]
+    ]
+  },
+  {
+    "title": "The dangerous alphabet",
+    "kind": "Motif",
+    "why": "Jonathan counts on shorthand to keep Dracula out of a letter. Wentworth trusts a barely legible address to get his into the right hands. In both rooms someone else might be reading.",
+    "passages": [
+      ["dracula", 1306, "for to her I could write in shorthand, which would puzzle the Count, if he did see it."],
+      ["persuasion", 7793, "The letter, with a direction hardly legible, to “Miss A. E.—,” was evidently the one which he had been folding so hastily."]
+    ]
+  },
+  {
+    "title": "A novelist mislays a baby",
+    "kind": "Motif",
+    "why": "Pip must take a surname on the authority of a stone. Jack’s missing family history turns up in a story about the hazards of transporting a baby and a novel at the same time.",
+    "passages": [
+      ["great_expectations", 7, "I give Pirrip as my father's family name, on the authority of his tombstone"],
+      ["being_earnest", 2871, "I deposited the manuscript in the basinette, and placed the baby in the hand-bag."]
+    ]
+  },
+  {
+    "title": "A candle at the center",
+    "kind": "Motif",
+    "why": "Eliot shows how a candle makes every scratch on a polished surface seem to circle one point. Try her experiment on the minister who thinks the whole sky has become his autobiography.",
+    "passages": [
+      ["middlemarch", 10595, "the scratches will seem to arrange themselves in a fine series of concentric circles round that little sun."],
+      ["scarlet_letter", 5098, "firmament itself should appear no more than a fitting page for his soul’s history and fate!"]
+    ]
+  },
+  {
+    "title": "A lock and a chain",
+    "kind": "Motif",
+    "why": "Margaret reads an engagement in a lock of hair. Fanny tries to thread a cross onto a necklace. Austen lets the objects have the last word, including the lock when it comes back by post.",
+    "passages": [
+      ["sense_and_sensibility", 1872, "I am sure they will be married very soon, for he has got a lock of her hair."],
+      ["mansfield_park", 8976, "the one given her by Miss Crawford would by no means go through the ring of the cross."],
+      ["sense_and_sensibility", 5984, "returning the letters with which I have been honoured from you, and the lock of hair, which you so obligingly bestowed on me."]
+    ]
+  },
+  {
+    "title": "The weather at the end",
+    "kind": "Motif",
+    "why": "Lockwood leaves the graves convinced of their stillness. Gabriel’s snow falls on both sides of the boundary. Then Fitzgerald puts us back in a boat. Listen for the shifting rhythm of the last sentences.",
+    "passages": [
+      ["wuthering_heights", 12341, "how any one could ever imagine unquiet slumbers for the sleepers in that quiet earth."],
+      ["dubliners", 7866, "the snow falling faintly through the universe and faintly falling, like the descent of their last end, upon all the living and the dead."],
+      ["great_gatsby", 6293, "So we beat on, boats against the current, borne back ceaselessly into the past."]
+    ]
+  }
+]

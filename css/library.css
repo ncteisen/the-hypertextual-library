@@ -351,3 +351,9 @@ body:has(#comparison[open]) #compare-tray { display: none; }
     .trail-head .eyebrow { font-size: 10px; letter-spacing: .04em; }
     .trail-credit cite { font-size: 13px; }
 }
+
+.echo-link {
+    display: inline-flex; align-items: center; gap: 8px; min-height: 44px;
+    color: var(--action); font-size: 15px; font-weight: 550;
+}
+.echo-link span { font-size: 19px; }
